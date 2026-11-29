@@ -374,7 +374,7 @@
       "title": "Session 1",
       "kind": "session",
       "sortOrder": 1,
-      "status": "available"
+      "status": "planned"
     },
     "relationships": {
       "week": "week-8",
@@ -401,7 +401,7 @@
       "title": "Session 2",
       "kind": "retrieval",
       "sortOrder": 2,
-      "status": "available"
+      "status": "planned"
     },
     "relationships": {
       "week": "week-8",

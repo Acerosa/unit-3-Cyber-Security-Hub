@@ -231,4 +231,74 @@ describe("Unit 3 shared week visibility", () => {
     render(<HomePage root="." livePackage={liveAvailable} />);
     expect(screen.getByRole("link", { name: "Open Week 4" })).toBeTruthy();
   });
+
+  it("Week 8 ships planned and stays locked in light and dark themes", () => {
+    expect(bundled.weeks?.find((week) => week.id === "week-8")?.metadata?.status).toBe("planned");
+    expect(
+      (bundled.sessions || [])
+        .filter((session) => session.id.startsWith("week-8-session-"))
+        .every((session) => session.metadata?.status === "planned")
+    ).toBe(true);
+
+    for (const theme of ["light", "dark"] as const) {
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.setAttribute("data-theme-preference", theme);
+      applyLiveCurriculum(bundled);
+
+      render(<HomePage root="." livePackage={bundled} />);
+      expect(screen.queryByRole("link", { name: "Open Week 8" })).toBeNull();
+      cleanup();
+
+      render(<Unit3Navigation items={buildUnit3Navigation(".", bundled)} brandTitle="Unit 3" />);
+      expect(within(screen.getByRole("navigation", { name: "Main navigation" })).queryByRole("link", { name: "Week 8" })).toBeNull();
+      cleanup();
+
+      render(
+        <WeekPage
+          context={{ page: "week-8", section: "week-8", root: "..", view: "week", week: 8 }}
+          contentReady
+          adaptersReady={false}
+        />
+      );
+      expect(screen.getByRole("heading", { name: /not available|not released/i })).toBeTruthy();
+      cleanup();
+
+      render(
+        <ActivityPage
+          context={{
+            page: "week-8-physical-controls",
+            section: "week-8",
+            root: "..",
+            view: "activity",
+            week: 8,
+            activity: "physical-controls"
+          }}
+          contentReady
+          adaptersReady={false}
+        />
+      );
+      expect(screen.getByRole("heading", { name: /not available yet|not released yet/i })).toBeTruthy();
+      expect(document.querySelector("[data-lp-activity]")).toBeNull();
+      cleanup();
+    }
+
+    document.documentElement.removeAttribute("data-theme");
+    document.documentElement.removeAttribute("data-theme-preference");
+  });
+
+  it("admin visibility can activate Week 8 by overlaying available status", () => {
+    const live = structuredClone(bundled);
+    const week = live.weeks?.find((item) => item.id === "week-8");
+    if (!week?.metadata) throw new Error("missing week-8");
+    week.metadata.status = "available";
+    for (const session of live.sessions || []) {
+      if (session.id.startsWith("week-8-session-") && session.metadata) {
+        session.metadata.status = "available";
+      }
+    }
+    applyLiveCurriculum(live);
+
+    render(<HomePage root="." livePackage={live} />);
+    expect(screen.getByRole("link", { name: "Open Week 8" })).toBeTruthy();
+  });
 });
