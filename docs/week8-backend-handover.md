@@ -12,7 +12,7 @@
 
 - Feature branch: `feat/unit3-week-8-security-controls`
 - Content implementation baseline: `e65013783640cdb23b42ae137a631cc2f8eb84ee`
-- Final release-preparation commit: tip of this branch (visibility `planned`, OCR mapping, payload checksum `25136e09…`, handover + visibility tests)
+- Final release-preparation commit: `05b2ecde76a6a8887af2d136c816bc7554387787`
 - Base production frontend deploy SHA (pre–Week 8): `26d5afdbfccd69870d9e0b079a64acc3f55b2879`
 - Do **not** confuse with T Level package `0.4.48`
 
