@@ -364,5 +364,59 @@
         "week7-answer-improvement"
       ]
     }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-8-session-1",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 1",
+      "kind": "session",
+      "sortOrder": 1,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-8",
+      "activities": [
+        "week8-session1-retrieval",
+        "week8-control-categories",
+        "week8-physical-controls",
+        "week8-hardware-controls",
+        "week8-software-controls",
+        "week8-patch-management",
+        "week8-classifying-controls",
+        "week8-selecting-controls",
+        "week8-northbank-controls-scenario",
+        "week8-ocr-short-answer-practice"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-8-session-2",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 2",
+      "kind": "retrieval",
+      "sortOrder": 2,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-8",
+      "activities": [
+        "week8-session2-retrieval",
+        "week8-layered-security",
+        "week8-physical-effectiveness",
+        "week8-hardware-effectiveness",
+        "week8-software-effectiveness",
+        "week8-limitations-tradeoffs",
+        "week8-weaknesses-in-controls",
+        "week8-recommending-improvements",
+        "week8-ocr-answer-improvement",
+        "week8-extended-scenario-questions"
+      ]
+    }
   }
 ]

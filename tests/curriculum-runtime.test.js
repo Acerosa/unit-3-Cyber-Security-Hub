@@ -14,12 +14,13 @@ function read(relative) {
 test("the converted Unit 3 package keeps hub identity, weeks and activity ids", () => {
   assert.equal(pkg.hub.id, "unit-3-cyber-security");
   assert.equal(pkg.curriculum.metadata.course, "ocr-level-3-it");
-  assert.equal(pkg.version, "0.2.0");
-  assert.equal(pkg.weeks.length, 7);
-  assert.equal(pkg.activities.length, 132);
+  assert.equal(pkg.version, "0.3.0");
+  assert.equal(pkg.weeks.length, 8);
+  assert.equal(pkg.activities.length, 152);
   assert.ok(pkg.weeks.every((week, index) => week.id === `week-${index + 1}`));
   assert.ok(pkg.activities.some((activity) => activity.id === "week2-threat-vulnerability-sort"));
   assert.ok(pkg.activities.some((activity) => activity.id === "u3-w01-baseline"));
+  assert.ok(pkg.activities.some((activity) => activity.id === "week8-session1-retrieval"));
   const order = pkg.sessions.flatMap((session) => session.relationships.activities);
   assert.equal(order[0], "u3-w01-baseline");
 });

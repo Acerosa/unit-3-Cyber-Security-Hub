@@ -167,7 +167,7 @@
     var week;
     var hydrations = [];
     wrapAvailableWeeks();
-    for (week = 2; week <= 7; week += 1) {
+    for (week = 2; week <= 8; week += 1) {
       if (!window["Unit3Week" + week + "Progress"] || hydratedWeeks[week]) continue;
       hydrations.push((function (weekNumber) {
         return hydrateProgressDrafts(window["Unit3Week" + weekNumber + "Progress"]).then(function (hydrated) {
@@ -195,7 +195,7 @@
   }
 
   function wrapAvailableWeeks() {
-    for (var week = 2; week <= 7; week += 1) {
+    for (var week = 2; week <= 8; week += 1) {
       wrap(window["Unit3Week" + week + "Progress"]);
     }
   }

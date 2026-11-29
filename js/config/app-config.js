@@ -4,7 +4,7 @@
   window.APP_CONFIG = Object.freeze({
     hubId: "unit-3-cyber-security",
     courseKey: "ocr-level-3-it",
-    hubVersion: "0.2.1",
+    hubVersion: "0.3.0",
     siteName: "Unit 3 Cyber Security Hub",
     shortName: "Cyber Security Hub",
     coreVersion: "0.2.27",
@@ -19,6 +19,7 @@
       { id: "week-5", label: "Week 5", path: "week-5/" },
       { id: "week-6", label: "Week 6", path: "week-6/" },
       { id: "week-7", label: "Week 7", path: "week-7/" },
+      { id: "week-8", label: "Week 8", path: "week-8/" },
       { id: "knowledge-reports", label: "Knowledge Report", path: "knowledge-reports/" },
       { id: "resources", label: "Resources", path: "resources/" },
       { id: "help", label: "Help", path: "help/" },

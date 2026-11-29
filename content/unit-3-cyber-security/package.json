@@ -2,7 +2,7 @@
   "schema": "lp.content.package",
   "schemaVersion": "0.1.0",
   "id": "unit-3-cyber-security-content",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "hub": {
     "schema": "lp.content.hub",
     "schemaVersion": "0.1.0",
@@ -20,7 +20,7 @@
     "schema": "lp.content.curriculum",
     "schemaVersion": "0.1.0",
     "id": "unit-3-cyber-security-curriculum",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "metadata": {
       "title": "Unit 3 Cyber Security",
       "course": "ocr-level-3-it"
@@ -40,7 +40,8 @@
         "week-4",
         "week-5",
         "week-6",
-        "week-7"
+        "week-7",
+        "week-8"
       ]
     }
   },
@@ -233,6 +234,29 @@
         "sessions": [
           "week-7-session-1",
           "week-7-session-2"
+        ]
+      }
+    },
+    {
+      "schema": "lp.content.week",
+      "schemaVersion": "0.1.0",
+      "id": "week-8",
+      "version": "0.1.0",
+      "metadata": {
+        "teachingWeek": 8,
+        "title": "Physical, Hardware and Software Controls",
+        "status": "available",
+        "professionalPractice": "LO3 / controls to protect against cyber security incidents"
+      },
+      "relationships": {
+        "curriculum": "unit-3-cyber-security-curriculum",
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "sessions": [
+          "week-8-session-1",
+          "week-8-session-2"
         ]
       }
     }
@@ -601,6 +625,60 @@
           "week7-recommendation-practice",
           "week7-ocr-question-practice",
           "week7-answer-improvement"
+        ]
+      }
+    },
+    {
+      "schema": "lp.content.session",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-session-1",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Session 1",
+        "kind": "session",
+        "sortOrder": 1,
+        "status": "available"
+      },
+      "relationships": {
+        "week": "week-8",
+        "activities": [
+          "week8-session1-retrieval",
+          "week8-control-categories",
+          "week8-physical-controls",
+          "week8-hardware-controls",
+          "week8-software-controls",
+          "week8-patch-management",
+          "week8-classifying-controls",
+          "week8-selecting-controls",
+          "week8-northbank-controls-scenario",
+          "week8-ocr-short-answer-practice"
+        ]
+      }
+    },
+    {
+      "schema": "lp.content.session",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-session-2",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Session 2",
+        "kind": "retrieval",
+        "sortOrder": 2,
+        "status": "available"
+      },
+      "relationships": {
+        "week": "week-8",
+        "activities": [
+          "week8-session2-retrieval",
+          "week8-layered-security",
+          "week8-physical-effectiveness",
+          "week8-hardware-effectiveness",
+          "week8-software-effectiveness",
+          "week8-limitations-tradeoffs",
+          "week8-weaknesses-in-controls",
+          "week8-recommending-improvements",
+          "week8-ocr-answer-improvement",
+          "week8-extended-scenario-questions"
         ]
       }
     }
@@ -23669,6 +23747,3329 @@
     {
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
+      "id": "week8-session1-retrieval",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Session 1 Retrieval: Risk to Control Selection",
+        "status": "available",
+        "summary": "Apply Week 7 risk thinking to selecting suitable controls.",
+        "href": null,
+        "activityType": "Retrieval",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session1-retrieval-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Session 1 Retrieval: Risk to Control Selection",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session1-retrieval-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Retrieve key ideas from Week 7 and connect them to control choice. Each question asks you to use risk language, not just define terms."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session1-retrieval-q-s1r1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session1-retrieval:s1r1",
+            "sourceQuestionId": "s1r1",
+            "prompt": "A college identifies repeated tailgating into a server corridor. Which response shows risk-based control selection?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Install a turnstile or controlled door and enforce visitor sign-in because this targets unauthorised physical entry"
+              },
+              {
+                "id": "b",
+                "label": "Install anti-malware only because all security incidents start with software"
+              },
+              {
+                "id": "c",
+                "label": "Wait until a breach happens so impact can be measured accurately"
+              },
+              {
+                "id": "d",
+                "label": "Replace all staff laptops immediately, even though entry control is the weakness"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "A suitable control should address the identified weakness and threat path. Here the risk is unauthorised physical access.",
+              "incorrect": "A suitable control should address the identified weakness and threat path. Here the risk is unauthorised physical access."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session1-retrieval-q-s1r2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session1-retrieval:s1r2",
+            "sourceQuestionId": "s1r2",
+            "prompt": "Which statement best separates likelihood and impact when selecting controls?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Likelihood estimates how often exploitation may happen; impact estimates consequences if it does happen"
+              },
+              {
+                "id": "b",
+                "label": "Likelihood means financial loss only; impact means whether staff like the control"
+              },
+              {
+                "id": "c",
+                "label": "Likelihood and impact are identical, so one score is enough"
+              },
+              {
+                "id": "d",
+                "label": "Impact is only relevant after controls are purchased"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Risk-based decisions require both likelihood and impact. One without the other leads to poor prioritisation.",
+              "incorrect": "Risk-based decisions require both likelihood and impact. One without the other leads to poor prioritisation."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session1-retrieval-q-s1r3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session1-retrieval:s1r3",
+            "sourceQuestionId": "s1r3",
+            "prompt": "A shared workspace has frequent laptop thefts. Which control is most direct?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Cable locks secured to fixed furniture with supervised storage procedures"
+              },
+              {
+                "id": "b",
+                "label": "A stricter firewall rule on inbound web traffic"
+              },
+              {
+                "id": "c",
+                "label": "A malware-definition update schedule"
+              },
+              {
+                "id": "d",
+                "label": "A password complexity poster"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The main risk is physical theft, so a physical or hardware control is the first direct mitigation.",
+              "incorrect": "The main risk is physical theft, so a physical or hardware control is the first direct mitigation."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session1-retrieval-q-s1r4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session1-retrieval:s1r4",
+            "sourceQuestionId": "s1r4",
+            "prompt": "Why might an organisation still add software controls when physical controls are already in place?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Because controls fail in different ways, and layered controls reduce overall risk"
+              },
+              {
+                "id": "b",
+                "label": "Because physical controls make software controls illegal"
+              },
+              {
+                "id": "c",
+                "label": "Because software controls only matter in cloud-only organisations"
+              },
+              {
+                "id": "d",
+                "label": "Because software controls replace all need for staff procedures"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Defence in depth recognises that one control can fail. Combining control types reduces likelihood or impact.",
+              "incorrect": "Defence in depth recognises that one control can fail. Combining control types reduces likelihood or impact."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-control-categories",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Understanding Control Categories",
+        "status": "available",
+        "summary": "Distinguish physical, hardware and software controls, including overlaps.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-control-categories-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Understanding Physical, Hardware and Software Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-control-categories-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Categories help communication, but some controls overlap. Focus on the primary purpose of each control in context."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-control-categories-q-cat1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-control-categories:cat1",
+            "sourceQuestionId": "cat1",
+            "prompt": "Which option is primarily a physical control?",
+            "options": [
+              {
+                "id": "a",
+                "label": "A visitor badge check at reception with escorted access"
+              },
+              {
+                "id": "b",
+                "label": "An anti-malware signature update"
+              },
+              {
+                "id": "c",
+                "label": "An application patch for a known flaw"
+              },
+              {
+                "id": "d",
+                "label": "A DNS filtering rule"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Reception checks and escorted access are physical access controls.",
+              "incorrect": "Reception checks and escorted access are physical access controls."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-control-categories-q-cat2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-control-categories:cat2",
+            "sourceQuestionId": "cat2",
+            "prompt": "Which option is primarily a hardware control?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Lockable equipment cabinets for backup drives and network appliances"
+              },
+              {
+                "id": "b",
+                "label": "Monthly phishing awareness slides"
+              },
+              {
+                "id": "c",
+                "label": "Endpoint anti-malware software"
+              },
+              {
+                "id": "d",
+                "label": "Automatic operating-system patching"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Securing equipment in physical hardware storage is a hardware-focused control.",
+              "incorrect": "Securing equipment in physical hardware storage is a hardware-focused control."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-control-categories-q-cat3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-control-categories:cat3",
+            "sourceQuestionId": "cat3",
+            "prompt": "A door access system uses a card reader, an electronic lock and access-control software. How should this be classified?",
+            "options": [
+              {
+                "id": "a",
+                "label": "It combines physical, hardware and software elements, so classification depends on the purpose being discussed"
+              },
+              {
+                "id": "b",
+                "label": "It must always be software because software is involved"
+              },
+              {
+                "id": "c",
+                "label": "It must always be hardware because a reader is present"
+              },
+              {
+                "id": "d",
+                "label": "It is not a security control because it spans more than one category"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Many enterprise controls are layered systems with mixed components. Classification is contextual, not absolute.",
+              "incorrect": "Many enterprise controls are layered systems with mixed components. Classification is contextual, not absolute."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-physical-controls",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Physical Security Controls in Practice",
+        "status": "available",
+        "summary": "How physical controls work, what they protect, and where they are limited.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-controls-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Physical Security Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-controls-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Physical controls restrict building and room access, deter unauthorised entry and support investigation after incidents."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-controls-q-pc1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-controls:pc1",
+            "sourceQuestionId": "pc1",
+            "prompt": "What is the primary purpose of a biometric access system on a server-room door?",
+            "options": [
+              {
+                "id": "a",
+                "label": "To restrict access to authorised users based on a measured characteristic"
+              },
+              {
+                "id": "b",
+                "label": "To remove the need for any software updates"
+              },
+              {
+                "id": "c",
+                "label": "To encrypt all data on servers automatically"
+              },
+              {
+                "id": "d",
+                "label": "To prevent phishing emails"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Biometric controls are identity and access controls for physical spaces.",
+              "incorrect": "Biometric controls are identity and access controls for physical spaces."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-controls-q-pc2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-controls:pc2",
+            "sourceQuestionId": "pc2",
+            "prompt": "Which threat is most directly reduced by visitor sign-in plus escort rules?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Unauthorised movement through restricted internal areas"
+              },
+              {
+                "id": "b",
+                "label": "Unpatched browser vulnerabilities"
+              },
+              {
+                "id": "c",
+                "label": "Password spraying against cloud email"
+              },
+              {
+                "id": "d",
+                "label": "Insecure API parameter validation"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Escort and sign-in procedures reduce opportunistic and unauthorised movement.",
+              "incorrect": "Escort and sign-in procedures reduce opportunistic and unauthorised movement."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-controls-q-pc3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-controls:pc3",
+            "sourceQuestionId": "pc3",
+            "prompt": "A swipe-card system is in place but tailgating still occurs. What is the best interpretation?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The control is useful but needs supporting measures such as awareness, monitoring and anti-tailgating layout changes"
+              },
+              {
+                "id": "b",
+                "label": "Swipe cards are always ineffective and should never be used"
+              },
+              {
+                "id": "c",
+                "label": "Tailgating means software controls are no longer needed"
+              },
+              {
+                "id": "d",
+                "label": "The only fix is to remove doors"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Most controls reduce risk rather than eliminating it. Supporting measures close common bypasses.",
+              "incorrect": "Most controls reduce risk rather than eliminating it. Supporting measures close common bypasses."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-controls-q-pc4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-controls:pc4",
+            "sourceQuestionId": "pc4",
+            "prompt": "Why would an organisation lock server rooms even if data is encrypted?",
+            "options": [
+              {
+                "id": "a",
+                "label": "To reduce theft, tampering and accidental disruption of critical equipment"
+              },
+              {
+                "id": "b",
+                "label": "Because encryption only works in locked rooms"
+              },
+              {
+                "id": "c",
+                "label": "Because locked rooms stop malware infections completely"
+              },
+              {
+                "id": "d",
+                "label": "Because physical security removes the need for backups"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Physical access can still enable disruption or tampering even when data is encrypted.",
+              "incorrect": "Physical access can still enable disruption or tampering even when data is encrypted."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-hardware-controls",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Hardware Security Controls",
+        "status": "available",
+        "summary": "Protecting equipment and infrastructure against theft and tampering.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-controls-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Hardware Security Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-controls-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Hardware controls protect devices and infrastructure. They are important but do not replace network and software controls."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-controls-q-hc1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-controls:hc1",
+            "sourceQuestionId": "hc1",
+            "prompt": "Which control most directly reduces theft of desktop workstations in a shared office?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Cable locks fixed to desks with asset-tag checks"
+              },
+              {
+                "id": "b",
+                "label": "A web-application firewall policy update"
+              },
+              {
+                "id": "c",
+                "label": "A stricter email attachment policy"
+              },
+              {
+                "id": "d",
+                "label": "A scheduled anti-malware scan"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Cable locks and asset controls are direct anti-theft hardware measures.",
+              "incorrect": "Cable locks and asset controls are direct anti-theft hardware measures."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-controls-q-hc2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-controls:hc2",
+            "sourceQuestionId": "hc2",
+            "prompt": "What is the main role of lockable cabinets for removable backup media?",
+            "options": [
+              {
+                "id": "a",
+                "label": "To reduce unauthorised physical access and opportunistic removal of media"
+              },
+              {
+                "id": "b",
+                "label": "To patch vulnerabilities in backup software"
+              },
+              {
+                "id": "c",
+                "label": "To block malicious network traffic"
+              },
+              {
+                "id": "d",
+                "label": "To classify data automatically"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Physical custody of media lowers theft and tampering risk.",
+              "incorrect": "Physical custody of media lowers theft and tampering risk."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-controls-q-hc3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-controls:hc3",
+            "sourceQuestionId": "hc3",
+            "prompt": "A business installs a hardware firewall appliance. Which statement is most accurate?",
+            "options": [
+              {
+                "id": "a",
+                "label": "It can filter traffic effectively, but still requires correct rule configuration and monitoring"
+              },
+              {
+                "id": "b",
+                "label": "It guarantees protection against all malware and phishing"
+              },
+              {
+                "id": "c",
+                "label": "It removes the need for endpoint security"
+              },
+              {
+                "id": "d",
+                "label": "It replaces patch management"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Hardware firewalls are effective when configured and maintained. They are one layer, not a complete strategy.",
+              "incorrect": "Hardware firewalls are effective when configured and maintained. They are one layer, not a complete strategy."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-controls-q-hc4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-controls:hc4",
+            "sourceQuestionId": "hc4",
+            "prompt": "Why is physical protection of network switches important?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Tampered network equipment can disrupt availability or bypass segmentation controls"
+              },
+              {
+                "id": "b",
+                "label": "Switches are only valuable for accounting audits"
+              },
+              {
+                "id": "c",
+                "label": "Switches cannot be abused once installed"
+              },
+              {
+                "id": "d",
+                "label": "Network equipment does not affect cyber security"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Compromised infrastructure can undermine availability and trust boundaries.",
+              "incorrect": "Compromised infrastructure can undermine availability and trust boundaries."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-software-controls",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Software Security Controls",
+        "status": "available",
+        "summary": "Firewalls, anti-malware and updates: purpose, limits and dependencies.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-controls-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Software Security Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-controls-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Software controls address different risks. Know the distinction between prevention, detection and remediation."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-controls-q-sc1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-controls:sc1",
+            "sourceQuestionId": "sc1",
+            "prompt": "What is the main function of a firewall?",
+            "options": [
+              {
+                "id": "a",
+                "label": "To enforce network traffic rules between trusted and untrusted zones"
+              },
+              {
+                "id": "b",
+                "label": "To physically lock devices to desks"
+              },
+              {
+                "id": "c",
+                "label": "To patch software vulnerabilities automatically without maintenance windows"
+              },
+              {
+                "id": "d",
+                "label": "To replace user authentication"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Firewalls are traffic-filtering controls and require rules that match business needs.",
+              "incorrect": "Firewalls are traffic-filtering controls and require rules that match business needs."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-controls-q-sc2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-controls:sc2",
+            "sourceQuestionId": "sc2",
+            "prompt": "What does anti-malware software primarily do?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Detects, blocks and helps remove known or suspicious malicious code"
+              },
+              {
+                "id": "b",
+                "label": "Prevents all phishing messages from ever arriving"
+              },
+              {
+                "id": "c",
+                "label": "Replaces operating-system patching"
+              },
+              {
+                "id": "d",
+                "label": "Eliminates the need for backups"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Anti-malware supports detection and containment but is not complete protection on its own.",
+              "incorrect": "Anti-malware supports detection and containment but is not complete protection on its own."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-controls-q-sc3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-controls:sc3",
+            "sourceQuestionId": "sc3",
+            "prompt": "Why are operating-system and application updates both important?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Each may patch different vulnerability sets across the stack"
+              },
+              {
+                "id": "b",
+                "label": "Only operating-system updates contain security fixes"
+              },
+              {
+                "id": "c",
+                "label": "Application updates are cosmetic and never security-related"
+              },
+              {
+                "id": "d",
+                "label": "Updating one layer removes all other vulnerabilities"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Attack surface spans OS and applications, so both require maintenance.",
+              "incorrect": "Attack surface spans OS and applications, so both require maintenance."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-controls-q-sc4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-controls:sc4",
+            "sourceQuestionId": "sc4",
+            "prompt": "Which statement is most accurate about software controls?",
+            "options": [
+              {
+                "id": "a",
+                "label": "No single software control guarantees complete protection, so organisations combine controls and procedures"
+              },
+              {
+                "id": "b",
+                "label": "A modern firewall makes access control unnecessary"
+              },
+              {
+                "id": "c",
+                "label": "Automatic updates make incident response unnecessary"
+              },
+              {
+                "id": "d",
+                "label": "Anti-malware alone is enough for exam-case recommendations"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Exams reward proportionate, layered recommendations rather than single-tool answers.",
+              "incorrect": "Exams reward proportionate, layered recommendations rather than single-tool answers."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-patch-management",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Patch Management Process",
+        "status": "available",
+        "summary": "Balancing risk reduction with operational continuity during updates.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-patch-management-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Patch Management",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-patch-management-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Patching reduces known vulnerabilities, but organisations also need service continuity and compatibility checks."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-patch-management-sequence",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "ordering",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-patch-management:pm-seq",
+            "sourceQuestionId": "pm-seq",
+            "prompt": "Arrange a sensible patch-management flow for business systems.",
+            "items": [
+              {
+                "id": "identify",
+                "label": "Identify relevant vendor security updates"
+              },
+              {
+                "id": "test",
+                "label": "Test in a controlled environment"
+              },
+              {
+                "id": "schedule",
+                "label": "Schedule deployment in an agreed maintenance window"
+              },
+              {
+                "id": "verify",
+                "label": "Verify successful installation and service health"
+              }
+            ],
+            "correctOrder": [
+              "identify",
+              "test",
+              "schedule",
+              "verify"
+            ],
+            "feedback": {
+              "correct": "A practical process identifies updates, tests compatibility, deploys with control, then verifies outcomes.",
+              "incorrect": "A practical process identifies updates, tests compatibility, deploys with control, then verifies outcomes."
+            }
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-patch-management-q-pm1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-patch-management:pm1",
+            "sourceQuestionId": "pm1",
+            "prompt": "Why do organisations test updates before broad deployment?",
+            "options": [
+              {
+                "id": "a",
+                "label": "To reduce the risk of incompatibility or service disruption"
+              },
+              {
+                "id": "b",
+                "label": "Because testing permanently removes the need for deployment"
+              },
+              {
+                "id": "c",
+                "label": "To delay patching indefinitely"
+              },
+              {
+                "id": "d",
+                "label": "Because vulnerabilities disappear over time without action"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Testing helps avoid avoidable outages while still progressing security fixes.",
+              "incorrect": "Testing helps avoid avoidable outages while still progressing security fixes."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-patch-management-q-pm2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-patch-management:pm2",
+            "sourceQuestionId": "pm2",
+            "prompt": "What is the main risk of delaying critical patches without compensating controls?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Known vulnerabilities remain exploitable for longer"
+              },
+              {
+                "id": "b",
+                "label": "Hardware theft risk increases immediately"
+              },
+              {
+                "id": "c",
+                "label": "Biometric systems stop functioning"
+              },
+              {
+                "id": "d",
+                "label": "Patch notes become unreadable"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Patch delay extends the exposure window. Risk can rise quickly for high-profile vulnerabilities.",
+              "incorrect": "Patch delay extends the exposure window. Risk can rise quickly for high-profile vulnerabilities."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-patch-management-q-pm3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-patch-management:pm3",
+            "sourceQuestionId": "pm3",
+            "prompt": "Why do many organisations verify patch installation after deployment?",
+            "options": [
+              {
+                "id": "a",
+                "label": "To confirm systems are updated and still operating correctly"
+              },
+              {
+                "id": "b",
+                "label": "To delete incident logs automatically"
+              },
+              {
+                "id": "c",
+                "label": "To avoid documenting maintenance"
+              },
+              {
+                "id": "d",
+                "label": "To disable rollback options"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Verification checks both security posture and operational continuity.",
+              "incorrect": "Verification checks both security posture and operational continuity."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-classifying-controls",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Classifying Security Controls by Purpose",
+        "status": "available",
+        "summary": "Classify controls by the risk they primarily address.",
+        "href": null,
+        "activityType": "Classification",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-classifying-controls-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Classifying Controls by Purpose",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-classifying-controls-map",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-classifying-controls:map",
+            "sourceQuestionId": "map",
+            "prompt": "Classify each control by its primary purpose in this context.",
+            "categories": [
+              {
+                "id": "physical-access",
+                "label": "Physical access prevention"
+              },
+              {
+                "id": "equipment-protection",
+                "label": "Equipment protection"
+              },
+              {
+                "id": "traffic-filtering",
+                "label": "Network traffic filtering"
+              },
+              {
+                "id": "malware-detection",
+                "label": "Malware detection or containment"
+              },
+              {
+                "id": "vulnerability-mitigation",
+                "label": "Vulnerability mitigation through updates"
+              }
+            ],
+            "items": [
+              {
+                "id": "cc1",
+                "text": "Reception check-in, visitor badges and escort policy",
+                "correctCategoryId": "physical-access",
+                "explanation": "This is about controlling who can enter restricted areas."
+              },
+              {
+                "id": "cc2",
+                "text": "Cable locks and locked overnight storage for laptops",
+                "correctCategoryId": "equipment-protection",
+                "explanation": "This directly protects physical equipment from theft."
+              },
+              {
+                "id": "cc3",
+                "text": "Firewall rule set controlling inbound and outbound traffic",
+                "correctCategoryId": "traffic-filtering",
+                "explanation": "Firewall policy governs network traffic flows."
+              },
+              {
+                "id": "cc4",
+                "text": "Scheduled operating-system and application security updates",
+                "correctCategoryId": "vulnerability-mitigation",
+                "explanation": "Patching addresses known vulnerabilities."
+              }
+            ],
+            "feedback": {
+              "correct": "Primary purpose classification helps justify controls in scenario answers.",
+              "incorrect": "Primary purpose classification helps justify controls in scenario answers."
+            }
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-classifying-controls-justify",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-classifying-controls:justify",
+            "sourceQuestionId": "justify",
+            "prompt": "Choose one item and justify why your category choice is the most appropriate primary purpose for that scenario.",
+            "minChars": 100,
+            "guidance": "Explain why your category is strongest in context. Mention alternatives only if relevant."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-selecting-controls",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Selecting Appropriate Controls",
+        "status": "available",
+        "summary": "Choose controls that best match organisational scenarios.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-selecting-controls-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Selecting Appropriate Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-selecting-controls-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "All options may be valid controls in general. Select the most suitable option for the specific risk described."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-selecting-controls-q-sel1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-selecting-controls:sel1",
+            "sourceQuestionId": "sel1",
+            "prompt": "Unauthorised visitors are repeatedly entering a restricted records office. Which is the most direct first control?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Controlled-door access with badge validation and visitor escort process"
+              },
+              {
+                "id": "b",
+                "label": "Full-disk encryption on staff laptops"
+              },
+              {
+                "id": "c",
+                "label": "Daily anti-malware quick scans"
+              },
+              {
+                "id": "d",
+                "label": "A cloud email banner for external senders"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The scenario is physical entry risk, so access-control measures for premises are most direct.",
+              "incorrect": "The scenario is physical entry risk, so access-control measures for premises are most direct."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-selecting-controls-q-sel2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-selecting-controls:sel2",
+            "sourceQuestionId": "sel2",
+            "prompt": "An organisation has repeated malware incidents from unmanaged endpoints. Which control is most directly relevant?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Managed anti-malware with central policy and update compliance monitoring"
+              },
+              {
+                "id": "b",
+                "label": "A lockable cabinet for backup tapes only"
+              },
+              {
+                "id": "c",
+                "label": "An extra reception desk"
+              },
+              {
+                "id": "d",
+                "label": "A single one-off password change campaign"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The scenario requires endpoint malware protection with consistent management and updates.",
+              "incorrect": "The scenario requires endpoint malware protection with consistent management and updates."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-selecting-controls-q-sel3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-selecting-controls:sel3",
+            "sourceQuestionId": "sel3",
+            "prompt": "Critical systems are running outdated software with known flaws. Which option best addresses the core weakness?",
+            "options": [
+              {
+                "id": "a",
+                "label": "A risk-based patch-management process with prioritised deployment and verification"
+              },
+              {
+                "id": "b",
+                "label": "A visitor parking permit policy"
+              },
+              {
+                "id": "c",
+                "label": "Replacing office chairs"
+              },
+              {
+                "id": "d",
+                "label": "Disabling all incident logging"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Outdated software is a vulnerability-management issue, so patch process is the direct response.",
+              "incorrect": "Outdated software is a vulnerability-management issue, so patch process is the direct response."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-northbank-controls-scenario",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Northbank Controls Scenario",
+        "status": "available",
+        "summary": "Identify weaknesses and recommend suitable controls for Northbank.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-northbank-controls-scenario-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Northbank Community Health Partnership: Controls Scenario",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-northbank-controls-scenario-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Northbank has expanded into two additional sites. Temporary contractors frequently move between locations. The main records office has a swipe-card door, but staff often hold it open for colleagues they recognise. Several consultation-room laptops are left on desks overnight because storage space is limited. One site still runs an older operating system on administrative devices while waiting for a line-of-business compatibility check. Anti-malware policy exists, but some laptops have not received definition updates for more than a month."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-northbank-controls-scenario-q-nb1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-northbank-controls-scenario:nb1",
+            "sourceQuestionId": "nb1",
+            "prompt": "Which weakness is most directly linked to unauthorised physical access risk?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Door-holding behaviour around swipe-card access points"
+              },
+              {
+                "id": "b",
+                "label": "Delayed application patching on admin devices"
+              },
+              {
+                "id": "c",
+                "label": "Inconsistent anti-malware definitions"
+              },
+              {
+                "id": "d",
+                "label": "Limited storage space for laptops"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Tailgating or door-holding weakens access control even when badge systems exist.",
+              "incorrect": "Tailgating or door-holding weakens access control even when badge systems exist."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-northbank-controls-scenario-q-nb2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-northbank-controls-scenario:nb2",
+            "sourceQuestionId": "nb2",
+            "prompt": "Which improvement most directly reduces risk from laptops left in consultation rooms overnight?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Introduce lockable overnight storage and cable-lock controls where movement is needed"
+              },
+              {
+                "id": "b",
+                "label": "Increase firewall logging only"
+              },
+              {
+                "id": "c",
+                "label": "Disable endpoint encryption"
+              },
+              {
+                "id": "d",
+                "label": "Stop all patching to reduce downtime"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Equipment protection measures directly target theft and tampering risk.",
+              "incorrect": "Equipment protection measures directly target theft and tampering risk."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-northbank-controls-scenario-nb3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-northbank-controls-scenario:nb3",
+            "sourceQuestionId": "nb3",
+            "prompt": "Recommend one software-control improvement for the scenario and explain how it reduces a specific risk at Northbank.",
+            "minChars": 120,
+            "guidance": "Name the weakness, your control, and the risk reduction link."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-ocr-short-answer-practice",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "OCR Short-Answer Practice: Controls",
+        "status": "available",
+        "summary": "Practise Describe and Explain responses with scenario-linked feedback.",
+        "href": null,
+        "activityType": "OCR practice",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-short-answer-practice-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "OCR Short-Answer Practice",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-short-answer-practice-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "These are original practice questions, not official OCR exam items. Use precise command-word responses linked to the scenario."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-short-answer-practice-marks",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "callout",
+          "content": {
+            "text": "Q1 (3 marks, Describe): Describe how one physical control can reduce unauthorised access risk in a health organisation.\nQ2 (4 marks, Explain): Explain why patch management should include testing and verification before and after deployment."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-short-answer-practice-ocr1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-ocr-short-answer-practice:ocr1",
+            "sourceQuestionId": "ocr1",
+            "prompt": "Q1 Describe (3 marks): Describe how one physical control can reduce unauthorised access risk in a health organisation.",
+            "minChars": 120,
+            "guidance": "Point -> how it works -> what it protects."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-short-answer-practice-ocr2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-ocr-short-answer-practice:ocr2",
+            "sourceQuestionId": "ocr2",
+            "prompt": "Q2 Explain (4 marks): Explain why patch management should include testing and verification before and after deployment.",
+            "minChars": 140,
+            "guidance": "Point -> how or why -> consequence -> link to continuity and risk."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-short-answer-practice-ocr-review",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "reflection",
+          "content": {
+            "formative": true,
+            "questionId": "week8-ocr-short-answer-practice:ocr-review",
+            "sourceQuestionId": "ocr-review",
+            "prompt": "After writing your answers, note one missing element you would add to gain extra marks."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-session2-retrieval",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Session 2 Retrieval: Controls and Patch Management",
+        "status": "available",
+        "summary": "Retrieve Session 1 understanding before evaluating effectiveness and limitations.",
+        "href": null,
+        "activityType": "Retrieval",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session2-retrieval-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Session 2 Retrieval: Controls and Patch Management",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session2-retrieval-q-s2r1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session2-retrieval:s2r1",
+            "sourceQuestionId": "s2r1",
+            "prompt": "Which statement best describes defence in depth?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Combining controls so one layer can reduce risk if another layer fails"
+              },
+              {
+                "id": "b",
+                "label": "Using one expensive control instead of multiple moderate controls"
+              },
+              {
+                "id": "c",
+                "label": "Applying controls only after an incident happens"
+              },
+              {
+                "id": "d",
+                "label": "Relying on staff memory rather than documented processes"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Layered security recognises controls can fail and should compensate for each other.",
+              "incorrect": "Layered security recognises controls can fail and should compensate for each other."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session2-retrieval-q-s2r2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session2-retrieval:s2r2",
+            "sourceQuestionId": "s2r2",
+            "prompt": "Which is primarily a hardware control?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Lockable cabinet for backup media"
+              },
+              {
+                "id": "b",
+                "label": "Anti-malware quarantine setting"
+              },
+              {
+                "id": "c",
+                "label": "Web application firewall rule tuning"
+              },
+              {
+                "id": "d",
+                "label": "Phishing simulation exercise"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "A lockable cabinet protects physical equipment and media.",
+              "incorrect": "A lockable cabinet protects physical equipment and media."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session2-retrieval-q-s2r3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session2-retrieval:s2r3",
+            "sourceQuestionId": "s2r3",
+            "prompt": "What risk does delayed patching mainly increase?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Known vulnerabilities remain exploitable"
+              },
+              {
+                "id": "b",
+                "label": "Tailgating incidents increase automatically"
+              },
+              {
+                "id": "c",
+                "label": "Physical locks become unreliable"
+              },
+              {
+                "id": "d",
+                "label": "Visitor logs are deleted"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Delays keep known weaknesses exposed for longer.",
+              "incorrect": "Delays keep known weaknesses exposed for longer."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-session2-retrieval-q-s2r4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-session2-retrieval:s2r4",
+            "sourceQuestionId": "s2r4",
+            "prompt": "Why can a firewall still fail to protect an organisation?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Misconfigured rules may permit unwanted traffic"
+              },
+              {
+                "id": "b",
+                "label": "Firewalls are illegal in UK organisations"
+              },
+              {
+                "id": "c",
+                "label": "Firewalls remove all need for monitoring"
+              },
+              {
+                "id": "d",
+                "label": "Firewalls patch applications automatically"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Configuration quality determines effectiveness.",
+              "incorrect": "Configuration quality determines effectiveness."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-layered-security",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Understanding Layered Security",
+        "status": "available",
+        "summary": "How physical, hardware and software controls combine to reduce risk.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-layered-security-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Layered Security (Defence in Depth)",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-layered-security-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "A single control rarely addresses every threat path. Layered security combines controls with different purposes and failure modes."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-layered-security-q-ls1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-layered-security:ls1",
+            "sourceQuestionId": "ls1",
+            "prompt": "Why do organisations use multiple control layers?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Different controls address different risks and can compensate for each other"
+              },
+              {
+                "id": "b",
+                "label": "Because one control per risk is prohibited by law"
+              },
+              {
+                "id": "c",
+                "label": "Because layered controls remove all need for governance"
+              },
+              {
+                "id": "d",
+                "label": "Because one control can only run during office hours"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Layering reduces dependence on one mechanism and improves resilience.",
+              "incorrect": "Layering reduces dependence on one mechanism and improves resilience."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-layered-security-q-ls2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-layered-security:ls2",
+            "sourceQuestionId": "ls2",
+            "prompt": "Which combination best demonstrates layered security for a server room?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Badge-controlled door, locked rack cabinets, and monitored endpoint security on administration hosts"
+              },
+              {
+                "id": "b",
+                "label": "A single strong password posted on the wall"
+              },
+              {
+                "id": "c",
+                "label": "Only anti-malware on one workstation"
+              },
+              {
+                "id": "d",
+                "label": "Only a visitor sign-in sheet with no restricted door"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "This combination addresses entry control, equipment protection and software threat handling.",
+              "incorrect": "This combination addresses entry control, equipment protection and software threat handling."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-layered-security-q-ls3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-layered-security:ls3",
+            "sourceQuestionId": "ls3",
+            "prompt": "A control fails unexpectedly. What is the main value of additional layers?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Other layers can still reduce likelihood or impact of an incident"
+              },
+              {
+                "id": "b",
+                "label": "Layers guarantee no incident can happen"
+              },
+              {
+                "id": "c",
+                "label": "Layers remove all maintenance needs"
+              },
+              {
+                "id": "d",
+                "label": "Layers eliminate human error permanently"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Defence in depth reduces single points of failure rather than promising absolute security.",
+              "incorrect": "Defence in depth reduces single points of failure rather than promising absolute security."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-physical-effectiveness",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Effectiveness of Physical Controls",
+        "status": "available",
+        "summary": "Evaluate strengths and limitations of physical access controls.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-effectiveness-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Effectiveness of Physical Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-effectiveness-q-pe1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-effectiveness:pe1",
+            "sourceQuestionId": "pe1",
+            "prompt": "What is a realistic limitation of swipe-card access systems?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Cards can be lost, stolen or shared if procedures are weak"
+              },
+              {
+                "id": "b",
+                "label": "They automatically patch operating systems"
+              },
+              {
+                "id": "c",
+                "label": "They stop malware without any software controls"
+              },
+              {
+                "id": "d",
+                "label": "They remove the need for visitor procedures"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Card systems are useful, but process weaknesses can reduce effectiveness.",
+              "incorrect": "Card systems are useful, but process weaknesses can reduce effectiveness."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-effectiveness-q-pe2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-effectiveness:pe2",
+            "sourceQuestionId": "pe2",
+            "prompt": "Which issue is specific to biometric systems?",
+            "options": [
+              {
+                "id": "a",
+                "label": "False acceptance or false rejection can occur, requiring policy and fallback procedures"
+              },
+              {
+                "id": "b",
+                "label": "Biometric systems cannot be used with any access logs"
+              },
+              {
+                "id": "c",
+                "label": "Biometrics guarantee accessibility for every user in every context"
+              },
+              {
+                "id": "d",
+                "label": "Biometrics only work when internet is disabled"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Biometric accuracy and accessibility must be considered in design and operation.",
+              "incorrect": "Biometric accuracy and accessibility must be considered in design and operation."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-physical-effectiveness-q-pe3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-physical-effectiveness:pe3",
+            "sourceQuestionId": "pe3",
+            "prompt": "Why might a restricted-area policy still fail?",
+            "options": [
+              {
+                "id": "a",
+                "label": "If staff behaviour allows tailgating or rules are not enforced consistently"
+              },
+              {
+                "id": "b",
+                "label": "Because restricted areas are unrelated to security"
+              },
+              {
+                "id": "c",
+                "label": "Because any policy document is enough by itself"
+              },
+              {
+                "id": "d",
+                "label": "Because alarms always replace door controls"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Control effectiveness depends on implementation and adherence, not documentation alone.",
+              "incorrect": "Control effectiveness depends on implementation and adherence, not documentation alone."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-hardware-effectiveness",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Effectiveness of Hardware Controls",
+        "status": "available",
+        "summary": "Assess the strengths and limits of hardware-focused measures.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-effectiveness-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Effectiveness of Hardware Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-effectiveness-q-he1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-effectiveness:he1",
+            "sourceQuestionId": "he1",
+            "prompt": "What is a key strength of cable locks for laptops?",
+            "options": [
+              {
+                "id": "a",
+                "label": "They reduce opportunistic grab-and-go theft in shared spaces"
+              },
+              {
+                "id": "b",
+                "label": "They patch software vulnerabilities automatically"
+              },
+              {
+                "id": "c",
+                "label": "They detect insider phishing emails"
+              },
+              {
+                "id": "d",
+                "label": "They classify security incidents for reporting"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Cable locks increase effort and time required for theft, reducing opportunistic loss.",
+              "incorrect": "Cable locks increase effort and time required for theft, reducing opportunistic loss."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-effectiveness-q-he2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-effectiveness:he2",
+            "sourceQuestionId": "he2",
+            "prompt": "Which limitation should be considered for secure storage controls?",
+            "options": [
+              {
+                "id": "a",
+                "label": "They involve procurement, space and process overhead, so they must be proportionate"
+              },
+              {
+                "id": "b",
+                "label": "They are free and need no maintenance"
+              },
+              {
+                "id": "c",
+                "label": "They block all remote attacks by default"
+              },
+              {
+                "id": "d",
+                "label": "They remove the need for access-control decisions"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Practical adoption requires cost, usability and workflow considerations.",
+              "incorrect": "Practical adoption requires cost, usability and workflow considerations."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-hardware-effectiveness-q-he3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-hardware-effectiveness:he3",
+            "sourceQuestionId": "he3",
+            "prompt": "Why are hardware controls alone insufficient for cyber security?",
+            "options": [
+              {
+                "id": "a",
+                "label": "They do not directly address many remote attack paths such as exploited software flaws"
+              },
+              {
+                "id": "b",
+                "label": "They make network security irrelevant"
+              },
+              {
+                "id": "c",
+                "label": "They eliminate insider misuse risk"
+              },
+              {
+                "id": "d",
+                "label": "They remove need for backups and logging"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Hardware controls protect assets physically but do not replace software and operational controls.",
+              "incorrect": "Hardware controls protect assets physically but do not replace software and operational controls."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-software-effectiveness",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Effectiveness of Software Controls",
+        "status": "available",
+        "summary": "Evaluate software control limitations and maintenance needs.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-effectiveness-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Effectiveness of Software Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-effectiveness-q-se1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-effectiveness:se1",
+            "sourceQuestionId": "se1",
+            "prompt": "Why can firewall controls fail in practice?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Rules may be misconfigured or not reviewed against changing services"
+              },
+              {
+                "id": "b",
+                "label": "Firewalls cannot process network traffic"
+              },
+              {
+                "id": "c",
+                "label": "Firewalls are only decorative"
+              },
+              {
+                "id": "d",
+                "label": "Firewalls are unrelated to policy decisions"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Configuration drift and poor review can create unintended exposure.",
+              "incorrect": "Configuration drift and poor review can create unintended exposure."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-effectiveness-q-se2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-effectiveness:se2",
+            "sourceQuestionId": "se2",
+            "prompt": "Why does anti-malware need regular updates?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Definitions and detection logic must keep pace with evolving threats"
+              },
+              {
+                "id": "b",
+                "label": "Updates are only for improving interface colours"
+              },
+              {
+                "id": "c",
+                "label": "Updated tools no longer need any monitoring"
+              },
+              {
+                "id": "d",
+                "label": "Updates remove need for user awareness"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Stale signatures and engines reduce detection effectiveness.",
+              "incorrect": "Stale signatures and engines reduce detection effectiveness."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-software-effectiveness-q-se3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-software-effectiveness:se3",
+            "sourceQuestionId": "se3",
+            "prompt": "What is a realistic statement about patching and software risk?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Patching reduces known vulnerabilities but does not remove all risk, especially where unknown flaws or misconfigurations remain"
+              },
+              {
+                "id": "b",
+                "label": "Patching guarantees complete immunity from incidents"
+              },
+              {
+                "id": "c",
+                "label": "Patching is optional if anti-malware is installed"
+              },
+              {
+                "id": "d",
+                "label": "Patching matters only for public websites"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Security maintenance lowers risk but does not eliminate it entirely.",
+              "incorrect": "Security maintenance lowers risk but does not eliminate it entirely."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-limitations-tradeoffs",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Limitations and Trade-offs",
+        "status": "available",
+        "summary": "Balance security decisions against usability, cost and availability.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-limitations-tradeoffs-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Limitations and Trade-offs",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-limitations-tradeoffs-q-lt1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-limitations-tradeoffs:lt1",
+            "sourceQuestionId": "lt1",
+            "prompt": "A small clinic considers biometric gates for every room. Which is the most proportionate first step?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Prioritise controls for highest-risk areas first, then assess cost-benefit before broader rollout"
+              },
+              {
+                "id": "b",
+                "label": "Deploy across all rooms immediately regardless of risk"
+              },
+              {
+                "id": "c",
+                "label": "Avoid any physical controls to save all costs"
+              },
+              {
+                "id": "d",
+                "label": "Use only one shared password for every room"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Proportionate security starts with highest risk and practical constraints.",
+              "incorrect": "Proportionate security starts with highest risk and practical constraints."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-limitations-tradeoffs-q-lt2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-limitations-tradeoffs:lt2",
+            "sourceQuestionId": "lt2",
+            "prompt": "Why can highly restrictive controls reduce security if poorly implemented?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Users may bypass controls informally if workflows become impractical"
+              },
+              {
+                "id": "b",
+                "label": "Restrictions always improve compliance regardless of context"
+              },
+              {
+                "id": "c",
+                "label": "Usability has no link to security outcomes"
+              },
+              {
+                "id": "d",
+                "label": "Operational availability is irrelevant in healthcare"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Unworkable controls can drive unsafe workarounds and new vulnerabilities.",
+              "incorrect": "Unworkable controls can drive unsafe workarounds and new vulnerabilities."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-limitations-tradeoffs-q-lt3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-limitations-tradeoffs:lt3",
+            "sourceQuestionId": "lt3",
+            "prompt": "Which recommendation best balances availability and patching risk for a critical service?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Use tested staged deployment with rollback planning and scheduled maintenance windows"
+              },
+              {
+                "id": "b",
+                "label": "Delay all patches indefinitely to avoid any change"
+              },
+              {
+                "id": "c",
+                "label": "Patch instantly in production with no testing or rollback"
+              },
+              {
+                "id": "d",
+                "label": "Disable monitoring during patch windows"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Staged rollout with rollback planning reduces both security and operational risk.",
+              "incorrect": "Staged rollout with rollback planning reduces both security and operational risk."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-limitations-tradeoffs-q-lt4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-limitations-tradeoffs:lt4",
+            "sourceQuestionId": "lt4",
+            "prompt": "Which choice best reflects proportionate control selection for a medium-risk internal file share?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Role-based permissions, access logging and periodic review rather than extreme restrictions that block normal work"
+              },
+              {
+                "id": "b",
+                "label": "Open anonymous access to avoid support requests"
+              },
+              {
+                "id": "c",
+                "label": "Permanent full lockdown with no authorised access process"
+              },
+              {
+                "id": "d",
+                "label": "No control because file shares are low profile"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Proportionate controls should reduce risk without creating avoidable operational failure.",
+              "incorrect": "Proportionate controls should reduce risk without creating avoidable operational failure."
+            },
+            "sourceType": "single"
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-weaknesses-in-controls",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Identifying Weaknesses in Existing Controls",
+        "status": "available",
+        "summary": "Distinguish missing controls from weak implementation.",
+        "href": null,
+        "activityType": "Classification",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-weaknesses-in-controls-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Identifying Weaknesses in Existing Controls",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-weaknesses-in-controls-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "This organisation has controls on paper, but incidents continue. Identify whether each issue is a missing control or an ineffective implementation."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-weaknesses-in-controls-map",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-weaknesses-in-controls:map",
+            "sourceQuestionId": "map",
+            "prompt": "Classify each finding.",
+            "categories": [
+              {
+                "id": "missing-control",
+                "label": "Missing control"
+              },
+              {
+                "id": "ineffective-implementation",
+                "label": "Ineffective implementation of existing control"
+              }
+            ],
+            "items": [
+              {
+                "id": "wc1",
+                "text": "Policy requires anti-malware on all endpoints, but 30% of laptops have outdated definitions.",
+                "correctCategoryId": "ineffective-implementation",
+                "explanation": "Control exists but is not consistently maintained."
+              },
+              {
+                "id": "wc2",
+                "text": "Visitors can enter a restricted office because there is no sign-in process at reception.",
+                "correctCategoryId": "missing-control",
+                "explanation": "A basic access-control procedure is absent."
+              },
+              {
+                "id": "wc3",
+                "text": "Firewall is installed, but default allow-any outbound rule has not been reviewed for two years.",
+                "correctCategoryId": "ineffective-implementation",
+                "explanation": "Control exists but configuration is weak."
+              },
+              {
+                "id": "wc4",
+                "text": "Critical patch alerts are received, but there is no formal patch testing or deployment workflow.",
+                "correctCategoryId": "missing-control",
+                "explanation": "A governance process control is missing."
+              }
+            ],
+            "feedback": {
+              "correct": "Classifying root causes helps choose practical improvements.",
+              "incorrect": "Classifying root causes helps choose practical improvements."
+            }
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-weaknesses-in-controls-wc-justify",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-weaknesses-in-controls:wc-justify",
+            "sourceQuestionId": "wc-justify",
+            "prompt": "Pick one finding and explain one improvement that addresses the root cause.",
+            "minChars": 100,
+            "guidance": "State whether you are fixing absence or poor implementation."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-recommending-improvements",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Recommending Security Improvements",
+        "status": "available",
+        "summary": "Recommend proportionate layered controls for a resource-constrained organisation.",
+        "href": null,
+        "activityType": "Guided learning",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-recommending-improvements-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Recommending Security Improvements",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-recommending-improvements-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "A small charity with two offices has limited budget and mixed legacy devices. It has had laptop losses and repeated malware alerts. Recommend a practical control set."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-recommending-improvements-q-ri1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-recommending-improvements:ri1",
+            "sourceQuestionId": "ri1",
+            "prompt": "Which recommendation best reflects a proportionate layered approach for this scenario?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Prioritise secure storage and cable locks for mobile devices, enforce endpoint anti-malware updates, and implement risk-based patch scheduling with verification"
+              },
+              {
+                "id": "b",
+                "label": "Spend the full budget on one premium appliance and postpone all operational controls"
+              },
+              {
+                "id": "c",
+                "label": "Focus only on awareness posters and avoid technical controls"
+              },
+              {
+                "id": "d",
+                "label": "Disable updates to avoid compatibility checks"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "This combines physical/hardware/software controls targeted at the stated risks and constraints.",
+              "incorrect": "This combines physical/hardware/software controls targeted at the stated risks and constraints."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-recommending-improvements-q-ri2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-recommending-improvements:ri2",
+            "sourceQuestionId": "ri2",
+            "prompt": "Which factor should most influence the first implementation phase?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Risk severity and likely impact on critical services"
+              },
+              {
+                "id": "b",
+                "label": "Which control has the most marketing claims"
+              },
+              {
+                "id": "c",
+                "label": "Which control has the longest product name"
+              },
+              {
+                "id": "d",
+                "label": "Which control was used in an unrelated industry"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Prioritisation should be risk-led and context-specific.",
+              "incorrect": "Prioritisation should be risk-led and context-specific."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-recommending-improvements-ri3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-recommending-improvements:ri3",
+            "sourceQuestionId": "ri3",
+            "prompt": "Write a short recommendation (around 5-7 lines) that justifies two controls for this organisation, including one trade-off.",
+            "minChars": 140,
+            "guidance": "Name the risk, the controls, and one practical trade-off."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-ocr-answer-improvement",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "OCR Answer Improvement: Controls",
+        "status": "available",
+        "summary": "Improve weak answers by adding missing reasoning and scenario linkage.",
+        "href": null,
+        "activityType": "OCR practice",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-answer-improvement-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "OCR Answer Improvement",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-answer-improvement-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Review weak responses and identify what is missing for stronger marks. Then improve one response using scenario-specific reasoning."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-answer-improvement-q-ai1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-ocr-answer-improvement:ai1",
+            "sourceQuestionId": "ai1",
+            "prompt": "A weak answer says: \"Use a firewall.\" What is the key missing element for an Explain question?",
+            "options": [
+              {
+                "id": "a",
+                "label": "How the firewall reduces the specific risk in the scenario and what limitation remains"
+              },
+              {
+                "id": "b",
+                "label": "The exact product brand name"
+              },
+              {
+                "id": "c",
+                "label": "A sentence saying \"this is secure\""
+              },
+              {
+                "id": "d",
+                "label": "A list of unrelated controls with no context"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Explain responses need mechanism and context, not just naming a control.",
+              "incorrect": "Explain responses need mechanism and context, not just naming a control."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-answer-improvement-q-ai2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "retry": true,
+            "questionId": "week8-ocr-answer-improvement:ai2",
+            "sourceQuestionId": "ai2",
+            "prompt": "A response lists one advantage of biometrics but ignores downsides. Which command word is most likely being under-fulfilled?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Discuss"
+              },
+              {
+                "id": "b",
+                "label": "Identify"
+              },
+              {
+                "id": "c",
+                "label": "Name"
+              },
+              {
+                "id": "d",
+                "label": "Define"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Discuss requires consideration of more than one relevant perspective.",
+              "incorrect": "Discuss requires consideration of more than one relevant perspective."
+            },
+            "sourceType": "single"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-ocr-answer-improvement-ai3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-ocr-answer-improvement:ai3",
+            "sourceQuestionId": "ai3",
+            "prompt": "Improve this answer for a Justify question: \"Use patching because it is good.\" Write a stronger scenario-linked response.",
+            "minChars": 140,
+            "guidance": "Include decision rationale, context, and consequence."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week8-extended-scenario-questions",
+      "version": "1.0.0",
+      "metadata": {
+        "title": "Extended Scenario-Based Examination Questions",
+        "status": "available",
+        "summary": "Extended Explain, Discuss and Justify responses using review-style marking.",
+        "href": null,
+        "activityType": "Exam-style writing",
+        "runtimeGlobal": null
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO3"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-extended-scenario-questions-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Extended Scenario-Based Questions",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-extended-scenario-questions-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Scenario: A multi-site healthcare provider has periodic unauthorised office entry, inconsistent endpoint updates and ageing devices. It must maintain availability while reducing incident risk."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-extended-scenario-questions-prompts",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "callout",
+          "content": {
+            "text": "Q1 Explain (6 marks): Explain how a layered set of physical, hardware and software controls would reduce cyber security incident risk for this organisation.\nQ2 Justify (6 marks): Justify a proportionate implementation plan for these controls, considering cost, usability and operational continuity."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-extended-scenario-questions-ex1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-extended-scenario-questions:ex1",
+            "sourceQuestionId": "ex1",
+            "prompt": "Q1 Explain (6 marks): Write your response.",
+            "minChars": 220,
+            "guidance": "Cover how controls work together, limitations, and consequence for risk."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-extended-scenario-questions-ex2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week8-extended-scenario-questions:ex2",
+            "sourceQuestionId": "ex2",
+            "prompt": "Q2 Justify (6 marks): Write your response.",
+            "minChars": 220,
+            "guidance": "Justify sequencing and trade-offs with clear scenario links."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week8-extended-scenario-questions-ex-review",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "reflection",
+          "content": {
+            "formative": true,
+            "questionId": "week8-extended-scenario-questions:ex-review",
+            "sourceQuestionId": "ex-review",
+            "prompt": "Use self-review: identify one strength and one improvement in your response before submission."
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
       "id": "u3-lo12-timed-mini-mock",
       "version": "0.1.0",
       "metadata": {
@@ -23685,293 +27086,420 @@
         }
       },
       "relationships": {
-        "learningOutcomes": ["LO1"],
+        "learningOutcomes": [
+          "LO1"
+        ],
         "assignment": "formative-practice",
         "questions": [],
         "assets": []
       },
       "blocks": [
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-1-scenario", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "paragraph", "content": {"text": "Explain. 3 marks. Ash Lane Accountants emailed a client's tax return to a different client by mistake."}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-1", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "short-response", "content": {"questionId": "u3-lo12-timed-mini-mock:mm-1", "prompt": "Explain which cyber security aim has failed, and one consequence for the client whose return was sent.", "maxMarks": 3, "minChars": 1}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-2-scenario", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "paragraph", "content": {"text": "Describe. 4 marks. Harbour Leisure Centre lets coaches book courts on a website. The booking password is the centre's postcode, and it has not been changed since the website opened."}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-2", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "short-response", "content": {"questionId": "u3-lo12-timed-mini-mock:mm-2", "prompt": "Describe one threat to the booking website and one vulnerability in the way the password is managed.", "maxMarks": 4, "minChars": 1}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-3-scenario", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "paragraph", "content": {"text": "Identify. 3 marks. A former warehouse supervisor at Plover Retail still knows the stock-system password. After being dismissed, they delete two days of stock records."}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-3", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "short-response", "content": {"questionId": "u3-lo12-timed-mini-mock:mm-3", "prompt": "Identify the type of attacker and state the motivation shown in the scenario.", "maxMarks": 3, "minChars": 1}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-4-scenario", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "paragraph", "content": {"text": "Explain. 4 marks. Westfield College sends course offers in the first week of March. That week the admissions system is encrypted and staff cannot open the offer letters."}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-4", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "short-response", "content": {"questionId": "u3-lo12-timed-mini-mock:mm-4", "prompt": "Explain two impacts on Westfield College and its applicants.", "maxMarks": 4, "minChars": 1}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-5-scenario", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "paragraph", "content": {"text": "Discuss. 6 marks. Kindling Trust keeps a list of people who donate each month. A volunteer posts a screenshot of that list, including names and amounts, on the charity's social media account."}},
-        {"schema": "lp.content.block", "schemaVersion": "0.1.0", "id": "u3-lo12-timed-mini-mock-mm-5", "version": "0.1.0", "metadata": {}, "relationships": {}, "type": "short-response", "content": {"questionId": "u3-lo12-timed-mini-mock:mm-5", "prompt": "Discuss the legal and operational issues this creates for Kindling Trust.", "maxMarks": 6, "minChars": 1}}
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-1-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Explain. 3 marks. Ash Lane Accountants emailed a client's tax return to a different client by mistake."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-timed-mini-mock:mm-1",
+            "prompt": "Explain which cyber security aim has failed, and one consequence for the client whose return was sent.",
+            "maxMarks": 3,
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-2-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Describe. 4 marks. Harbour Leisure Centre lets coaches book courts on a website. The booking password is the centre's postcode, and it has not been changed since the website opened."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-timed-mini-mock:mm-2",
+            "prompt": "Describe one threat to the booking website and one vulnerability in the way the password is managed.",
+            "maxMarks": 4,
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-3-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Identify. 3 marks. A former warehouse supervisor at Plover Retail still knows the stock-system password. After being dismissed, they delete two days of stock records."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-timed-mini-mock:mm-3",
+            "prompt": "Identify the type of attacker and state the motivation shown in the scenario.",
+            "maxMarks": 3,
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-4-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Explain. 4 marks. Westfield College sends course offers in the first week of March. That week the admissions system is encrypted and staff cannot open the offer letters."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-timed-mini-mock:mm-4",
+            "prompt": "Explain two impacts on Westfield College and its applicants.",
+            "maxMarks": 4,
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-5-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Discuss. 6 marks. Kindling Trust keeps a list of people who donate each month. A volunteer posts a screenshot of that list, including names and amounts, on the charity's social media account."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-timed-mini-mock-mm-5",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-timed-mini-mock:mm-5",
+            "prompt": "Discuss the legal and operational issues this creates for Kindling Trust.",
+            "maxMarks": 6,
+            "minChars": 1
+          }
+        }
       ]
     },
-  {
-    "schema": "lp.content.activity",
-    "schemaVersion": "0.1.0",
-    "id": "u3-lo12-answer-writing",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "OCR Answer-Writing Practice",
-      "cataloguePlacement": "unscheduled",
-      "summary": "Guided practice. Compare your answer after you have written it. This is not timed and it is not marked.",
-      "status": "planned"
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "u3-lo12-answer-writing",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "OCR Answer-Writing Practice",
+        "cataloguePlacement": "unscheduled",
+        "summary": "Guided practice. Compare your answer after you have written it. This is not timed and it is not marked.",
+        "status": "planned"
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "LO1"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-1-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Riverside College lets several students use one shared library login to print coursework."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-1",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-answer-writing:aw-1",
+            "prompt": "Identify two cyber security aims that this arrangement puts at risk.",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-2-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Harbour Books uses one till password, written on a note beside the till. Weekend staff all know it."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-2",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-answer-writing:aw-2",
+            "prompt": "Describe one vulnerability in this arrangement.",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-3-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Greenpath is a small charity. It keeps supporters' bank details so it can claim Gift Aid. A former volunteer left after a dispute about hours."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-3",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-answer-writing:aw-3",
+            "prompt": "Explain why the former volunteer could be a threat to Greenpath, and what they might target.",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-4-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Larkspur Florist takes online orders for a busy Saturday. On Friday night the website and the card machine both stop working. The paper order book is in the shop."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-4",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-answer-writing:aw-4",
+            "prompt": "Describe two impacts on Larkspur if the website and card machine stay unavailable through Saturday.",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-5-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Meadow Sixth Form emailed staff a message that looked like the headteacher asking them to open 'updated registers'. Several staff have not been shown how to check a sender's address. The attachment was malware."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-5",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-answer-writing:aw-5",
+            "prompt": "Explain the threat and the vulnerability in this incident. Use the scenario.",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-6-scenario",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Kiln & Co is a small pottery shop. Customer names and delivery addresses were copied and a message arrived demanding payment to stop them being published. The shop has one owner, who also packs the orders."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-answer-writing-aw-6",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-answer-writing:aw-6",
+            "prompt": "Discuss the issues the owner should consider before deciding whether to pay.",
+            "minChars": 1
+          }
+        }
+      ]
     },
-    "relationships": {
-      "learningOutcomes": [
-        "LO1"
-      ],
-      "assignment": "formative-practice",
-      "questions": [],
-      "assets": []
-    },
-    "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-1-scenario",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Riverside College lets several students use one shared library login to print coursework."
-        }
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "u3-lo12-reflection",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Immediate Reflection",
+        "cataloguePlacement": "unscheduled",
+        "summary": "Your own review after the mini-mock. It does not show a mark.",
+        "status": "planned"
       },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-1",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-answer-writing:aw-1",
-          "prompt": "Identify two cyber security aims that this arrangement puts at risk.",
-          "minChars": 1
-        }
+      "relationships": {
+        "learningOutcomes": [
+          "LO1"
+        ],
+        "assignment": "formative-practice",
+        "questions": [],
+        "assets": []
       },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-2-scenario",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Harbour Books uses one till password, written on a note beside the till. Weekend staff all know it."
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-reflection-topic",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-reflection:topic",
+            "prompt": "Which topic did you find most difficult?",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-reflection-command",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-reflection:command",
+            "prompt": "Which examination command word did you find most difficult?",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-reflection-time",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-reflection:time",
+            "prompt": "Did you manage your time?",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-reflection-improve",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-reflection:improve",
+            "prompt": "What do you think you need to improve?",
+            "minChars": 1
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "u3-lo12-reflection-revise",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "questionId": "u3-lo12-reflection:revise",
+            "prompt": "Identify two topics you will revise before the mock examination.",
+            "minChars": 1
+          }
         }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-2",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-answer-writing:aw-2",
-          "prompt": "Describe one vulnerability in this arrangement.",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-3-scenario",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Greenpath is a small charity. It keeps supporters' bank details so it can claim Gift Aid. A former volunteer left after a dispute about hours."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-3",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-answer-writing:aw-3",
-          "prompt": "Explain why the former volunteer could be a threat to Greenpath, and what they might target.",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-4-scenario",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Larkspur Florist takes online orders for a busy Saturday. On Friday night the website and the card machine both stop working. The paper order book is in the shop."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-4",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-answer-writing:aw-4",
-          "prompt": "Describe two impacts on Larkspur if the website and card machine stay unavailable through Saturday.",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-5-scenario",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Meadow Sixth Form emailed staff a message that looked like the headteacher asking them to open 'updated registers'. Several staff have not been shown how to check a sender's address. The attachment was malware."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-5",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-answer-writing:aw-5",
-          "prompt": "Explain the threat and the vulnerability in this incident. Use the scenario.",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-6-scenario",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Kiln & Co is a small pottery shop. Customer names and delivery addresses were copied and a message arrived demanding payment to stop them being published. The shop has one owner, who also packs the orders."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-answer-writing-aw-6",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-answer-writing:aw-6",
-          "prompt": "Discuss the issues the owner should consider before deciding whether to pay.",
-          "minChars": 1
-        }
-      }
-    ]
-  },
-  {
-    "schema": "lp.content.activity",
-    "schemaVersion": "0.1.0",
-    "id": "u3-lo12-reflection",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "Immediate Reflection",
-      "cataloguePlacement": "unscheduled",
-      "summary": "Your own review after the mini-mock. It does not show a mark.",
-      "status": "planned"
-    },
-    "relationships": {
-      "learningOutcomes": [
-        "LO1"
-      ],
-      "assignment": "formative-practice",
-      "questions": [],
-      "assets": []
-    },
-    "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-reflection-topic",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-reflection:topic",
-          "prompt": "Which topic did you find most difficult?",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-reflection-command",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-reflection:command",
-          "prompt": "Which examination command word did you find most difficult?",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-reflection-time",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-reflection:time",
-          "prompt": "Did you manage your time?",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-reflection-improve",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-reflection:improve",
-          "prompt": "What do you think you need to improve?",
-          "minChars": 1
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "u3-lo12-reflection-revise",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "questionId": "u3-lo12-reflection:revise",
-          "prompt": "Identify two topics you will revise before the mock examination.",
-          "minChars": 1
-        }
-      }
-    ]
-  }
+      ]
+    }
   ]
 }

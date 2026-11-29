@@ -184,7 +184,27 @@
       "week7-testing-matching",
       "week7-recommendation-practice",
       "week7-ocr-question-practice",
-      "week7-answer-improvement"
+      "week7-answer-improvement",
+      "week8-session1-retrieval",
+      "week8-control-categories",
+      "week8-physical-controls",
+      "week8-hardware-controls",
+      "week8-software-controls",
+      "week8-patch-management",
+      "week8-classifying-controls",
+      "week8-selecting-controls",
+      "week8-northbank-controls-scenario",
+      "week8-ocr-short-answer-practice",
+      "week8-session2-retrieval",
+      "week8-layered-security",
+      "week8-physical-effectiveness",
+      "week8-hardware-effectiveness",
+      "week8-software-effectiveness",
+      "week8-limitations-tradeoffs",
+      "week8-weaknesses-in-controls",
+      "week8-recommending-improvements",
+      "week8-ocr-answer-improvement",
+      "week8-extended-scenario-questions"
     ])
   });
 })();
