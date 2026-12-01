@@ -12,6 +12,7 @@
 ## Implementation
 
 - Feature branch: `feat/unit3-week-9-data-protection-encryption`
+- Implementation commit: `34c7f7ccc34c37f700bb115bd63a0783f8568de2`
 - Base production frontend merge SHA: `c291c3e0f12a27854f226e70198a5e918f6d0a36`
 - Active production publication at implementation start: `0.3.3`
 - Do **not** confuse with T Level package versioning
