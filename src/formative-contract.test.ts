@@ -164,7 +164,7 @@ describe("formative contract mapping", () => {
         formative: true,
         questionId: "week8-session1-retrieval:s1r1",
         sourceQuestionId: "s1r1"
-      }
+      } as { formative: boolean; questionId: string; sourceQuestionId: string }
     })).toBe("week8-session1-retrieval:s1r1");
   });
 
