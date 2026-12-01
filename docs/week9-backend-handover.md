@@ -13,8 +13,10 @@
 
 - Feature branch: `feat/unit3-week-9-data-protection-encryption`
 - Implementation commit: `34c7f7ccc34c37f700bb115bd63a0783f8568de2`
-- Base production frontend merge SHA: `c291c3e0f12a27854f226e70198a5e918f6d0a36`
-- Active production publication at implementation start: `0.3.3`
+- Latest branch tip (synced to production hotfix baseline): `93310bcaf1903262297c84f1ef15927377c805d5`
+- Formative question-key hotfix cherry-pick: `d15971e` (from approved `48444d4`); typing follow-up via production merge `ab02643` / `4b454a1`
+- Base production frontend merge SHA: `4b454a1361c6f2f856c118cd6237d9581cc7627b`
+- Active production publication after Week 8 hotfix restore: `0.3.5`
 - Do **not** confuse with T Level package versioning
 
 ## Versioning
@@ -25,7 +27,7 @@
 | Curriculum entity | `0.2.0` | **`0.3.0`** |
 | Hub entity | `0.2.0` | **`0.3.0`** |
 | Root hub `hubVersion` | `0.3.0` | **`0.4.0`** |
-| Production active publication | `0.3.3` | next publish must be **`> 0.3.3`** (recommend `0.4.0`) |
+| Production active publication | `0.3.5` | next publish must be **`> 0.3.5`** (recommend `0.4.0`) |
 | `source_package_version` | `0.1.0` | keep `0.1.0` unless platform contract changes |
 
 ## Week 9 visibility configuration
@@ -261,10 +263,10 @@ Run against checksum `5c60302c61252f3b01cb0de2bc1b6435f3919c4c84dd2bded8a38b4861
 
 ## Production release sequence (later; not part of this task)
 
-1. Confirm production Unit 3 still on publication `0.3.3` (or current live) and remediations remain present.
+1. Confirm production Unit 3 still on publication `0.3.5` (or current live) and remediations remain present.
 2. Verify payload SHA `5c60302c…`.
 3. Complete isolated backend revalidation of the planned Week 9 payload.
-4. Publish publication `package_version` **`> 0.3.3`** (recommend `0.4.0`) with `source_package_version=0.1.0`.
+4. Publish publication `package_version` **`> 0.3.5`** (recommend `0.4.0`) with `source_package_version=0.1.0`.
 5. Verify projection, marking coverage/alignment, planned Week 9 visibility, Week 8 still available, assignment bootstrap.
 6. Deploy frontend containing the Week 9 feature commit.
 7. Activate Week 9 via `set_session_visibility` when teaching is ready.
