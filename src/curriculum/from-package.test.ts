@@ -33,7 +33,7 @@ afterEach(() => {
 
 describe("Unit 3 package hydration", () => {
   it("enables catalogue weeks 1–7 with slug maps for every week", () => {
-    expect(CATALOGUE_WEEKS).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    expect(CATALOGUE_WEEKS).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9]);
     CATALOGUE_WEEKS.forEach((week) => {
       expect(isCatalogueWeek(week)).toBe(true);
       expect(Object.keys(WEEK_ACTIVITY_SLUGS[week] || {}).length).toBeGreaterThan(0);

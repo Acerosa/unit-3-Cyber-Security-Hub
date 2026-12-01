@@ -8,7 +8,7 @@ import {
 } from "@learning-platform/ui";
 import type { ContentPackage, WeekPageModel } from "../curriculum/from-package";
 
-export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8];
+export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
 
 export function isCatalogueWeek(week: number): boolean {
   return CATALOGUE_WEEKS.includes(week);
@@ -22,7 +22,8 @@ export const CATALOGUE_PROGRESS_SCRIPTS: Record<number, string[]> = {
   5: ["js/week5-progress.js", "js/core/backend-progress.js"],
   6: ["js/week6-progress.js", "js/core/backend-progress.js"],
   7: ["js/week7-progress.js", "js/core/backend-progress.js"],
-  8: ["js/core/backend-progress.js"]
+  8: ["js/core/backend-progress.js"],
+  9: ["js/core/backend-progress.js"]
 };
 
 /**
@@ -193,6 +194,28 @@ export const WEEK_ACTIVITY_SLUGS: Record<number, Record<string, string>> = {
     "week8-recommending-improvements": "recommending-improvements",
     "week8-ocr-answer-improvement": "ocr-answer-improvement",
     "week8-extended-scenario-questions": "extended-scenario-questions"
+  },
+  9: {
+    "week9-session1-retrieval": "session1-retrieval",
+    "week9-why-protect-data": "why-protect-data",
+    "week9-data-at-rest": "data-at-rest",
+    "week9-data-in-transit": "data-in-transit",
+    "week9-data-in-use": "data-in-use",
+    "week9-cloud-data-protection": "cloud-data-protection",
+    "week9-access-controls-least-privilege": "access-controls-least-privilege",
+    "week9-mobile-removable-storage": "mobile-removable-storage",
+    "week9-northbank-data-protection-scenario": "northbank-data-protection-scenario",
+    "week9-ocr-data-protection-practice": "ocr-data-protection-practice",
+    "week9-encryption-fundamentals": "encryption-fundamentals",
+    "week9-plaintext-ciphertext-keys": "plaintext-ciphertext-keys",
+    "week9-symmetric-encryption": "symmetric-encryption",
+    "week9-asymmetric-encryption": "asymmetric-encryption",
+    "week9-comparing-encryption-methods": "comparing-encryption-methods",
+    "week9-hashing-integrity": "hashing-integrity",
+    "week9-encryption-applications": "encryption-applications",
+    "week9-encryption-limitations": "encryption-limitations",
+    "week9-northbank-encryption-scenario": "northbank-encryption-scenario",
+    "week9-ocr-encryption-exam-practice": "ocr-encryption-exam-practice"
   }
 };
 

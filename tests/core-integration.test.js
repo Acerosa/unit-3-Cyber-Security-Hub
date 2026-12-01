@@ -26,7 +26,7 @@ function routeFiles() {
     "exam-practice/mini-mock/index.html",
     "exam-practice/reflection/index.html"
   ];
-  for (let week = 1; week <= 8; week += 1) {
+  for (let week = 1; week <= 9; week += 1) {
     const base = path.join(root, `week-${week}`);
     const visit = (directory) => {
       fs.readdirSync(directory, { withFileTypes: true }).forEach((entry) => {
@@ -261,7 +261,7 @@ test("canonical manifest declares the active Phase 1 contracts", () => {
 
 test("all static learner routes are Vite shells that mount the React hub", () => {
   const routes = routeFiles();
-  assert.equal(routes.length, 179);
+  assert.equal(routes.length, 200);
   routes.forEach((route) => {
     const html = read(route);
     assert.match(html, /id="root"/, route);
@@ -307,8 +307,8 @@ test("the Cyber registry still contains all 80 activities", () => {
   const sandbox = { window: {} };
   vm.createContext(sandbox);
   vm.runInContext(read("js/config/supabase-config.js"), sandbox);
-  assert.equal(sandbox.window.SUPABASE_CONFIG.enabledActivities.length, 148);
-  assert.equal(new Set(sandbox.window.SUPABASE_CONFIG.enabledActivities).size, 148);
+  assert.equal(sandbox.window.SUPABASE_CONFIG.enabledActivities.length, 168);
+  assert.equal(new Set(sandbox.window.SUPABASE_CONFIG.enabledActivities).size, 168);
 });
 
 test("shared-backend payloads reject browser-authoritative identity", () => {

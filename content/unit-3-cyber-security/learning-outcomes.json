@@ -16,7 +16,7 @@
     "version": "0.1.0",
     "metadata": {
       "title": "Understand measures used to protect against cyber security incidents",
-      "coverageNote": "Week 7 formative coverage focuses on 3.1 cyber security risk management and 3.2 testing and monitoring measures."
+      "coverageNote": "Week 7 formative coverage focuses on 3.1 cyber security risk management and 3.2 testing and monitoring measures. Week 8 covers 3.3 physical, hardware and software controls. Week 9 covers 3.3 data controls (in use, at rest, in transit, in the cloud), encryption applications, cryptography fundamentals, device/media protections, and related access-management procedures."
     },
     "relationships": {}
   }

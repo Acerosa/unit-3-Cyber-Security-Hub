@@ -157,7 +157,7 @@
       "week": null,
       "activity": "cyber-security",
       "activityId": "u3-cyber-security-knowledge-report",
-      "title": "Cyber Security Knowledge Report — Unit 3 Cyber Security Hub",
+      "title": "Cyber Security Knowledge Report \u2014 Unit 3 Cyber Security Hub",
       "description": "Timed cyber security knowledge report. 30 minutes, minimum 500 words.",
       "heading": "Cyber Security Knowledge Report",
       "subtitle": "A timed opportunity to demonstrate what you have learned so far.",
@@ -172,7 +172,7 @@
       "week": null,
       "activity": "",
       "activityId": "",
-      "title": "Knowledge Reports — Unit 3 Cyber Security Hub",
+      "title": "Knowledge Reports \u2014 Unit 3 Cyber Security Hub",
       "description": "Timed knowledge reports for OCR Level 3 IT Unit 3 Cyber Security.",
       "heading": "Knowledge Reports",
       "subtitle": "A timed opportunity to demonstrate what you have learned so far.",
@@ -187,7 +187,7 @@
       "week": null,
       "activity": "",
       "activityId": "",
-      "title": "Resources — Unit 3 Cyber Security Hub",
+      "title": "Resources \u2014 Unit 3 Cyber Security Hub",
       "description": "Shared resources for OCR Level 3 IT Unit 3 Cyber Security used across several weeks.",
       "heading": "Resources",
       "subtitle": "Material used across several weeks. This page does not replace the weekly learner journeys.",
@@ -1060,7 +1060,7 @@
       "title": "Week 2: Threats and Vulnerabilities",
       "description": "Week 2 overview for OCR Level 3 IT Unit 3 Cyber Security: threats, vulnerabilities, malware and examination practice.",
       "heading": "Week 2: Threats and Vulnerabilities",
-      "subtitle": "LO2 — Understand the issues surrounding cyber security. A threat exploits a vulnerability\n      to cause a cyber security incident.",
+      "subtitle": "LO2 \u2014 Understand the issues surrounding cyber security. A threat exploits a vulnerability\n      to cause a cyber security incident.",
       "scripts": [
         "js/week2-progress.js",
         "js/core/backend-progress.js",
@@ -1081,7 +1081,7 @@
       "title": "TryHackMe Directed Study: MAL Malware Introductory | Week 2",
       "description": "Directed independent study for the TryHackMe MAL: Malware Introductory room.",
       "heading": "TryHackMe Directed Study: MAL: Malware Introductory",
-      "subtitle": "Directed independent study — non-scored practical resource for Week 2.",
+      "subtitle": "Directed independent study \u2014 non-scored practical resource for Week 2.",
       "scripts": [
         "week-2/data/tryhackme-resources.js",
         "js/week2-tryhackme.js",
@@ -1118,7 +1118,7 @@
       "title": "Northbank Vulnerability Analysis | Week 2",
       "description": "Analyse five Northbank scenarios: vulnerability, category, threat, incident and CIA impact.",
       "heading": "7. Northbank Vulnerability Analysis",
-      "subtitle": "Analyse five scenarios using the threat–vulnerability–incident chain.",
+      "subtitle": "Analyse five scenarios using the threat\u2013vulnerability\u2013incident chain.",
       "scripts": [
         "js/week2-progress.js",
         "js/core/backend-progress.js",
@@ -1215,9 +1215,9 @@
       "activity": "six-mark-guide",
       "activityId": "",
       "title": "Six-Mark Response Guide | Week 2",
-      "description": "Learn Point–Explanation–Contextual link for OCR six-mark explain questions at Northbank.",
+      "description": "Learn Point\u2013Explanation\u2013Contextual link for OCR six-mark explain questions at Northbank.",
       "heading": "8. Six-Mark Response Guide",
-      "subtitle": "Use Point–Explanation–Contextual link for OCR explain questions.",
+      "subtitle": "Use Point\u2013Explanation\u2013Contextual link for OCR explain questions.",
       "scripts": [
         "js/week2-progress.js",
         "js/core/backend-progress.js"
@@ -1372,7 +1372,7 @@
       "title": "Week 3: Types of Attacker",
       "description": "Week 3 overview for OCR Level 3 IT Unit 3 Cyber Security: types of attackers.",
       "heading": "Week 3: Types of Attacker",
-      "subtitle": "LO2 — Understand the issues surrounding cyber security. OCR specification section 2.2 Types of attackers. Use scenario evidence, not stereotypes.",
+      "subtitle": "LO2 \u2014 Understand the issues surrounding cyber security. OCR specification section 2.2 Types of attackers. Use scenario evidence, not stereotypes.",
       "scripts": [
         "js/week3-progress.js",
         "js/core/backend-progress.js",
@@ -1591,7 +1591,7 @@
       "title": "Week 4: Motivations and Targets",
       "description": "Week 4 overview for OCR Level 3 IT Unit 3 Cyber Security: motivations and targets.",
       "heading": "Week 4: Motivations and Targets",
-      "subtitle": "LO2 — Understand the issues surrounding cyber security. OCR specification sections 2.3 Motivation for attackers and 2.4 Targets for cyber security threats.",
+      "subtitle": "LO2 \u2014 Understand the issues surrounding cyber security. OCR specification sections 2.3 Motivation for attackers and 2.4 Targets for cyber security threats.",
       "scripts": [
         "js/week4-progress.js",
         "js/core/backend-progress.js",
@@ -1920,7 +1920,7 @@
       "title": "Week 5: Impacts of Cyber Security Incidents",
       "description": "Week 5 overview for OCR Level 3 IT Unit 3 Cyber Security: impacts of cyber security incidents.",
       "heading": "Week 5: Impacts of Cyber Security Incidents",
-      "subtitle": "LO2 — Understand the issues surrounding cyber security. OCR specification section 2.5 Impacts of cyber security incidents.",
+      "subtitle": "LO2 \u2014 Understand the issues surrounding cyber security. OCR specification section 2.5 Impacts of cyber security incidents.",
       "scripts": [
         "js/week5-progress.js",
         "js/core/backend-progress.js",
@@ -3154,6 +3154,361 @@
       "title": "weaknesses-in-controls | Week 8",
       "description": "Week 8 activity: weaknesses in controls.",
       "heading": "Weaknesses In Controls",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/index.html",
+      "view": "week",
+      "page": "week-9",
+      "section": "week-9",
+      "week": 9,
+      "activity": "",
+      "activityId": "",
+      "title": "Week 9: Data Protection and Encryption",
+      "description": "Week 9 overview for OCR Level 3 IT Unit 3 Cyber Security: data protection and encryption.",
+      "heading": "Week 9: Data Protection and Encryption",
+      "subtitle": "",
+      "scripts": [],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/session1-retrieval/index.html",
+      "view": "activity",
+      "page": "week-9-session1-retrieval",
+      "section": "week-9",
+      "week": 9,
+      "activity": "session1-retrieval",
+      "activityId": "",
+      "title": "session1-retrieval | Week 9",
+      "description": "Week 9 activity: session1 retrieval.",
+      "heading": "Session1 Retrieval",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/why-protect-data/index.html",
+      "view": "activity",
+      "page": "week-9-why-protect-data",
+      "section": "week-9",
+      "week": 9,
+      "activity": "why-protect-data",
+      "activityId": "",
+      "title": "why-protect-data | Week 9",
+      "description": "Week 9 activity: why protect data.",
+      "heading": "Why Protect Data",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/data-at-rest/index.html",
+      "view": "activity",
+      "page": "week-9-data-at-rest",
+      "section": "week-9",
+      "week": 9,
+      "activity": "data-at-rest",
+      "activityId": "",
+      "title": "data-at-rest | Week 9",
+      "description": "Week 9 activity: data at rest.",
+      "heading": "Data At Rest",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/data-in-transit/index.html",
+      "view": "activity",
+      "page": "week-9-data-in-transit",
+      "section": "week-9",
+      "week": 9,
+      "activity": "data-in-transit",
+      "activityId": "",
+      "title": "data-in-transit | Week 9",
+      "description": "Week 9 activity: data in transit.",
+      "heading": "Data In Transit",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/data-in-use/index.html",
+      "view": "activity",
+      "page": "week-9-data-in-use",
+      "section": "week-9",
+      "week": 9,
+      "activity": "data-in-use",
+      "activityId": "",
+      "title": "data-in-use | Week 9",
+      "description": "Week 9 activity: data in use.",
+      "heading": "Data In Use",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/cloud-data-protection/index.html",
+      "view": "activity",
+      "page": "week-9-cloud-data-protection",
+      "section": "week-9",
+      "week": 9,
+      "activity": "cloud-data-protection",
+      "activityId": "",
+      "title": "cloud-data-protection | Week 9",
+      "description": "Week 9 activity: cloud data protection.",
+      "heading": "Cloud Data Protection",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/access-controls-least-privilege/index.html",
+      "view": "activity",
+      "page": "week-9-access-controls-least-privilege",
+      "section": "week-9",
+      "week": 9,
+      "activity": "access-controls-least-privilege",
+      "activityId": "",
+      "title": "access-controls-least-privilege | Week 9",
+      "description": "Week 9 activity: access controls least privilege.",
+      "heading": "Access Controls Least Privilege",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/mobile-removable-storage/index.html",
+      "view": "activity",
+      "page": "week-9-mobile-removable-storage",
+      "section": "week-9",
+      "week": 9,
+      "activity": "mobile-removable-storage",
+      "activityId": "",
+      "title": "mobile-removable-storage | Week 9",
+      "description": "Week 9 activity: mobile removable storage.",
+      "heading": "Mobile Removable Storage",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/northbank-data-protection-scenario/index.html",
+      "view": "activity",
+      "page": "week-9-northbank-data-protection-scenario",
+      "section": "week-9",
+      "week": 9,
+      "activity": "northbank-data-protection-scenario",
+      "activityId": "",
+      "title": "northbank-data-protection-scenario | Week 9",
+      "description": "Week 9 activity: northbank data protection scenario.",
+      "heading": "Northbank Data Protection Scenario",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/ocr-data-protection-practice/index.html",
+      "view": "activity",
+      "page": "week-9-ocr-data-protection-practice",
+      "section": "week-9",
+      "week": 9,
+      "activity": "ocr-data-protection-practice",
+      "activityId": "",
+      "title": "ocr-data-protection-practice | Week 9",
+      "description": "Week 9 activity: ocr data protection practice.",
+      "heading": "OCR Data Protection Practice",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/encryption-fundamentals/index.html",
+      "view": "activity",
+      "page": "week-9-encryption-fundamentals",
+      "section": "week-9",
+      "week": 9,
+      "activity": "encryption-fundamentals",
+      "activityId": "",
+      "title": "encryption-fundamentals | Week 9",
+      "description": "Week 9 activity: encryption fundamentals.",
+      "heading": "Encryption Fundamentals",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/plaintext-ciphertext-keys/index.html",
+      "view": "activity",
+      "page": "week-9-plaintext-ciphertext-keys",
+      "section": "week-9",
+      "week": 9,
+      "activity": "plaintext-ciphertext-keys",
+      "activityId": "",
+      "title": "plaintext-ciphertext-keys | Week 9",
+      "description": "Week 9 activity: plaintext ciphertext keys.",
+      "heading": "Plaintext Ciphertext Keys",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/symmetric-encryption/index.html",
+      "view": "activity",
+      "page": "week-9-symmetric-encryption",
+      "section": "week-9",
+      "week": 9,
+      "activity": "symmetric-encryption",
+      "activityId": "",
+      "title": "symmetric-encryption | Week 9",
+      "description": "Week 9 activity: symmetric encryption.",
+      "heading": "Symmetric Encryption",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/asymmetric-encryption/index.html",
+      "view": "activity",
+      "page": "week-9-asymmetric-encryption",
+      "section": "week-9",
+      "week": 9,
+      "activity": "asymmetric-encryption",
+      "activityId": "",
+      "title": "asymmetric-encryption | Week 9",
+      "description": "Week 9 activity: asymmetric encryption.",
+      "heading": "Asymmetric Encryption",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/comparing-encryption-methods/index.html",
+      "view": "activity",
+      "page": "week-9-comparing-encryption-methods",
+      "section": "week-9",
+      "week": 9,
+      "activity": "comparing-encryption-methods",
+      "activityId": "",
+      "title": "comparing-encryption-methods | Week 9",
+      "description": "Week 9 activity: comparing encryption methods.",
+      "heading": "Comparing Encryption Methods",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/hashing-integrity/index.html",
+      "view": "activity",
+      "page": "week-9-hashing-integrity",
+      "section": "week-9",
+      "week": 9,
+      "activity": "hashing-integrity",
+      "activityId": "",
+      "title": "hashing-integrity | Week 9",
+      "description": "Week 9 activity: hashing integrity.",
+      "heading": "Hashing Integrity",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/encryption-applications/index.html",
+      "view": "activity",
+      "page": "week-9-encryption-applications",
+      "section": "week-9",
+      "week": 9,
+      "activity": "encryption-applications",
+      "activityId": "",
+      "title": "encryption-applications | Week 9",
+      "description": "Week 9 activity: encryption applications.",
+      "heading": "Encryption Applications",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/encryption-limitations/index.html",
+      "view": "activity",
+      "page": "week-9-encryption-limitations",
+      "section": "week-9",
+      "week": 9,
+      "activity": "encryption-limitations",
+      "activityId": "",
+      "title": "encryption-limitations | Week 9",
+      "description": "Week 9 activity: encryption limitations.",
+      "heading": "Encryption Limitations",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/northbank-encryption-scenario/index.html",
+      "view": "activity",
+      "page": "week-9-northbank-encryption-scenario",
+      "section": "week-9",
+      "week": 9,
+      "activity": "northbank-encryption-scenario",
+      "activityId": "",
+      "title": "northbank-encryption-scenario | Week 9",
+      "description": "Week 9 activity: northbank encryption scenario.",
+      "heading": "Northbank Encryption Scenario",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/ocr-encryption-exam-practice/index.html",
+      "view": "activity",
+      "page": "week-9-ocr-encryption-exam-practice",
+      "section": "week-9",
+      "week": 9,
+      "activity": "ocr-encryption-exam-practice",
+      "activityId": "",
+      "title": "ocr-encryption-exam-practice | Week 9",
+      "description": "Week 9 activity: ocr encryption exam practice.",
+      "heading": "OCR Encryption Exam Practice",
       "subtitle": "",
       "scripts": [
         "js/core/backend-progress.js"

@@ -204,7 +204,27 @@
       "week8-weaknesses-in-controls",
       "week8-recommending-improvements",
       "week8-ocr-answer-improvement",
-      "week8-extended-scenario-questions"
+      "week8-extended-scenario-questions",
+      "week9-session1-retrieval",
+      "week9-why-protect-data",
+      "week9-data-at-rest",
+      "week9-data-in-transit",
+      "week9-data-in-use",
+      "week9-cloud-data-protection",
+      "week9-access-controls-least-privilege",
+      "week9-mobile-removable-storage",
+      "week9-northbank-data-protection-scenario",
+      "week9-ocr-data-protection-practice",
+      "week9-encryption-fundamentals",
+      "week9-plaintext-ciphertext-keys",
+      "week9-symmetric-encryption",
+      "week9-asymmetric-encryption",
+      "week9-comparing-encryption-methods",
+      "week9-hashing-integrity",
+      "week9-encryption-applications",
+      "week9-encryption-limitations",
+      "week9-northbank-encryption-scenario",
+      "week9-ocr-encryption-exam-practice"
     ])
   });
 })();

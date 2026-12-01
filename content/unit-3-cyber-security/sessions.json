@@ -374,7 +374,7 @@
       "title": "Session 1",
       "kind": "session",
       "sortOrder": 1,
-      "status": "planned"
+      "status": "available"
     },
     "relationships": {
       "week": "week-8",
@@ -401,7 +401,7 @@
       "title": "Session 2",
       "kind": "retrieval",
       "sortOrder": 2,
-      "status": "planned"
+      "status": "available"
     },
     "relationships": {
       "week": "week-8",
@@ -416,6 +416,60 @@
         "week8-recommending-improvements",
         "week8-ocr-answer-improvement",
         "week8-extended-scenario-questions"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-session-1",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 1: Protecting Data",
+      "kind": "session",
+      "sortOrder": 1,
+      "status": "planned"
+    },
+    "relationships": {
+      "week": "week-9",
+      "activities": [
+        "week9-session1-retrieval",
+        "week9-why-protect-data",
+        "week9-data-at-rest",
+        "week9-data-in-transit",
+        "week9-data-in-use",
+        "week9-cloud-data-protection",
+        "week9-access-controls-least-privilege",
+        "week9-mobile-removable-storage",
+        "week9-northbank-data-protection-scenario",
+        "week9-ocr-data-protection-practice"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-session-2",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 2: Encryption and Cryptography",
+      "kind": "session",
+      "sortOrder": 2,
+      "status": "planned"
+    },
+    "relationships": {
+      "week": "week-9",
+      "activities": [
+        "week9-encryption-fundamentals",
+        "week9-plaintext-ciphertext-keys",
+        "week9-symmetric-encryption",
+        "week9-asymmetric-encryption",
+        "week9-comparing-encryption-methods",
+        "week9-hashing-integrity",
+        "week9-encryption-applications",
+        "week9-encryption-limitations",
+        "week9-northbank-encryption-scenario",
+        "week9-ocr-encryption-exam-practice"
       ]
     }
   }

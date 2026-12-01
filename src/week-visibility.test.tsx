@@ -232,11 +232,12 @@ describe("Unit 3 shared week visibility", () => {
     expect(screen.getByRole("link", { name: "Open Week 4" })).toBeTruthy();
   });
 
-  it("Week 8 ships planned and stays locked in light and dark themes", () => {
-    expect(bundled.weeks?.find((week) => week.id === "week-8")?.metadata?.status).toBe("planned");
+  it("Week 8 remains available while Week 9 ships planned and stays locked in light and dark themes", () => {
+    expect(bundled.weeks?.find((week) => week.id === "week-8")?.metadata?.status).toBe("available");
+    expect(bundled.weeks?.find((week) => week.id === "week-9")?.metadata?.status).toBe("planned");
     expect(
       (bundled.sessions || [])
-        .filter((session) => session.id.startsWith("week-8-session-"))
+        .filter((session) => session.id.startsWith("week-9-session-"))
         .every((session) => session.metadata?.status === "planned")
     ).toBe(true);
 
@@ -246,16 +247,19 @@ describe("Unit 3 shared week visibility", () => {
       applyLiveCurriculum(bundled);
 
       render(<HomePage root="." livePackage={bundled} />);
-      expect(screen.queryByRole("link", { name: "Open Week 8" })).toBeNull();
+      expect(screen.getByRole("link", { name: "Open Week 8" })).toBeTruthy();
+      expect(screen.queryByRole("link", { name: "Open Week 9" })).toBeNull();
       cleanup();
 
       render(<Unit3Navigation items={buildUnit3Navigation(".", bundled)} brandTitle="Unit 3" />);
-      expect(within(screen.getByRole("navigation", { name: "Main navigation" })).queryByRole("link", { name: "Week 8" })).toBeNull();
+      const nav = within(screen.getByRole("navigation", { name: "Main navigation" }));
+      expect(nav.getByRole("link", { name: "Week 8" })).toBeTruthy();
+      expect(nav.queryByRole("link", { name: "Week 9" })).toBeNull();
       cleanup();
 
       render(
         <WeekPage
-          context={{ page: "week-8", section: "week-8", root: "..", view: "week", week: 8 }}
+          context={{ page: "week-9", section: "week-9", root: "..", view: "week", week: 9 }}
           contentReady
           adaptersReady={false}
         />
@@ -266,12 +270,12 @@ describe("Unit 3 shared week visibility", () => {
       render(
         <ActivityPage
           context={{
-            page: "week-8-physical-controls",
-            section: "week-8",
+            page: "week-9-data-at-rest",
+            section: "week-9",
             root: "..",
             view: "activity",
-            week: 8,
-            activity: "physical-controls"
+            week: 9,
+            activity: "data-at-rest"
           }}
           contentReady
           adaptersReady={false}
@@ -286,19 +290,19 @@ describe("Unit 3 shared week visibility", () => {
     document.documentElement.removeAttribute("data-theme-preference");
   });
 
-  it("admin visibility can activate Week 8 by overlaying available status", () => {
+  it("admin visibility can activate Week 9 by overlaying available status", () => {
     const live = structuredClone(bundled);
-    const week = live.weeks?.find((item) => item.id === "week-8");
-    if (!week?.metadata) throw new Error("missing week-8");
+    const week = live.weeks?.find((item) => item.id === "week-9");
+    if (!week?.metadata) throw new Error("missing week-9");
     week.metadata.status = "available";
     for (const session of live.sessions || []) {
-      if (session.id.startsWith("week-8-session-") && session.metadata) {
+      if (session.id.startsWith("week-9-session-") && session.metadata) {
         session.metadata.status = "available";
       }
     }
     applyLiveCurriculum(live);
 
     render(<HomePage root="." livePackage={live} />);
-    expect(screen.getByRole("link", { name: "Open Week 8" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "Open Week 9" })).toBeTruthy();
   });
 });
