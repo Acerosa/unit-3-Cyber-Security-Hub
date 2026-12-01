@@ -103,11 +103,11 @@ function classify(route) {
   if (route === "activities/activity.html") {
     return { view: "week1-activity", page: "week1-activity", section: "week-1" };
   }
-  const weekIndex = route.match(/^week-([1-7])\/index\.html$/);
+  const weekIndex = route.match(/^week-([1-8])\/index\.html$/);
   if (weekIndex) {
     return { view: "week", page: `week-${weekIndex[1]}`, section: `week-${weekIndex[1]}`, week: Number(weekIndex[1]) };
   }
-  const nested = route.match(/^week-([1-7])\/([^/]+)\//);
+  const nested = route.match(/^week-([1-8])\/([^/]+)\//);
   if (nested) {
     const view = /glossary|retrieval-quiz/.test(nested[2]) && nested[1] === "1" ? "redirect" : "activity";
     return {

@@ -8,7 +8,7 @@ import {
 } from "@learning-platform/ui";
 import type { ContentPackage, WeekPageModel } from "../curriculum/from-package";
 
-export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7];
+export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8];
 
 export function isCatalogueWeek(week: number): boolean {
   return CATALOGUE_WEEKS.includes(week);
@@ -21,7 +21,8 @@ export const CATALOGUE_PROGRESS_SCRIPTS: Record<number, string[]> = {
   4: ["js/week4-progress.js", "js/core/backend-progress.js"],
   5: ["js/week5-progress.js", "js/core/backend-progress.js"],
   6: ["js/week6-progress.js", "js/core/backend-progress.js"],
-  7: ["js/week7-progress.js", "js/core/backend-progress.js"]
+  7: ["js/week7-progress.js", "js/core/backend-progress.js"],
+  8: ["js/core/backend-progress.js"]
 };
 
 /**
@@ -170,6 +171,28 @@ export const WEEK_ACTIVITY_SLUGS: Record<number, Record<string, string>> = {
     "week7-recommendation-practice": "recommendation-practice",
     "week7-ocr-question-practice": "ocr-practice",
     "week7-answer-improvement": "answer-improvement"
+  },
+  8: {
+    "week8-session1-retrieval": "session1-retrieval",
+    "week8-control-categories": "control-categories",
+    "week8-physical-controls": "physical-controls",
+    "week8-hardware-controls": "hardware-controls",
+    "week8-software-controls": "software-controls",
+    "week8-patch-management": "patch-management",
+    "week8-classifying-controls": "classifying-controls",
+    "week8-selecting-controls": "selecting-controls",
+    "week8-northbank-controls-scenario": "northbank-controls-scenario",
+    "week8-ocr-short-answer-practice": "ocr-short-answer-practice",
+    "week8-session2-retrieval": "session2-retrieval",
+    "week8-layered-security": "layered-security",
+    "week8-physical-effectiveness": "physical-effectiveness",
+    "week8-hardware-effectiveness": "hardware-effectiveness",
+    "week8-software-effectiveness": "software-effectiveness",
+    "week8-limitations-tradeoffs": "limitations-tradeoffs",
+    "week8-weaknesses-in-controls": "weaknesses-in-controls",
+    "week8-recommending-improvements": "recommending-improvements",
+    "week8-ocr-answer-improvement": "ocr-answer-improvement",
+    "week8-extended-scenario-questions": "extended-scenario-questions"
   }
 };
 

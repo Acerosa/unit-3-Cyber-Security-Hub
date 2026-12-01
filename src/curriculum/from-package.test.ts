@@ -33,7 +33,7 @@ afterEach(() => {
 
 describe("Unit 3 package hydration", () => {
   it("enables catalogue weeks 1–7 with slug maps for every week", () => {
-    expect(CATALOGUE_WEEKS).toEqual([1, 2, 3, 4, 5, 6, 7]);
+    expect(CATALOGUE_WEEKS).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
     CATALOGUE_WEEKS.forEach((week) => {
       expect(isCatalogueWeek(week)).toBe(true);
       expect(Object.keys(WEEK_ACTIVITY_SLUGS[week] || {}).length).toBeGreaterThan(0);
@@ -519,7 +519,7 @@ describe("Unit 3 package hydration", () => {
       ).toBe(true);
     }
 
-    for (const week of [1, 2, 3, 4, 5, 6, 7] as const) {
+    for (const week of [1, 2, 3, 4, 5, 6, 7, 8] as const) {
       const ids = Object.keys(WEEK_ACTIVITY_SLUGS[week] || {});
       const catalogueActs = ids
         .map((id) => ({ id, activity: catalogueActivity(pkg, id), mode: cataloguePlayerMode(week, id, catalogueActivity(pkg, id)) }))

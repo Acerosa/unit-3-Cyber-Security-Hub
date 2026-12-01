@@ -153,5 +153,28 @@
         "week-7-session-2"
       ]
     }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-8",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 8,
+      "title": "Physical, Hardware and Software Controls",
+      "status": "planned",
+      "professionalPractice": "LO3 / controls to protect against cyber security incidents"
+    },
+    "relationships": {
+      "curriculum": "unit-3-cyber-security-curriculum",
+      "learningOutcomes": [
+        "LO3"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-8-session-1",
+        "week-8-session-2"
+      ]
+    }
   }
 ]
