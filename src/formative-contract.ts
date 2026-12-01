@@ -68,6 +68,30 @@ export function localQuestionId(block: ActivityBlockDocument): string {
   return hosted;
 }
 
+/**
+ * Week 1 and Week 8+ catalogue activities publish package-scoped question keys
+ * such as `week8-session1-retrieval:s1r1`. Legacy Weeks 2–7 still use short
+ * uppercase catalogue keys (for example `S1R1`, `MW-Q1`).
+ */
+export function usesPackageScopedQuestionKeys(activityKey: string): boolean {
+  const activity = String(activityKey || "").trim().toLowerCase();
+  if (!activity) return false;
+  if (activity.startsWith("u3-w01-")) return true;
+  const weekMatch = /^week(\d+)-/.exec(activity);
+  if (!weekMatch) return false;
+  return Number(weekMatch[1]) >= 8;
+}
+
+function packageScopedQuestionId(activityKey: string, questionId: string): string {
+  const activity = String(activityKey || "").trim().toLowerCase();
+  const raw = String(questionId || "").trim();
+  if (!activity || !raw) return raw;
+  if (raw.toLowerCase().startsWith(`${activity}:`)) return raw;
+  const colon = raw.lastIndexOf(":");
+  const suffix = (colon >= 0 ? raw.slice(colon + 1) : raw).trim().toLowerCase();
+  return suffix ? `${activity}:${suffix}` : raw;
+}
+
 export function resolveFormativeActivityVersion(
   mapper: KeyMap,
   activityKey: string,
@@ -96,8 +120,9 @@ export function resolveFormativeQuestionId(
   block: ActivityBlockDocument
 ): string {
   const hosted = String(block.content?.questionId || block.id || "").trim();
-  const activity = String(activityKey || "").trim().toLowerCase();
-  if (activity.startsWith("u3-w01-")) return hosted;
+  if (usesPackageScopedQuestionKeys(activityKey)) {
+    return packageScopedQuestionId(activityKey, hosted || localQuestionId(block));
+  }
   return mapper.normaliseQuestionKey(localQuestionId(block), activityKey);
 }
 
@@ -126,11 +151,12 @@ export function resolveFormativeRpcQuestionId(
 ): string {
   const raw = String(questionId || "").trim();
   if (!raw) return raw;
-  const activity = String(activityKey || "").trim().toLowerCase();
-  // Published Week 1 curriculum questions are package keys such as
-  // u3-w01-misconceptions:m1. Do not suffix-strip or uppercase them onto the
-  // legacy BAS-Q / CIA-Q catalogue.
-  if (activity.startsWith("u3-w01-")) return raw;
+  // Package-scoped identities (Week 1, Week 8+) must reach the server unchanged.
+  // Stripping to an uppercase suffix such as S1R1 collides with Week 7 catalogue
+  // keys and raises QUESTION_WRONG_ACTIVITY_VERSION.
+  if (usesPackageScopedQuestionKeys(activityKey)) {
+    return packageScopedQuestionId(activityKey, raw);
+  }
   const colon = raw.lastIndexOf(":");
   if (colon >= 0) {
     const suffix = raw.slice(colon + 1);
