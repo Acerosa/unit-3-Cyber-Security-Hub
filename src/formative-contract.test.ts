@@ -9,6 +9,7 @@ import {
   createUnit3FormativeContractResolver,
   localQuestionId,
   resolveFormativeActivityVersion,
+  resolveFormativeQuestionId,
   resolveFormativeRpcQuestionId
 } from "./formative-contract";
 
@@ -138,6 +139,41 @@ describe("formative contract mapping", () => {
       "u3-w01-incident-match",
       "u3-w01-incident-match:map"
     )).toBe("u3-w01-incident-match:map");
+  });
+
+  it("passes through Week 8 package question IDs instead of colliding with Week 7 S1R1", () => {
+    expect(resolveFormativeRpcQuestionId(
+      mapper,
+      "week8-session1-retrieval",
+      "week8-session1-retrieval:s1r1"
+    )).toBe("week8-session1-retrieval:s1r1");
+    expect(resolveFormativeRpcQuestionId(
+      mapper,
+      "week8-session1-retrieval",
+      "S1R1"
+    )).toBe("week8-session1-retrieval:s1r1");
+    expect(resolveFormativeRpcQuestionId(
+      mapper,
+      "week8-classifying-controls",
+      "week8-classifying-controls:map:cc1"
+    )).toBe("week8-classifying-controls:map:cc1");
+    expect(resolveFormativeQuestionId(mapper, "week8-session1-retrieval", {
+      id: "week8-session1-retrieval-q-s1r1",
+      type: "single-choice",
+      content: {
+        formative: true,
+        questionId: "week8-session1-retrieval:s1r1",
+        sourceQuestionId: "s1r1"
+      }
+    })).toBe("week8-session1-retrieval:s1r1");
+  });
+
+  it("still remaps Week 7 retrieval suffixes onto legacy S1R1 catalogue keys", () => {
+    expect(resolveFormativeRpcQuestionId(
+      mapper,
+      "week7-session1-retrieval",
+      "week7-session1-retrieval:s1r1"
+    )).toBe("S1R1");
   });
 
   it("sends Week 1 Check payloads with package identity, not BAS-Q aliases", async () => {
