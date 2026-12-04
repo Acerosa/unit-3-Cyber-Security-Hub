@@ -9,7 +9,7 @@ This replaces the unpublished Week 9-only package `0.4.0` described in `docs/wee
 - Curriculum ID: `unit-3-cyber-security-curriculum`
 - Package location: `content/unit-3-cyber-security/`
 - Bundled snapshot: `content/unit-3-cyber-security/package.json`
-- Specification: OCR Unit 3 Cyber security (Y/507/5001). The PDF at `https://www.ocr.org.uk/Images/267352-cyber-security.pdf` returned HTTP 403 during this implementation, so the stage names follow the teaching brief rather than a fresh copy of the PDF.
+- Specification: OCR Unit 3 Cyber security (Y/507/5001). Direct PDF downloads returned HTTP 403. Stage wording follows the 4.1 teaching points retrieved from the published unit text, grouped as a teaching sequence. It does not claim that examinations require one fixed order.
 
 ## Versioning
 
@@ -40,7 +40,7 @@ Assembly is the same `load_package` plus `canonical_json` path as Week 8.
 
 - Content package version: `0.5.0`
 - Curriculum entity version: `0.4.0`
-- Canonical SHA-256: `2206061e427677437a1782c008bbe6e183558e0881d42ea1d423487eb2a8faa1`
+- Canonical SHA-256: `a6c146079ba7c11c41a99b881badd8b18eef5ca614d0a3c7f2af473b6685835d`
 - Python `validate_package` still reports `ordering` (and legacy `fill-gap` / `drag-drop`) as unsupported interactive types. That caveat already applies to Weeks 1, 5 and 8. Platform projection and marking remain authoritative.
 
 ## Counts
@@ -52,7 +52,7 @@ Assembly is the same `load_package` plus `canonical_json` path as Week 8.
 | Week 10 Session 1 | 12 | 39 | 45 |
 | Week 10 Session 2 | 12 | 42 | 45 |
 
-Package totals: 10 weeks, 20 sessions, 206 activities. All new activities are version `1.0.0`. Existing activity IDs and versions are unchanged. The only edited existing activity body is the teaching paragraph in `week9-plaintext-ciphertext-keys`.
+Package totals: 10 weeks, 20 sessions, 206 activities. All new activities are version `1.0.0`. Existing activity IDs and versions are unchanged. Review edits in this package are wording only, in `week9-asymmetric-encryption`, `week9-hashing-integrity`, `week9-ocr-encryption-exam-practice`, `week10-prevention-and-response` and `week10-response-stage-sequence`. The earlier teaching paragraph in `week9-plaintext-ciphertext-keys` is unchanged from the previous candidate.
 
 Projected progress units count classification items separately and count each other formative block once. Short responses and reflections use completion marking and still need tutor review for examination marks.
 

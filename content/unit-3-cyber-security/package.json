@@ -30251,7 +30251,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Asymmetric encryption uses a key pair: a public key that can be shared and a private key that must stay secret. For confidentiality, senders encrypt with the recipient’s public key so only the matching private key can decrypt. This helps with secure key exchange because a shared secret does not have to be sent in plaintext first. Rivest–Shamir–Adleman (RSA) is a well-known asymmetric algorithm. This activity focuses on confidentiality and key exchange, not digital signatures."
+            "text": "Asymmetric encryption uses a key pair: a public key that can be shared and a private key that must stay secret. For confidentiality, senders encrypt with the recipient’s public key so only the matching private key can decrypt. This helps with secure key exchange because a shared secret does not have to be sent in plaintext first. Rivest, Shamir and Adleman (RSA) is a well-known asymmetric algorithm. This activity focuses on confidentiality and key exchange, not digital signatures."
           }
         },
         {
@@ -30809,7 +30809,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "To make identical passwords produce different stored hashes and slow simple comparison attacks"
+                "label": "To make identical passwords produce different stored hashes, so one precomputed list cannot be reused for every user"
               },
               {
                 "id": "b",
@@ -30826,8 +30826,8 @@
             ],
             "correctOptionId": "a",
             "feedback": {
-              "correct": "Salts differentiate stored password hashes. Specialist password hashing is still needed beyond basic general-purpose hashes.",
-              "incorrect": "Salts differentiate stored password hashes. Specialist password hashing is still needed beyond basic general-purpose hashes."
+              "correct": "A salt makes the same password hash differently for each user. It does not by itself make guessing slower. Slowing repeated guesses needs a specialist password-hashing method.",
+              "incorrect": "A salt makes the same password hash differently for each user. It does not by itself make guessing slower. Slowing repeated guesses needs a specialist password-hashing method."
             },
             "sourceType": "single"
           }
@@ -31385,7 +31385,7 @@
           "relationships": {},
           "type": "callout",
           "content": {
-            "text": "Q1 (3 marks, Describe): Describe how symmetric encryption can protect a clinic laptop disk.\nQ2 (4 marks, Explain): Explain why hashing can help check that a downloaded policy file has not been changed.\nQ3 (6 marks, Compare): Compare symmetric and asymmetric encryption for sending a large referral bundle securely.\nQ4 (6 marks, Discuss/Recommend): Discuss whether encryption alone is enough to protect Northbank patient records on portable devices, and recommend an improvement."
+            "text": "Q1 (3 marks, Describe): Describe how symmetric encryption can protect a clinic laptop disk.\nQ2 (4 marks, Explain): Explain why hashing can help check that a downloaded policy file has not been changed.\nQ3 (6 marks, Compare): Compare symmetric and asymmetric encryption for sending a large referral bundle securely.\nQ4 (6 marks, Discuss): Discuss whether encryption alone is enough to protect Northbank patient records on portable devices. A developed answer includes a limitation and one justified improvement."
           }
         },
         {
@@ -31531,7 +31531,7 @@
             "formative": true,
             "questionId": "week9-ocr-encryption-exam-practice:ocr4",
             "sourceQuestionId": "ocr4",
-            "prompt": "Q4 Discuss/Recommend (6 marks): Discuss whether encryption alone is enough for Northbank portable patient records and recommend one improvement.",
+            "prompt": "Q4 Discuss (6 marks): Discuss whether encryption alone is enough for Northbank portable patient records. Include one justified improvement.",
             "minChars": 180,
             "guidance": "Discuss a strength and a limitation of encryption alone, then recommend a complementary control with consequence."
           }
@@ -33684,7 +33684,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Prevention reduces the likelihood or impact of an incident before it happens. Response is the managed action after something has gone wrong or is suspected. Northbank can do both. A firewall is not a substitute for an incident procedure, and an incident procedure does not make prevention unnecessary. In real events the work overlaps, but examination answers should still use the response stages in the order you will sequence next."
+            "text": "Prevention reduces the likelihood or impact of an incident before it happens. Response is the managed action after something has gone wrong or is suspected. Northbank can do both. A firewall is not a substitute for an incident procedure, and an incident procedure does not make prevention unnecessary. In real events the work overlaps. The next activity puts the specification's response points into a teaching sequence so you can explain what each one is for."
           }
         },
         {
@@ -33853,7 +33853,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Use this sequence for examination answers. Knowing responsibilities, contacts and procedures in advance. Establishing the extent of the incident. Containing the incident. Eradicating the incident. Reducing the impact of the incident. Recovering from the incident. Confirming that systems are functioning normally. In a real incident some of these actions overlap, for example reducing impact while containment is still underway. Answers should still show that you know the required order and why a later stage can fail if an earlier one is skipped."
+            "text": "The specification expects learners to know responsibilities, who to contact, the procedures, the extent of the incident, containment, eradication, reducing the impact, recovery, and confirmation that the system is functioning normally. This activity groups responsibilities, contacts and procedures as preparation, then keeps the other points in that order. A live incident can overlap, for example reducing impact while containment is still underway. An answer should still show what each part is for, and what can go wrong if a later action is taken before an earlier one."
           }
         },
         {
@@ -33869,7 +33869,7 @@
             "retry": true,
             "questionId": "week10-response-stage-sequence:flow",
             "sourceQuestionId": "flow",
-            "prompt": "Arrange the incident-response stages in the required order.",
+            "prompt": "Arrange these response actions into the teaching sequence for this session.",
             "items": [
               {
                 "id": "prepare",
@@ -33928,7 +33928,7 @@
             "retry": true,
             "questionId": "week10-response-stage-sequence:sq1",
             "sourceQuestionId": "sq1",
-            "prompt": "Why do examination answers use a fixed order even though a live incident can overlap?",
+            "prompt": "Why keep a teaching sequence even though a live incident can overlap?",
             "options": [
               {
                 "id": "a",

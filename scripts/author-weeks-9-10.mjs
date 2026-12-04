@@ -793,7 +793,7 @@ const week10Session1 = [
       paragraph(
         "week10-prevention-and-response",
         "intro",
-        "Prevention reduces the likelihood or impact of an incident before it happens. Response is the managed action after something has gone wrong or is suspected. Northbank can do both. A firewall is not a substitute for an incident procedure, and an incident procedure does not make prevention unnecessary. In real events the work overlaps, but examination answers should still use the response stages in the order you will sequence next."
+        "Prevention reduces the likelihood or impact of an incident before it happens. Response is the managed action after something has gone wrong or is suspected. Northbank can do both. A firewall is not a substitute for an incident procedure, and an incident procedure does not make prevention unnecessary. In real events the work overlaps. The next activity puts the specification's response points into a teaching sequence so you can explain what each one is for."
       ),
       choice(
         "week10-prevention-and-response",
@@ -846,12 +846,12 @@ const week10Session1 = [
       paragraph(
         "week10-response-stage-sequence",
         "intro",
-        "Use this sequence for examination answers. Knowing responsibilities, contacts and procedures in advance. Establishing the extent of the incident. Containing the incident. Eradicating the incident. Reducing the impact of the incident. Recovering from the incident. Confirming that systems are functioning normally. In a real incident some of these actions overlap, for example reducing impact while containment is still underway. Answers should still show that you know the required order and why a later stage can fail if an earlier one is skipped."
+        "The specification expects learners to know responsibilities, who to contact, the procedures, the extent of the incident, containment, eradication, reducing the impact, recovery, and confirmation that the system is functioning normally. This activity groups responsibilities, contacts and procedures as preparation, then keeps the other points in that order. A live incident can overlap, for example reducing impact while containment is still underway. An answer should still show what each part is for, and what can go wrong if a later action is taken before an earlier one."
       ),
       order(
         "week10-response-stage-sequence",
         "flow",
-        "Arrange the incident-response stages in the required order.",
+        "Arrange these response actions into the teaching sequence for this session.",
         [
           ["prepare", "Know responsibilities, contacts and procedures in advance"],
           ["extent", "Establish the extent of the incident"],
@@ -866,7 +866,7 @@ const week10Session1 = [
       choice(
         "week10-response-stage-sequence",
         "sq1",
-        "Why do examination answers use a fixed order even though a live incident can overlap?",
+        "Why keep a teaching sequence even though a live incident can overlap?",
         [
           ["a", "The order shows that preparation, understanding, containment, removal, impact reduction, recovery and confirmation each have a purpose"],
           ["b", "Overlapping work means the order is random and any stage can be skipped"],
