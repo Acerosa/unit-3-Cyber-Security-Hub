@@ -8,7 +8,7 @@ import {
 } from "@learning-platform/ui";
 import type { ContentPackage, WeekPageModel } from "../curriculum/from-package";
 
-export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8];
+export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 
 export function isCatalogueWeek(week: number): boolean {
   return CATALOGUE_WEEKS.includes(week);
@@ -22,7 +22,9 @@ export const CATALOGUE_PROGRESS_SCRIPTS: Record<number, string[]> = {
   5: ["js/week5-progress.js", "js/core/backend-progress.js"],
   6: ["js/week6-progress.js", "js/core/backend-progress.js"],
   7: ["js/week7-progress.js", "js/core/backend-progress.js"],
-  8: ["js/core/backend-progress.js"]
+  8: ["js/core/backend-progress.js"],
+  9: ["js/core/backend-progress.js"],
+  10: ["js/core/backend-progress.js"]
 };
 
 /**
@@ -193,6 +195,64 @@ export const WEEK_ACTIVITY_SLUGS: Record<number, Record<string, string>> = {
     "week8-recommending-improvements": "recommending-improvements",
     "week8-ocr-answer-improvement": "ocr-answer-improvement",
     "week8-extended-scenario-questions": "extended-scenario-questions"
+  },
+  9: {
+    "week9-session1-retrieval": "session1-retrieval",
+    "week9-why-protect-data": "why-protect-data",
+    "week9-data-at-rest": "data-at-rest",
+    "week9-data-in-transit": "data-in-transit",
+    "week9-data-in-use": "data-in-use",
+    "week9-cloud-data-protection": "cloud-data-protection",
+    "week9-access-controls-least-privilege": "access-controls-least-privilege",
+    "week9-mobile-removable-storage": "mobile-removable-storage",
+    "week9-northbank-data-protection-scenario": "northbank-data-protection-scenario",
+    "week9-ocr-data-protection-practice": "ocr-data-protection-practice",
+    "week9-encryption-fundamentals": "encryption-fundamentals",
+    "week9-plaintext-ciphertext-keys": "plaintext-ciphertext-keys",
+    "week9-symmetric-encryption": "symmetric-encryption",
+    "week9-asymmetric-encryption": "asymmetric-encryption",
+    "week9-comparing-encryption-methods": "comparing-encryption-methods",
+    "week9-hashing-integrity": "hashing-integrity",
+    "week9-encryption-applications": "encryption-applications",
+    "week9-encryption-limitations": "encryption-limitations",
+    "week9-northbank-encryption-scenario": "northbank-encryption-scenario",
+    "week9-ocr-encryption-exam-practice": "ocr-encryption-exam-practice",
+    "week9-session2-retrieval": "session2-retrieval",
+    "week9-staff-role-permissions": "staff-role-permissions",
+    "week9-device-management": "device-management",
+    "week9-remote-working": "remote-working",
+    "week9-staff-awareness": "staff-awareness",
+    "week9-backup-design": "backup-design",
+    "week9-backup-sequence": "backup-sequence",
+    "week9-restoration-and-ransomware": "restoration-and-ransomware",
+    "week9-evaluate-procedures": "evaluate-procedures",
+    "week9-ocr-procedures-practice": "ocr-procedures-practice"
+  },
+  10: {
+    "week10-session1-retrieval": "session1-retrieval",
+    "week10-prevention-and-response": "prevention-and-response",
+    "week10-response-stage-sequence": "response-stage-sequence",
+    "week10-prepare-in-advance": "prepare-in-advance",
+    "week10-establish-extent": "establish-extent",
+    "week10-containment": "containment",
+    "week10-eradication": "eradication",
+    "week10-reduce-impact": "reduce-impact",
+    "week10-recovery": "recovery",
+    "week10-confirm-normal": "confirm-normal",
+    "week10-response-responsibilities": "response-responsibilities",
+    "week10-ocr-stage-practice": "ocr-stage-practice",
+    "week10-session2-retrieval": "session2-retrieval",
+    "week10-phish-reported": "phish-reported",
+    "week10-affected-systems": "affected-systems",
+    "week10-isolate-and-preserve": "isolate-and-preserve",
+    "week10-escalate-and-communicate": "escalate-and-communicate",
+    "week10-remove-the-cause": "remove-the-cause",
+    "week10-reduce-disruption": "reduce-disruption",
+    "week10-check-backups": "check-backups",
+    "week10-restore-and-test": "restore-and-test",
+    "week10-confirm-service": "confirm-service",
+    "week10-evaluate-response": "evaluate-response",
+    "week10-ocr-incident-practice": "ocr-incident-practice"
   }
 };
 

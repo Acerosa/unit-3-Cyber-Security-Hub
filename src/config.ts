@@ -1,7 +1,7 @@
 export const APP_CONFIG = Object.freeze({
   hubId: "unit-3-cyber-security",
   courseKey: "ocr-level-3-it",
-  hubVersion: "0.3.0",
+  hubVersion: "0.5.0",
   siteName: "Unit 3 Cyber Security Hub",
   shortName: "Cyber Security Hub",
   qualification: "OCR Level 3 IT",
@@ -17,6 +17,9 @@ export const APP_CONFIG = Object.freeze({
     Object.freeze({ id: "week-5", label: "Week 5", path: "week-5/" }),
     Object.freeze({ id: "week-6", label: "Week 6", path: "week-6/" }),
     Object.freeze({ id: "week-7", label: "Week 7", path: "week-7/" }),
+    Object.freeze({ id: "week-8", label: "Week 8", path: "week-8/" }),
+    Object.freeze({ id: "week-9", label: "Week 9", path: "week-9/" }),
+    Object.freeze({ id: "week-10", label: "Week 10", path: "week-10/" }),
     Object.freeze({ id: "knowledge-reports", label: "Knowledge Report", path: "knowledge-reports/" }),
     Object.freeze({ id: "resources", label: "Resources", path: "resources/" }),
     Object.freeze({ id: "help", label: "Help", path: "help/" }),

@@ -32,7 +32,7 @@ afterEach(() => {
 });
 
 describe("Unit 3 presentation", () => {
-  it("keeps Home, Weeks 1–7, Resources, Help and Account in the authoritative nav", () => {
+  it("keeps Home, Weeks 1–10, Resources, Help and Account in the authoritative nav", () => {
     const labels = APP_CONFIG.navigation.map((item) => item.label);
     expect(labels).toEqual([
       "Home",
@@ -43,6 +43,9 @@ describe("Unit 3 presentation", () => {
       "Week 5",
       "Week 6",
       "Week 7",
+      "Week 8",
+      "Week 9",
+      "Week 10",
       "Knowledge Report",
       "Resources",
       "Help",

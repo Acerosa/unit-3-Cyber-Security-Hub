@@ -31,6 +31,18 @@ const HOME_WEEK_COPY: Record<number, { description: string }> = {
   7: {
     description:
       "Risk management, testing and monitoring: convert the Northbank vulnerability register into a risk register, compare testing methods and practise justified recommendations."
+  },
+  8: {
+    description:
+      "Physical, hardware and software controls: classify controls, judge effectiveness and recommend improvements for Northbank."
+  },
+  9: {
+    description:
+      "Data protection, encryption and procedures: protect data at rest, in transit, in use and in the cloud, apply cryptography, then decide access, device, remote-working and backup procedures for Northbank."
+  },
+  10: {
+    description:
+      "Responding to a cyber security incident: follow the response stages, then apply them to a Northbank ransomware scenario from the first report through to confirmation."
   }
 };
 
@@ -92,7 +104,7 @@ export function HomePage({ root, livePackage }: { root: string; livePackage?: Co
       <section className="panel" aria-labelledby="organisation-heading">
         <h2 id="organisation-heading">How activities are organised</h2>
         <p>
-          Learning activities sit inside each week’s area. Use the Week 1 to Week 7 pages to find
+          Learning activities sit inside each week’s area. Use the Week 1 to Week 10 pages to find
           Session 1 and Session 2 tasks, directed independent study and any activities
           that are still marked as coming soon.
         </p>
