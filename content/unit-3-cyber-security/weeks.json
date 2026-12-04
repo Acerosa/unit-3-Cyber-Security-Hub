@@ -184,9 +184,9 @@
     "version": "0.1.0",
     "metadata": {
       "teachingWeek": 9,
-      "title": "Data Protection and Encryption",
+      "title": "Data Protection, Encryption and Procedures",
       "status": "planned",
-      "professionalPractice": "LO3 / data controls, encryption and cryptography"
+      "professionalPractice": "LO3 / 3.3 data protection, encryption and procedural controls"
     },
     "relationships": {
       "curriculum": "unit-3-cyber-security-curriculum",
@@ -197,6 +197,29 @@
       "sessions": [
         "week-9-session-1",
         "week-9-session-2"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-10",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 10,
+      "title": "Responding to a Cyber Security Incident",
+      "status": "planned",
+      "professionalPractice": "LO4 / 4.1 incident response stages and application"
+    },
+    "relationships": {
+      "curriculum": "unit-3-cyber-security-curriculum",
+      "learningOutcomes": [
+        "LO4"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-10-session-1",
+        "week-10-session-2"
       ]
     }
   }

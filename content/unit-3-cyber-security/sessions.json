@@ -425,7 +425,7 @@
     "id": "week-9-session-1",
     "version": "0.1.0",
     "metadata": {
-      "title": "Session 1: Protecting Data",
+      "title": "Session 1: Data protection and encryption",
       "kind": "session",
       "sortOrder": 1,
       "status": "planned"
@@ -439,27 +439,8 @@
         "week9-data-in-transit",
         "week9-data-in-use",
         "week9-cloud-data-protection",
-        "week9-access-controls-least-privilege",
         "week9-mobile-removable-storage",
-        "week9-northbank-data-protection-scenario",
-        "week9-ocr-data-protection-practice"
-      ]
-    }
-  },
-  {
-    "schema": "lp.content.session",
-    "schemaVersion": "0.1.0",
-    "id": "week-9-session-2",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "Session 2: Encryption and Cryptography",
-      "kind": "session",
-      "sortOrder": 2,
-      "status": "planned"
-    },
-    "relationships": {
-      "week": "week-9",
-      "activities": [
+        "week9-ocr-data-protection-practice",
         "week9-encryption-fundamentals",
         "week9-plaintext-ciphertext-keys",
         "week9-symmetric-encryption",
@@ -470,6 +451,93 @@
         "week9-encryption-limitations",
         "week9-northbank-encryption-scenario",
         "week9-ocr-encryption-exam-practice"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-session-2",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 2: Procedural controls",
+      "kind": "session",
+      "sortOrder": 2,
+      "status": "planned"
+    },
+    "relationships": {
+      "week": "week-9",
+      "activities": [
+        "week9-session2-retrieval",
+        "week9-access-controls-least-privilege",
+        "week9-staff-role-permissions",
+        "week9-device-management",
+        "week9-remote-working",
+        "week9-staff-awareness",
+        "week9-northbank-data-protection-scenario",
+        "week9-backup-design",
+        "week9-backup-sequence",
+        "week9-restoration-and-ransomware",
+        "week9-evaluate-procedures",
+        "week9-ocr-procedures-practice"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-session-1",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 1: Understanding incident response",
+      "kind": "session",
+      "sortOrder": 1,
+      "status": "planned"
+    },
+    "relationships": {
+      "week": "week-10",
+      "activities": [
+        "week10-session1-retrieval",
+        "week10-prevention-and-response",
+        "week10-response-stage-sequence",
+        "week10-prepare-in-advance",
+        "week10-establish-extent",
+        "week10-containment",
+        "week10-eradication",
+        "week10-reduce-impact",
+        "week10-recovery",
+        "week10-confirm-normal",
+        "week10-response-responsibilities",
+        "week10-ocr-stage-practice"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-session-2",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Session 2: Applying incident response procedures",
+      "kind": "session",
+      "sortOrder": 2,
+      "status": "planned"
+    },
+    "relationships": {
+      "week": "week-10",
+      "activities": [
+        "week10-session2-retrieval",
+        "week10-phish-reported",
+        "week10-affected-systems",
+        "week10-isolate-and-preserve",
+        "week10-escalate-and-communicate",
+        "week10-remove-the-cause",
+        "week10-reduce-disruption",
+        "week10-check-backups",
+        "week10-restore-and-test",
+        "week10-confirm-service",
+        "week10-evaluate-response",
+        "week10-ocr-incident-practice"
       ]
     }
   }

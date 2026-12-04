@@ -1,5 +1,17 @@
 # Week 9 Backend Publication Handover
 
+> Superseded for publication by `docs/weeks-9-10-publication-handover.md`.
+> Content package `0.4.0` was never published. The publication candidate is content package `0.5.0`.
+> Do not publish the checksum or session split recorded below.
+
+
+
+> Superseded for publication by `docs/weeks-9-10-publication-handover.md`.
+> Content package `0.4.0` was never published. The publication candidate is content package `0.5.0`.
+> Do not publish the checksum or session split recorded below.
+
+
+
 ## Identity
 
 - Hub ID: `unit-3-cyber-security`

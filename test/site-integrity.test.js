@@ -12,8 +12,8 @@ function read(relativePath) {
 }
 
 test("the committed inventory lists every learner-facing public route", function () {
-  assert.equal(routeFiles.length, 200);
-  assert.equal(inventory.routes.filter((route) => route.view === "week").length, 9);
+  assert.equal(routeFiles.length, 235);
+  assert.equal(inventory.routes.filter((route) => route.view === "week").length, 10);
   assert.equal(inventory.routes.filter((route) => route.view === "week1-activity").length, 1);
   assert.equal(inventory.routes.some((route) => route.route === "activities/activity.html"), true);
   routeFiles.forEach(function (route) {
@@ -67,11 +67,11 @@ test("the home page uses a Unit 14-style welcome and start-card layout", functio
 
 test("APP_CONFIG navigation is the single learner IA", function () {
   const config = read("src/config.ts") + read("js/config/app-config.js");
-  ["Home", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Knowledge Report", "Resources", "Help", "Account"]
+  ["Home", "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Knowledge Report", "Resources", "Help", "Account"]
     .forEach(function (label) {
       assert.match(config, new RegExp(label));
     });
-  assert.match(config, /Week 7[\s\S]*Week 8[\s\S]*Week 9[\s\S]*Knowledge Report[\s\S]*Resources/);
+  assert.match(config, /Week 7[\s\S]*Week 8[\s\S]*Week 9[\s\S]*Week 10[\s\S]*Knowledge Report[\s\S]*Resources/);
   assert.match(read("src/platform.ts"), /navigationMode:\s*"as-supplied"/);
   assert.match(read("src/App.tsx"), /resolveHref/);
   assert.match(read("src/page-copy.ts"), /path:/);
@@ -240,7 +240,7 @@ test("Week 2 lists activities on the week page and links each activity to the ne
   assert.match(inventory.split("week-3/peer-marking/index.html")[1].split("week-3/pentesting")[0], /week-3\/peer-marking\/app\.js/);
   assert.match(inventory.split("week-2/ocr-practice/index.html")[1].split("week-2/peer-marking")[0], /week-2\/ocr-practice\/app\.js/);
   assert.match(inventory.split("week-2/vulnerabilities101/index.html")[1].split("week-2/vulnerability-register")[0], /week2-tryhackme\.js/);
-  assert.match(read("src/catalogue/week-activities.ts"), /CATALOGUE_WEEKS = \[1, 2, 3, 4, 5, 6, 7, 8, 9\]/);
+  assert.match(read("src/catalogue/week-activities.ts"), /CATALOGUE_WEEKS = \[1, 2, 3, 4, 5, 6, 7, 8, 9, 10\]/);
   assert.match(read("src/catalogue/fallback.tsx"), /isCatalogueReactType/);
   assert.doesNotMatch(read("src/catalogue/fallback.tsx"), /Save response/);
 });
@@ -253,7 +253,7 @@ test("catalogue routes never ship or inventory-load per-activity app.js", functi
     const match = weekActivities.match(new RegExp(`export const ${name}[\\s\\S]*?=\\s*(\\{[\\s\\S]*?\\n\\};)`));
     assert.ok(match, name);
     const out = {};
-    for (let week = 1; week <= 8; week += 1) {
+    for (let week = 1; week <= 10; week += 1) {
       const weekMatch = match[1].match(new RegExp(`${week}:\\s*\\{([^}]*)\\}`));
       out[week] = {};
       if (!weekMatch) continue;
@@ -268,7 +268,7 @@ test("catalogue routes never ship or inventory-load per-activity app.js", functi
     const match = weekActivities.match(new RegExp(`export const ${name}[\\s\\S]*?=\\s*(\\{[\\s\\S]*?\\n\\};)`));
     assert.ok(match, name);
     const out = {};
-    for (let week = 1; week <= 8; week += 1) {
+    for (let week = 1; week <= 10; week += 1) {
       const weekMatch = match[1].match(new RegExp(`${week}:\\s*\\[([^\\]]*)\\]`));
       out[week] = [];
       if (!weekMatch) continue;
@@ -281,7 +281,7 @@ test("catalogue routes never ship or inventory-load per-activity app.js", functi
   const host = parseWeekIdList("WEEK_HOST_ACTIVITY_IDS");
   const hybrid = parseWeekIdList("WEEK_HYBRID_ACTIVITY_IDS");
 
-  for (let week = 1; week <= 8; week += 1) {
+  for (let week = 1; week <= 10; week += 1) {
     for (const [activityId, slug] of Object.entries(slugs[week] || {})) {
       const isHost = (host[week] || []).includes(activityId);
       const isHybrid = (hybrid[week] || []).includes(activityId);

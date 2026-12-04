@@ -16,7 +16,18 @@
     "version": "0.1.0",
     "metadata": {
       "title": "Understand measures used to protect against cyber security incidents",
-      "coverageNote": "Week 7 formative coverage focuses on 3.1 cyber security risk management and 3.2 testing and monitoring measures. Week 8 covers 3.3 physical, hardware and software controls. Week 9 covers 3.3 data controls (in use, at rest, in transit, in the cloud), encryption applications, cryptography fundamentals, device/media protections, and related access-management procedures."
+      "coverageNote": "Week 7 covers 3.1 cyber security risk management and 3.2 testing and monitoring. Week 8 covers 3.3 physical, hardware and software controls. Week 9 Session 1 covers 3.3 data in use, at rest, in transit and in the cloud, together with cryptography and encryption of disks, databases, files, removable media and mobile devices. Week 9 Session 2 covers 3.3 procedural controls: access management, device management, remote working, staff awareness, backup and recovery. Emerging control technologies remain later coverage."
+    },
+    "relationships": {}
+  },
+  {
+    "schema": "lp.content.learning-outcome",
+    "schemaVersion": "0.1.0",
+    "id": "LO4",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Understand how to manage cyber security incidents",
+      "coverageNote": "Week 10 covers specification point 4.1, the incident response stages and their application to a ransomware scenario. Detailed incident reporting requirements are reserved for later 4.x coverage and are not treated as automatic in every incident."
     },
     "relationships": {}
   }
