@@ -14,13 +14,22 @@ function read(relative) {
 test("the converted Unit 3 package keeps hub identity, weeks and activity ids", () => {
   assert.equal(pkg.hub.id, "unit-3-cyber-security");
   assert.equal(pkg.curriculum.metadata.course, "ocr-level-3-it");
-  assert.equal(pkg.version, "0.3.0");
-  assert.equal(pkg.weeks.length, 8);
-  assert.equal(pkg.activities.length, 152);
+  assert.equal(pkg.version, "0.6.0");
+  assert.equal(pkg.weeks.length, 11);
+  assert.equal(pkg.activities.length, 238);
   assert.ok(pkg.weeks.every((week, index) => week.id === `week-${index + 1}`));
   assert.ok(pkg.activities.some((activity) => activity.id === "week2-threat-vulnerability-sort"));
   assert.ok(pkg.activities.some((activity) => activity.id === "u3-w01-baseline"));
   assert.ok(pkg.activities.some((activity) => activity.id === "week8-session1-retrieval"));
+  assert.ok(pkg.activities.some((activity) => activity.id === "week9-session1-retrieval"));
+  assert.ok(pkg.activities.some((activity) => activity.id === "week9-encryption-fundamentals"));
+  assert.equal(pkg.weeks.find((week) => week.id === "week-9")?.metadata?.status, "planned");
+  assert.equal(pkg.weeks.find((week) => week.id === "week-10")?.metadata?.status, "planned");
+  assert.equal(pkg.weeks.find((week) => week.id === "week-11")?.metadata?.status, "planned");
+  assert.equal(pkg.weeks.find((week) => week.id === "week-8")?.metadata?.status, "available");
+  assert.ok(pkg.activities.some((activity) => activity.id === "week10-understanding-containment"));
+  assert.ok(pkg.activities.some((activity) => activity.id === "week11-completing-incident-report"));
+  assert.ok(pkg.activities.some((activity) => activity.id === "week9-backup-design"));
   const order = pkg.sessions.flatMap((session) => session.relationships.activities);
   assert.equal(order[0], "u3-w01-baseline");
 });

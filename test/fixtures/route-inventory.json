@@ -3159,6 +3159,1513 @@
         "js/core/backend-progress.js"
       ],
       "redirectTo": ""
+    },
+    {
+      "route": "week-9/index.html",
+      "view": "week",
+      "page": "week-9",
+      "section": "week-9",
+      "week": 9,
+      "activity": "",
+      "activityId": "",
+      "title": "Week 9: Data Protection, Encryption and Procedures",
+      "description": "Week 9 overview: data protection, encryption and procedural controls.",
+      "heading": "Week 9: Data Protection, Encryption and Procedures",
+      "subtitle": "",
+      "scripts": [],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/session1-retrieval/index.html",
+      "view": "activity",
+      "page": "week-9-session1-retrieval",
+      "section": "week-9",
+      "week": 9,
+      "activity": "session1-retrieval",
+      "activityId": "",
+      "title": "session1-retrieval | Week 9",
+      "description": "Week 9 activity: session1 retrieval.",
+      "heading": "Session1 Retrieval",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/why-protect-data/index.html",
+      "view": "activity",
+      "page": "week-9-why-protect-data",
+      "section": "week-9",
+      "week": 9,
+      "activity": "why-protect-data",
+      "activityId": "",
+      "title": "why-protect-data | Week 9",
+      "description": "Week 9 activity: why protect data.",
+      "heading": "Why Protect Data",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/data-at-rest/index.html",
+      "view": "activity",
+      "page": "week-9-data-at-rest",
+      "section": "week-9",
+      "week": 9,
+      "activity": "data-at-rest",
+      "activityId": "",
+      "title": "data-at-rest | Week 9",
+      "description": "Week 9 activity: data at rest.",
+      "heading": "Data At Rest",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/data-in-transit/index.html",
+      "view": "activity",
+      "page": "week-9-data-in-transit",
+      "section": "week-9",
+      "week": 9,
+      "activity": "data-in-transit",
+      "activityId": "",
+      "title": "data-in-transit | Week 9",
+      "description": "Week 9 activity: data in transit.",
+      "heading": "Data In Transit",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/data-in-use/index.html",
+      "view": "activity",
+      "page": "week-9-data-in-use",
+      "section": "week-9",
+      "week": 9,
+      "activity": "data-in-use",
+      "activityId": "",
+      "title": "data-in-use | Week 9",
+      "description": "Week 9 activity: data in use.",
+      "heading": "Data In Use",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/cloud-data-protection/index.html",
+      "view": "activity",
+      "page": "week-9-cloud-data-protection",
+      "section": "week-9",
+      "week": 9,
+      "activity": "cloud-data-protection",
+      "activityId": "",
+      "title": "cloud-data-protection | Week 9",
+      "description": "Week 9 activity: cloud data protection.",
+      "heading": "Cloud Data Protection",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/access-controls-least-privilege/index.html",
+      "view": "activity",
+      "page": "week-9-access-controls-least-privilege",
+      "section": "week-9",
+      "week": 9,
+      "activity": "access-controls-least-privilege",
+      "activityId": "",
+      "title": "access-controls-least-privilege | Week 9",
+      "description": "Week 9 activity: access controls least privilege.",
+      "heading": "Access Controls Least Privilege",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/mobile-removable-storage/index.html",
+      "view": "activity",
+      "page": "week-9-mobile-removable-storage",
+      "section": "week-9",
+      "week": 9,
+      "activity": "mobile-removable-storage",
+      "activityId": "",
+      "title": "mobile-removable-storage | Week 9",
+      "description": "Week 9 activity: mobile removable storage.",
+      "heading": "Mobile Removable Storage",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/northbank-data-protection-scenario/index.html",
+      "view": "activity",
+      "page": "week-9-northbank-data-protection-scenario",
+      "section": "week-9",
+      "week": 9,
+      "activity": "northbank-data-protection-scenario",
+      "activityId": "",
+      "title": "northbank-data-protection-scenario | Week 9",
+      "description": "Week 9 activity: northbank data protection scenario.",
+      "heading": "Northbank Data Protection Scenario",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/ocr-data-protection-practice/index.html",
+      "view": "activity",
+      "page": "week-9-ocr-data-protection-practice",
+      "section": "week-9",
+      "week": 9,
+      "activity": "ocr-data-protection-practice",
+      "activityId": "",
+      "title": "Applied Knowledge Challenge: Data Protection | Week 9",
+      "description": "Week 9 activity: ocr data protection practice.",
+      "heading": "Applied Knowledge Challenge: Data Protection",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/encryption-fundamentals/index.html",
+      "view": "activity",
+      "page": "week-9-encryption-fundamentals",
+      "section": "week-9",
+      "week": 9,
+      "activity": "encryption-fundamentals",
+      "activityId": "",
+      "title": "encryption-fundamentals | Week 9",
+      "description": "Week 9 activity: encryption fundamentals.",
+      "heading": "Encryption Fundamentals",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/plaintext-ciphertext-keys/index.html",
+      "view": "activity",
+      "page": "week-9-plaintext-ciphertext-keys",
+      "section": "week-9",
+      "week": 9,
+      "activity": "plaintext-ciphertext-keys",
+      "activityId": "",
+      "title": "plaintext-ciphertext-keys | Week 9",
+      "description": "Week 9 activity: plaintext ciphertext keys.",
+      "heading": "Plaintext Ciphertext Keys",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/symmetric-encryption/index.html",
+      "view": "activity",
+      "page": "week-9-symmetric-encryption",
+      "section": "week-9",
+      "week": 9,
+      "activity": "symmetric-encryption",
+      "activityId": "",
+      "title": "symmetric-encryption | Week 9",
+      "description": "Week 9 activity: symmetric encryption.",
+      "heading": "Symmetric Encryption",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/asymmetric-encryption/index.html",
+      "view": "activity",
+      "page": "week-9-asymmetric-encryption",
+      "section": "week-9",
+      "week": 9,
+      "activity": "asymmetric-encryption",
+      "activityId": "",
+      "title": "asymmetric-encryption | Week 9",
+      "description": "Week 9 activity: asymmetric encryption.",
+      "heading": "Asymmetric Encryption",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/comparing-encryption-methods/index.html",
+      "view": "activity",
+      "page": "week-9-comparing-encryption-methods",
+      "section": "week-9",
+      "week": 9,
+      "activity": "comparing-encryption-methods",
+      "activityId": "",
+      "title": "comparing-encryption-methods | Week 9",
+      "description": "Week 9 activity: comparing encryption methods.",
+      "heading": "Comparing Encryption Methods",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/hashing-integrity/index.html",
+      "view": "activity",
+      "page": "week-9-hashing-integrity",
+      "section": "week-9",
+      "week": 9,
+      "activity": "hashing-integrity",
+      "activityId": "",
+      "title": "hashing-integrity | Week 9",
+      "description": "Week 9 activity: hashing integrity.",
+      "heading": "Hashing Integrity",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/encryption-applications/index.html",
+      "view": "activity",
+      "page": "week-9-encryption-applications",
+      "section": "week-9",
+      "week": 9,
+      "activity": "encryption-applications",
+      "activityId": "",
+      "title": "encryption-applications | Week 9",
+      "description": "Week 9 activity: encryption applications.",
+      "heading": "Encryption Applications",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/encryption-limitations/index.html",
+      "view": "activity",
+      "page": "week-9-encryption-limitations",
+      "section": "week-9",
+      "week": 9,
+      "activity": "encryption-limitations",
+      "activityId": "",
+      "title": "encryption-limitations | Week 9",
+      "description": "Week 9 activity: encryption limitations.",
+      "heading": "Encryption Limitations",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/northbank-encryption-scenario/index.html",
+      "view": "activity",
+      "page": "week-9-northbank-encryption-scenario",
+      "section": "week-9",
+      "week": 9,
+      "activity": "northbank-encryption-scenario",
+      "activityId": "",
+      "title": "northbank-encryption-scenario | Week 9",
+      "description": "Week 9 activity: northbank encryption scenario.",
+      "heading": "Northbank Encryption Scenario",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/ocr-encryption-exam-practice/index.html",
+      "view": "activity",
+      "page": "week-9-ocr-encryption-exam-practice",
+      "section": "week-9",
+      "week": 9,
+      "activity": "ocr-encryption-exam-practice",
+      "activityId": "",
+      "title": "Applied Knowledge Challenge: Encryption | Week 9",
+      "description": "Week 9 activity: ocr encryption exam practice.",
+      "heading": "Applied Knowledge Challenge: Encryption",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/session2-retrieval/index.html",
+      "view": "activity",
+      "page": "week-9-session2-retrieval",
+      "section": "week-9",
+      "week": 9,
+      "activity": "session2-retrieval",
+      "activityId": "",
+      "title": "session2-retrieval | Week 9",
+      "description": "Week 9 activity: session2 retrieval.",
+      "heading": "Session2 Retrieval",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/staff-role-permissions/index.html",
+      "view": "activity",
+      "page": "week-9-staff-role-permissions",
+      "section": "week-9",
+      "week": 9,
+      "activity": "staff-role-permissions",
+      "activityId": "",
+      "title": "staff-role-permissions | Week 9",
+      "description": "Week 9 activity: staff role permissions.",
+      "heading": "Staff Role Permissions",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/device-management/index.html",
+      "view": "activity",
+      "page": "week-9-device-management",
+      "section": "week-9",
+      "week": 9,
+      "activity": "device-management",
+      "activityId": "",
+      "title": "device-management | Week 9",
+      "description": "Week 9 activity: device management.",
+      "heading": "Device Management",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/remote-working/index.html",
+      "view": "activity",
+      "page": "week-9-remote-working",
+      "section": "week-9",
+      "week": 9,
+      "activity": "remote-working",
+      "activityId": "",
+      "title": "remote-working | Week 9",
+      "description": "Week 9 activity: remote working.",
+      "heading": "Remote Working",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/staff-awareness/index.html",
+      "view": "activity",
+      "page": "week-9-staff-awareness",
+      "section": "week-9",
+      "week": 9,
+      "activity": "staff-awareness",
+      "activityId": "",
+      "title": "staff-awareness | Week 9",
+      "description": "Week 9 activity: staff awareness.",
+      "heading": "Staff Awareness",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/backup-design/index.html",
+      "view": "activity",
+      "page": "week-9-backup-design",
+      "section": "week-9",
+      "week": 9,
+      "activity": "backup-design",
+      "activityId": "",
+      "title": "backup-design | Week 9",
+      "description": "Week 9 activity: backup design.",
+      "heading": "Backup Design",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/backup-sequence/index.html",
+      "view": "activity",
+      "page": "week-9-backup-sequence",
+      "section": "week-9",
+      "week": 9,
+      "activity": "backup-sequence",
+      "activityId": "",
+      "title": "backup-sequence | Week 9",
+      "description": "Week 9 activity: backup sequence.",
+      "heading": "Backup Sequence",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/restoration-and-ransomware/index.html",
+      "view": "activity",
+      "page": "week-9-restoration-and-ransomware",
+      "section": "week-9",
+      "week": 9,
+      "activity": "restoration-and-ransomware",
+      "activityId": "",
+      "title": "restoration-and-ransomware | Week 9",
+      "description": "Week 9 activity: restoration and ransomware.",
+      "heading": "Restoration And Ransomware",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/evaluate-procedures/index.html",
+      "view": "activity",
+      "page": "week-9-evaluate-procedures",
+      "section": "week-9",
+      "week": 9,
+      "activity": "evaluate-procedures",
+      "activityId": "",
+      "title": "evaluate-procedures | Week 9",
+      "description": "Week 9 activity: evaluate procedures.",
+      "heading": "Evaluate Procedures",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-9/ocr-procedures-practice/index.html",
+      "view": "activity",
+      "page": "week-9-ocr-procedures-practice",
+      "section": "week-9",
+      "week": 9,
+      "activity": "ocr-procedures-practice",
+      "activityId": "",
+      "title": "Applied Knowledge Challenge: Procedural Controls | Week 9",
+      "description": "Week 9 activity: ocr procedures practice.",
+      "heading": "Applied Knowledge Challenge: Procedural Controls",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/index.html",
+      "view": "week",
+      "page": "week-10",
+      "section": "week-10",
+      "week": 10,
+      "activity": "",
+      "activityId": "",
+      "title": "Week 10: Responding to a Cyber Security Incident",
+      "description": "Week 10 overview: responding to a cyber security incident, from preparation and containment through recovery and evidence preservation.",
+      "heading": "Week 10: Responding to a Cyber Security Incident",
+      "subtitle": "",
+      "scripts": [],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/what-would-you-do-first/index.html",
+      "view": "activity",
+      "page": "week-10-what-would-you-do-first",
+      "section": "week-10",
+      "week": 10,
+      "activity": "what-would-you-do-first",
+      "activityId": "",
+      "title": "What Would You Do First? | Week 10",
+      "description": "Week 10 activity: What Would You Do First?.",
+      "heading": "What Would You Do First?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/why-response-plans/index.html",
+      "view": "activity",
+      "page": "week-10-why-response-plans",
+      "section": "week-10",
+      "week": 10,
+      "activity": "why-response-plans",
+      "activityId": "",
+      "title": "Why Organisations Need Incident Response Plans | Week 10",
+      "description": "Week 10 activity: Why Organisations Need Incident Response Plans.",
+      "heading": "Why Organisations Need Incident Response Plans",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/who-is-responsible/index.html",
+      "view": "activity",
+      "page": "week-10-who-is-responsible",
+      "section": "week-10",
+      "week": 10,
+      "activity": "who-is-responsible",
+      "activityId": "",
+      "title": "Who Is Responsible? | Week 10",
+      "description": "Week 10 activity: Who Is Responsible?.",
+      "heading": "Who Is Responsible?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/reporting-and-escalation/index.html",
+      "view": "activity",
+      "page": "week-10-reporting-and-escalation",
+      "section": "week-10",
+      "week": 10,
+      "activity": "reporting-and-escalation",
+      "activityId": "",
+      "title": "Reporting and Escalation | Week 10",
+      "description": "Week 10 activity: Reporting and Escalation.",
+      "heading": "Reporting and Escalation",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/establishing-extent/index.html",
+      "view": "activity",
+      "page": "week-10-establishing-extent",
+      "section": "week-10",
+      "week": 10,
+      "activity": "establishing-extent",
+      "activityId": "",
+      "title": "Establishing the Extent of an Incident | Week 10",
+      "description": "Week 10 activity: Establishing the Extent of an Incident.",
+      "heading": "Establishing the Extent of an Incident",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/confirmed-or-suspected/index.html",
+      "view": "activity",
+      "page": "week-10-confirmed-or-suspected",
+      "section": "week-10",
+      "week": 10,
+      "activity": "confirmed-or-suspected",
+      "activityId": "",
+      "title": "Confirmed or Suspected? | Week 10",
+      "description": "Week 10 activity: Confirmed or Suspected?.",
+      "heading": "Confirmed or Suspected?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/interpreting-alerts/index.html",
+      "view": "activity",
+      "page": "week-10-interpreting-alerts",
+      "section": "week-10",
+      "week": 10,
+      "activity": "interpreting-alerts",
+      "activityId": "",
+      "title": "Interpreting Security Alerts | Week 10",
+      "description": "Week 10 activity: Interpreting Security Alerts.",
+      "heading": "Interpreting Security Alerts",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/understanding-containment/index.html",
+      "view": "activity",
+      "page": "week-10-understanding-containment",
+      "section": "week-10",
+      "week": 10,
+      "activity": "understanding-containment",
+      "activityId": "",
+      "title": "Understanding Containment | Week 10",
+      "description": "Week 10 activity: Understanding Containment.",
+      "heading": "Understanding Containment",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/choosing-containment/index.html",
+      "view": "activity",
+      "page": "week-10-choosing-containment",
+      "section": "week-10",
+      "week": 10,
+      "activity": "choosing-containment",
+      "activityId": "",
+      "title": "Choosing Appropriate Containment Measures | Week 10",
+      "description": "Week 10 activity: Choosing Appropriate Containment Measures.",
+      "heading": "Choosing Appropriate Containment Measures",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/containment-disruption/index.html",
+      "view": "activity",
+      "page": "week-10-containment-disruption",
+      "section": "week-10",
+      "week": 10,
+      "activity": "containment-disruption",
+      "activityId": "",
+      "title": "Containment and Operational Disruption | Week 10",
+      "description": "Week 10 activity: Containment and Operational Disruption.",
+      "heading": "Containment and Operational Disruption",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/containment-or-eradication/index.html",
+      "view": "activity",
+      "page": "week-10-containment-or-eradication",
+      "section": "week-10",
+      "week": 10,
+      "activity": "containment-or-eradication",
+      "activityId": "",
+      "title": "Containment or Eradication? | Week 10",
+      "description": "Week 10 activity: Containment or Eradication?.",
+      "heading": "Containment or Eradication?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/removing-threat/index.html",
+      "view": "activity",
+      "page": "week-10-removing-threat",
+      "section": "week-10",
+      "week": 10,
+      "activity": "removing-threat",
+      "activityId": "",
+      "title": "Removing the Underlying Threat | Week 10",
+      "description": "Week 10 activity: Removing the Underlying Threat.",
+      "heading": "Removing the Underlying Threat",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/response-decision-making/index.html",
+      "view": "activity",
+      "page": "week-10-response-decision-making",
+      "section": "week-10",
+      "week": 10,
+      "activity": "response-decision-making",
+      "activityId": "",
+      "title": "Incident Response Decision-Making | Week 10",
+      "description": "Week 10 activity: Incident Response Decision-Making.",
+      "heading": "Incident Response Decision-Making",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/session1-knowledge-check/index.html",
+      "view": "activity",
+      "page": "week-10-session1-knowledge-check",
+      "section": "week-10",
+      "week": 10,
+      "activity": "session1-knowledge-check",
+      "activityId": "",
+      "title": "Session Knowledge Check | Week 10",
+      "description": "Week 10 activity: Session Knowledge Check.",
+      "heading": "Session Knowledge Check",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/session2-retrieval/index.html",
+      "view": "activity",
+      "page": "week-10-session2-retrieval",
+      "section": "week-10",
+      "week": 10,
+      "activity": "session2-retrieval",
+      "activityId": "",
+      "title": "Incident Response Retrieval | Week 10",
+      "description": "Week 10 activity: Incident Response Retrieval.",
+      "heading": "Incident Response Retrieval",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/reducing-impact/index.html",
+      "view": "activity",
+      "page": "week-10-reducing-impact",
+      "section": "week-10",
+      "week": 10,
+      "activity": "reducing-impact",
+      "activityId": "",
+      "title": "Reducing the Impact | Week 10",
+      "description": "Week 10 activity: Reducing the Impact.",
+      "heading": "Reducing the Impact",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/maintaining-services/index.html",
+      "view": "activity",
+      "page": "week-10-maintaining-services",
+      "section": "week-10",
+      "week": 10,
+      "activity": "maintaining-services",
+      "activityId": "",
+      "title": "Maintaining Essential Services | Week 10",
+      "description": "Week 10 activity: Maintaining Essential Services.",
+      "heading": "Maintaining Essential Services",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/recovering-systems/index.html",
+      "view": "activity",
+      "page": "week-10-recovering-systems",
+      "section": "week-10",
+      "week": 10,
+      "activity": "recovering-systems",
+      "activityId": "",
+      "title": "Recovering Affected Systems | Week 10",
+      "description": "Week 10 activity: Recovering Affected Systems.",
+      "heading": "Recovering Affected Systems",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/are-backups-safe/index.html",
+      "view": "activity",
+      "page": "week-10-are-backups-safe",
+      "section": "week-10",
+      "week": 10,
+      "activity": "are-backups-safe",
+      "activityId": "",
+      "title": "Are the Backups Safe? | Week 10",
+      "description": "Week 10 activity: Are the Backups Safe?.",
+      "heading": "Are the Backups Safe?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/restoring-services/index.html",
+      "view": "activity",
+      "page": "week-10-restoring-services",
+      "section": "week-10",
+      "week": 10,
+      "activity": "restoring-services",
+      "activityId": "",
+      "title": "Restoring Services | Week 10",
+      "description": "Week 10 activity: Restoring Services.",
+      "heading": "Restoring Services",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/confirming-normal/index.html",
+      "view": "activity",
+      "page": "week-10-confirming-normal",
+      "section": "week-10",
+      "week": 10,
+      "activity": "confirming-normal",
+      "activityId": "",
+      "title": "Confirming Normal Functioning | Week 10",
+      "description": "Week 10 activity: Confirming Normal Functioning.",
+      "heading": "Confirming Normal Functioning",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/monitoring-after-recovery/index.html",
+      "view": "activity",
+      "page": "week-10-monitoring-after-recovery",
+      "section": "week-10",
+      "week": 10,
+      "activity": "monitoring-after-recovery",
+      "activityId": "",
+      "title": "Monitoring After Recovery | Week 10",
+      "description": "Week 10 activity: Monitoring After Recovery.",
+      "heading": "Monitoring After Recovery",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/preserving-evidence/index.html",
+      "view": "activity",
+      "page": "week-10-preserving-evidence",
+      "section": "week-10",
+      "week": 10,
+      "activity": "preserving-evidence",
+      "activityId": "",
+      "title": "Preserving Evidence | Week 10",
+      "description": "Week 10 activity: Preserving Evidence.",
+      "heading": "Preserving Evidence",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/evidence-integrity/index.html",
+      "view": "activity",
+      "page": "week-10-evidence-integrity",
+      "section": "week-10",
+      "week": 10,
+      "activity": "evidence-integrity",
+      "activityId": "",
+      "title": "Protecting the Integrity of Evidence | Week 10",
+      "description": "Week 10 activity: Protecting the Integrity of Evidence.",
+      "heading": "Protecting the Integrity of Evidence",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/prioritising-actions/index.html",
+      "view": "activity",
+      "page": "week-10-prioritising-actions",
+      "section": "week-10",
+      "week": 10,
+      "activity": "prioritising-actions",
+      "activityId": "",
+      "title": "Prioritising Incident Response Actions | Week 10",
+      "description": "Week 10 activity: Prioritising Incident Response Actions.",
+      "heading": "Prioritising Incident Response Actions",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/evaluating-response/index.html",
+      "view": "activity",
+      "page": "week-10-evaluating-response",
+      "section": "week-10",
+      "week": 10,
+      "activity": "evaluating-response",
+      "activityId": "",
+      "title": "Evaluating an Incident Response | Week 10",
+      "description": "Week 10 activity: Evaluating an Incident Response.",
+      "heading": "Evaluating an Incident Response",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/complete-incident-case/index.html",
+      "view": "activity",
+      "page": "week-10-complete-incident-case",
+      "section": "week-10",
+      "week": 10,
+      "activity": "complete-incident-case",
+      "activityId": "",
+      "title": "Managing a Complete Cyber Security Incident | Week 10",
+      "description": "Week 10 activity: Managing a Complete Cyber Security Incident.",
+      "heading": "Managing a Complete Cyber Security Incident",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-10/applied-knowledge-challenge/index.html",
+      "view": "activity",
+      "page": "week-10-applied-knowledge-challenge",
+      "section": "week-10",
+      "week": 10,
+      "activity": "applied-knowledge-challenge",
+      "activityId": "",
+      "title": "Applied Knowledge Challenge | Week 10",
+      "description": "Week 10 activity: Applied Knowledge Challenge.",
+      "heading": "Applied Knowledge Challenge",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/index.html",
+      "view": "week",
+      "page": "week-11",
+      "section": "week-11",
+      "week": 11,
+      "activity": "",
+      "activityId": "",
+      "title": "Week 11: Cyber Security Incident Reports",
+      "description": "Week 11 overview: analysing evidence, categorising incidents and producing cyber security incident reports.",
+      "heading": "Week 11: Cyber Security Incident Reports",
+      "subtitle": "",
+      "scripts": [],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/after-recovery/index.html",
+      "view": "activity",
+      "page": "week-11-after-recovery",
+      "section": "week-11",
+      "week": 11,
+      "activity": "after-recovery",
+      "activityId": "",
+      "title": "What Happens After Recovery? | Week 11",
+      "description": "Week 11 activity: What Happens After Recovery?.",
+      "heading": "What Happens After Recovery?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/responding-or-reporting/index.html",
+      "view": "activity",
+      "page": "week-11-responding-or-reporting",
+      "section": "week-11",
+      "week": 11,
+      "activity": "responding-or-reporting",
+      "activityId": "",
+      "title": "Responding or Reporting? | Week 11",
+      "description": "Week 11 activity: Responding or Reporting?.",
+      "heading": "Responding or Reporting?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/why-incident-reports/index.html",
+      "view": "activity",
+      "page": "week-11-why-incident-reports",
+      "section": "week-11",
+      "week": 11,
+      "activity": "why-incident-reports",
+      "activityId": "",
+      "title": "Why Organisations Produce Incident Reports | Week 11",
+      "description": "Week 11 activity: Why Organisations Produce Incident Reports.",
+      "heading": "Why Organisations Produce Incident Reports",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/report-structure/index.html",
+      "view": "activity",
+      "page": "week-11-report-structure",
+      "section": "week-11",
+      "week": 11,
+      "activity": "report-structure",
+      "activityId": "",
+      "title": "Understanding Incident Report Structure | Week 11",
+      "description": "Week 11 activity: Understanding Incident Report Structure.",
+      "heading": "Understanding Incident Report Structure",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/where-evidence-belongs/index.html",
+      "view": "activity",
+      "page": "week-11-where-evidence-belongs",
+      "section": "week-11",
+      "week": 11,
+      "activity": "where-evidence-belongs",
+      "activityId": "",
+      "title": "Where Does the Evidence Belong? | Week 11",
+      "description": "Week 11 activity: Where Does the Evidence Belong?.",
+      "heading": "Where Does the Evidence Belong?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/writing-incident-title/index.html",
+      "view": "activity",
+      "page": "week-11-writing-incident-title",
+      "section": "week-11",
+      "week": 11,
+      "activity": "writing-incident-title",
+      "activityId": "",
+      "title": "Writing an Effective Incident Title | Week 11",
+      "description": "Week 11 activity: Writing an Effective Incident Title.",
+      "heading": "Writing an Effective Incident Title",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/objective-description/index.html",
+      "view": "activity",
+      "page": "week-11-objective-description",
+      "section": "week-11",
+      "week": 11,
+      "activity": "objective-description",
+      "activityId": "",
+      "title": "Writing an Objective Incident Description | Week 11",
+      "description": "Week 11 activity: Writing an Objective Incident Description.",
+      "heading": "Writing an Objective Incident Description",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/understanding-categorisation/index.html",
+      "view": "activity",
+      "page": "week-11-understanding-categorisation",
+      "section": "week-11",
+      "week": 11,
+      "activity": "understanding-categorisation",
+      "activityId": "",
+      "title": "Understanding Incident Categorisation | Week 11",
+      "description": "Week 11 activity: Understanding Incident Categorisation.",
+      "heading": "Understanding Incident Categorisation",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/categorising-incidents/index.html",
+      "view": "activity",
+      "page": "week-11-categorising-incidents",
+      "section": "week-11",
+      "week": 11,
+      "activity": "categorising-incidents",
+      "activityId": "",
+      "title": "Categorising Incidents | Week 11",
+      "description": "Week 11 activity: Categorising Incidents.",
+      "heading": "Categorising Incidents",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/borderline-incidents/index.html",
+      "view": "activity",
+      "page": "week-11-borderline-incidents",
+      "section": "week-11",
+      "week": 11,
+      "activity": "borderline-incidents",
+      "activityId": "",
+      "title": "Borderline Incidents | Week 11",
+      "description": "Week 11 activity: Borderline Incidents.",
+      "heading": "Borderline Incidents",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/attacker-techniques/index.html",
+      "view": "activity",
+      "page": "week-11-attacker-techniques",
+      "section": "week-11",
+      "week": 11,
+      "activity": "attacker-techniques",
+      "activityId": "",
+      "title": "Identifying Attacker Techniques | Week 11",
+      "description": "Week 11 activity: Identifying Attacker Techniques.",
+      "heading": "Identifying Attacker Techniques",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/attacker-capability/index.html",
+      "view": "activity",
+      "page": "week-11-attacker-capability",
+      "section": "week-11",
+      "week": 11,
+      "activity": "attacker-capability",
+      "activityId": "",
+      "title": "Assessing Attacker Capability | Week 11",
+      "description": "Week 11 activity: Assessing Attacker Capability.",
+      "heading": "Assessing Attacker Capability",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/technique-motivation-capability/index.html",
+      "view": "activity",
+      "page": "week-11-technique-motivation-capability",
+      "section": "week-11",
+      "week": 11,
+      "activity": "technique-motivation-capability",
+      "activityId": "",
+      "title": "Technique, Motivation or Capability? | Week 11",
+      "description": "Week 11 activity: Technique, Motivation or Capability?.",
+      "heading": "Technique, Motivation or Capability?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/session1-knowledge-check/index.html",
+      "view": "activity",
+      "page": "week-11-session1-knowledge-check",
+      "section": "week-11",
+      "week": 11,
+      "activity": "session1-knowledge-check",
+      "activityId": "",
+      "title": "Session Knowledge Check | Week 11",
+      "description": "Week 11 activity: Session Knowledge Check.",
+      "heading": "Session Knowledge Check",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/session2-retrieval/index.html",
+      "view": "activity",
+      "page": "week-11-session2-retrieval",
+      "section": "week-11",
+      "week": 11,
+      "activity": "session2-retrieval",
+      "activityId": "",
+      "title": "Incident Reporting Retrieval | Week 11",
+      "description": "Week 11 activity: Incident Reporting Retrieval.",
+      "heading": "Incident Reporting Retrieval",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/identifying-impacts/index.html",
+      "view": "activity",
+      "page": "week-11-identifying-impacts",
+      "section": "week-11",
+      "week": 11,
+      "activity": "identifying-impacts",
+      "activityId": "",
+      "title": "Identifying Incident Impacts | Week 11",
+      "description": "Week 11 activity: Identifying Incident Impacts.",
+      "heading": "Identifying Incident Impacts",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/direct-indirect-costs/index.html",
+      "view": "activity",
+      "page": "week-11-direct-indirect-costs",
+      "section": "week-11",
+      "week": 11,
+      "activity": "direct-indirect-costs",
+      "activityId": "",
+      "title": "Direct and Indirect Costs | Week 11",
+      "description": "Week 11 activity: Direct and Indirect Costs.",
+      "heading": "Direct and Indirect Costs",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/calculating-cost/index.html",
+      "view": "activity",
+      "page": "week-11-calculating-cost",
+      "section": "week-11",
+      "week": 11,
+      "activity": "calculating-cost",
+      "activityId": "",
+      "title": "Calculating the Cost of an Incident | Week 11",
+      "description": "Week 11 activity: Calculating the Cost of an Incident.",
+      "heading": "Calculating the Cost of an Incident",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/recording-response/index.html",
+      "view": "activity",
+      "page": "week-11-recording-response",
+      "section": "week-11",
+      "week": 11,
+      "activity": "recording-response",
+      "activityId": "",
+      "title": "Recording the Organisational Response | Week 11",
+      "description": "Week 11 activity: Recording the Organisational Response.",
+      "heading": "Recording the Organisational Response",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/evaluating-effectiveness/index.html",
+      "view": "activity",
+      "page": "week-11-evaluating-effectiveness",
+      "section": "week-11",
+      "week": 11,
+      "activity": "evaluating-effectiveness",
+      "activityId": "",
+      "title": "Evaluating the Effectiveness of the Response | Week 11",
+      "description": "Week 11 activity: Evaluating the Effectiveness of the Response.",
+      "heading": "Evaluating the Effectiveness of the Response",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/evidence-or-assumption/index.html",
+      "view": "activity",
+      "page": "week-11-evidence-or-assumption",
+      "section": "week-11",
+      "week": 11,
+      "activity": "evidence-or-assumption",
+      "activityId": "",
+      "title": "Evidence or Assumption? | Week 11",
+      "description": "Week 11 activity: Evidence or Assumption?.",
+      "heading": "Evidence or Assumption?",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/recurring-weaknesses/index.html",
+      "view": "activity",
+      "page": "week-11-recurring-weaknesses",
+      "section": "week-11",
+      "week": 11,
+      "activity": "recurring-weaknesses",
+      "activityId": "",
+      "title": "Identifying Recurring Weaknesses | Week 11",
+      "description": "Week 11 activity: Identifying Recurring Weaknesses.",
+      "heading": "Identifying Recurring Weaknesses",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/identifying-trends/index.html",
+      "view": "activity",
+      "page": "week-11-identifying-trends",
+      "section": "week-11",
+      "week": 11,
+      "activity": "identifying-trends",
+      "activityId": "",
+      "title": "Identifying Trends | Week 11",
+      "description": "Week 11 activity: Identifying Trends.",
+      "heading": "Identifying Trends",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/improving-arrangements/index.html",
+      "view": "activity",
+      "page": "week-11-improving-arrangements",
+      "section": "week-11",
+      "week": 11,
+      "activity": "improving-arrangements",
+      "activityId": "",
+      "title": "Improving Documentation, Procedures and Controls | Week 11",
+      "description": "Week 11 activity: Improving Documentation, Procedures and Controls.",
+      "heading": "Improving Documentation, Procedures and Controls",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/justified-recommendations/index.html",
+      "view": "activity",
+      "page": "week-11-justified-recommendations",
+      "section": "week-11",
+      "week": 11,
+      "activity": "justified-recommendations",
+      "activityId": "",
+      "title": "Making Justified Recommendations | Week 11",
+      "description": "Week 11 activity: Making Justified Recommendations.",
+      "heading": "Making Justified Recommendations",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/completing-incident-report/index.html",
+      "view": "activity",
+      "page": "week-11-completing-incident-report",
+      "section": "week-11",
+      "week": 11,
+      "activity": "completing-incident-report",
+      "activityId": "",
+      "title": "Completing an Incident Report | Week 11",
+      "description": "Week 11 activity: Completing an Incident Report.",
+      "heading": "Completing an Incident Report",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/reviewing-incident-report/index.html",
+      "view": "activity",
+      "page": "week-11-reviewing-incident-report",
+      "section": "week-11",
+      "week": 11,
+      "activity": "reviewing-incident-report",
+      "activityId": "",
+      "title": "Reviewing an Incident Report | Week 11",
+      "description": "Week 11 activity: Reviewing an Incident Report.",
+      "heading": "Reviewing an Incident Report",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
+    },
+    {
+      "route": "week-11/applied-knowledge-challenge/index.html",
+      "view": "activity",
+      "page": "week-11-applied-knowledge-challenge",
+      "section": "week-11",
+      "week": 11,
+      "activity": "applied-knowledge-challenge",
+      "activityId": "",
+      "title": "Applied Knowledge Challenge | Week 11",
+      "description": "Week 11 activity: Applied Knowledge Challenge.",
+      "heading": "Applied Knowledge Challenge",
+      "subtitle": "",
+      "scripts": [
+        "js/core/backend-progress.js"
+      ],
+      "redirectTo": ""
     }
   ]
 }

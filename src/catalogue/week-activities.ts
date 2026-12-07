@@ -8,7 +8,7 @@ import {
 } from "@learning-platform/ui";
 import type { ContentPackage, WeekPageModel } from "../curriculum/from-package";
 
-export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8];
+export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
 
 export function isCatalogueWeek(week: number): boolean {
   return CATALOGUE_WEEKS.includes(week);
@@ -22,7 +22,10 @@ export const CATALOGUE_PROGRESS_SCRIPTS: Record<number, string[]> = {
   5: ["js/week5-progress.js", "js/core/backend-progress.js"],
   6: ["js/week6-progress.js", "js/core/backend-progress.js"],
   7: ["js/week7-progress.js", "js/core/backend-progress.js"],
-  8: ["js/core/backend-progress.js"]
+  8: ["js/core/backend-progress.js"],
+  9: ["js/core/backend-progress.js"],
+  10: ["js/core/backend-progress.js"],
+  11: ["js/core/backend-progress.js"]
 };
 
 /**
@@ -193,6 +196,98 @@ export const WEEK_ACTIVITY_SLUGS: Record<number, Record<string, string>> = {
     "week8-recommending-improvements": "recommending-improvements",
     "week8-ocr-answer-improvement": "ocr-answer-improvement",
     "week8-extended-scenario-questions": "extended-scenario-questions"
+  },
+  9: {
+    "week9-session1-retrieval": "session1-retrieval",
+    "week9-why-protect-data": "why-protect-data",
+    "week9-data-at-rest": "data-at-rest",
+    "week9-data-in-transit": "data-in-transit",
+    "week9-data-in-use": "data-in-use",
+    "week9-cloud-data-protection": "cloud-data-protection",
+    "week9-access-controls-least-privilege": "access-controls-least-privilege",
+    "week9-mobile-removable-storage": "mobile-removable-storage",
+    "week9-northbank-data-protection-scenario": "northbank-data-protection-scenario",
+    "week9-ocr-data-protection-practice": "ocr-data-protection-practice",
+    "week9-encryption-fundamentals": "encryption-fundamentals",
+    "week9-plaintext-ciphertext-keys": "plaintext-ciphertext-keys",
+    "week9-symmetric-encryption": "symmetric-encryption",
+    "week9-asymmetric-encryption": "asymmetric-encryption",
+    "week9-comparing-encryption-methods": "comparing-encryption-methods",
+    "week9-hashing-integrity": "hashing-integrity",
+    "week9-encryption-applications": "encryption-applications",
+    "week9-encryption-limitations": "encryption-limitations",
+    "week9-northbank-encryption-scenario": "northbank-encryption-scenario",
+    "week9-ocr-encryption-exam-practice": "ocr-encryption-exam-practice",
+    "week9-session2-retrieval": "session2-retrieval",
+    "week9-staff-role-permissions": "staff-role-permissions",
+    "week9-device-management": "device-management",
+    "week9-remote-working": "remote-working",
+    "week9-staff-awareness": "staff-awareness",
+    "week9-backup-design": "backup-design",
+    "week9-backup-sequence": "backup-sequence",
+    "week9-restoration-and-ransomware": "restoration-and-ransomware",
+    "week9-evaluate-procedures": "evaluate-procedures",
+    "week9-ocr-procedures-practice": "ocr-procedures-practice"
+  },
+  10: {
+    "week10-what-would-you-do-first": "what-would-you-do-first",
+    "week10-why-response-plans": "why-response-plans",
+    "week10-who-is-responsible": "who-is-responsible",
+    "week10-reporting-and-escalation": "reporting-and-escalation",
+    "week10-establishing-extent": "establishing-extent",
+    "week10-confirmed-or-suspected": "confirmed-or-suspected",
+    "week10-interpreting-alerts": "interpreting-alerts",
+    "week10-understanding-containment": "understanding-containment",
+    "week10-choosing-containment": "choosing-containment",
+    "week10-containment-disruption": "containment-disruption",
+    "week10-containment-or-eradication": "containment-or-eradication",
+    "week10-removing-threat": "removing-threat",
+    "week10-response-decision-making": "response-decision-making",
+    "week10-session1-knowledge-check": "session1-knowledge-check",
+    "week10-session2-retrieval": "session2-retrieval",
+    "week10-reducing-impact": "reducing-impact",
+    "week10-maintaining-services": "maintaining-services",
+    "week10-recovering-systems": "recovering-systems",
+    "week10-are-backups-safe": "are-backups-safe",
+    "week10-restoring-services": "restoring-services",
+    "week10-confirming-normal": "confirming-normal",
+    "week10-monitoring-after-recovery": "monitoring-after-recovery",
+    "week10-preserving-evidence": "preserving-evidence",
+    "week10-evidence-integrity": "evidence-integrity",
+    "week10-prioritising-actions": "prioritising-actions",
+    "week10-evaluating-response": "evaluating-response",
+    "week10-complete-incident-case": "complete-incident-case",
+    "week10-applied-knowledge-challenge": "applied-knowledge-challenge"
+  },
+  11: {
+    "week11-after-recovery": "after-recovery",
+    "week11-responding-or-reporting": "responding-or-reporting",
+    "week11-why-incident-reports": "why-incident-reports",
+    "week11-report-structure": "report-structure",
+    "week11-where-evidence-belongs": "where-evidence-belongs",
+    "week11-writing-incident-title": "writing-incident-title",
+    "week11-objective-description": "objective-description",
+    "week11-understanding-categorisation": "understanding-categorisation",
+    "week11-categorising-incidents": "categorising-incidents",
+    "week11-borderline-incidents": "borderline-incidents",
+    "week11-attacker-techniques": "attacker-techniques",
+    "week11-attacker-capability": "attacker-capability",
+    "week11-technique-motivation-capability": "technique-motivation-capability",
+    "week11-session1-knowledge-check": "session1-knowledge-check",
+    "week11-session2-retrieval": "session2-retrieval",
+    "week11-identifying-impacts": "identifying-impacts",
+    "week11-direct-indirect-costs": "direct-indirect-costs",
+    "week11-calculating-cost": "calculating-cost",
+    "week11-recording-response": "recording-response",
+    "week11-evaluating-effectiveness": "evaluating-effectiveness",
+    "week11-evidence-or-assumption": "evidence-or-assumption",
+    "week11-recurring-weaknesses": "recurring-weaknesses",
+    "week11-identifying-trends": "identifying-trends",
+    "week11-improving-arrangements": "improving-arrangements",
+    "week11-justified-recommendations": "justified-recommendations",
+    "week11-completing-incident-report": "completing-incident-report",
+    "week11-reviewing-incident-report": "reviewing-incident-report",
+    "week11-applied-knowledge-challenge": "applied-knowledge-challenge"
   }
 };
 

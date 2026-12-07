@@ -2,7 +2,7 @@
   "schema": "lp.content.curriculum",
   "schemaVersion": "0.1.0",
   "id": "unit-3-cyber-security-curriculum",
-  "version": "0.2.0",
+  "version": "0.5.0",
   "metadata": {
     "title": "Unit 3 Cyber Security",
     "course": "ocr-level-3-it"
@@ -10,7 +10,8 @@
   "relationships": {
     "learningOutcomes": [
       "LO1",
-      "LO3"
+      "LO3",
+      "LO4"
     ],
     "assignments": [
       "formative-practice"
@@ -23,7 +24,10 @@
       "week-5",
       "week-6",
       "week-7",
-      "week-8"
+      "week-8",
+      "week-9",
+      "week-10",
+      "week-11"
     ]
   }
 }
