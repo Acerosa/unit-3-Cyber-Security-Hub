@@ -3169,7 +3169,7 @@
       "activity": "",
       "activityId": "",
       "title": "Week 9: Data Protection, Encryption and Procedures",
-      "description": "Week 9 overview for OCR Level 3 IT Unit 3 Cyber Security: data protection, encryption and procedural controls.",
+      "description": "Week 9 overview: data protection, encryption and procedural controls.",
       "heading": "Week 9: Data Protection, Encryption and Procedures",
       "subtitle": "",
       "scripts": [],
@@ -3336,9 +3336,9 @@
       "week": 9,
       "activity": "ocr-data-protection-practice",
       "activityId": "",
-      "title": "ocr-data-protection-practice | Week 9",
+      "title": "Applied Knowledge Challenge: Data Protection | Week 9",
       "description": "Week 9 activity: ocr data protection practice.",
-      "heading": "OCR Data Protection Practice",
+      "heading": "Applied Knowledge Challenge: Data Protection",
       "subtitle": "",
       "scripts": [
         "js/core/backend-progress.js"
@@ -3506,9 +3506,9 @@
       "week": 9,
       "activity": "ocr-encryption-exam-practice",
       "activityId": "",
-      "title": "ocr-encryption-exam-practice | Week 9",
+      "title": "Applied Knowledge Challenge: Encryption | Week 9",
       "description": "Week 9 activity: ocr encryption exam practice.",
-      "heading": "OCR Encryption Exam Practice",
+      "heading": "Applied Knowledge Challenge: Encryption",
       "subtitle": "",
       "scripts": [
         "js/core/backend-progress.js"
@@ -3676,9 +3676,9 @@
       "week": 9,
       "activity": "ocr-procedures-practice",
       "activityId": "",
-      "title": "ocr-procedures-practice | Week 9",
+      "title": "Applied Knowledge Challenge: Procedural Controls | Week 9",
       "description": "Week 9 activity: ocr procedures practice.",
-      "heading": "Ocr Procedures Practice",
+      "heading": "Applied Knowledge Challenge: Procedural Controls",
       "subtitle": "",
       "scripts": [
         "js/core/backend-progress.js"

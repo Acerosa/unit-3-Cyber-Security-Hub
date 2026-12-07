@@ -2,6 +2,11 @@
  * Week 11 Session 1: Incident reporting, categorisation and attacker analysis.
  * 14 activities. Usable without completing Week 10: each activity that needs
  * the Northbank incident carries the facts it needs.
+ *
+ * Pacing: roughly 70 progress units across the session (each choice, each
+ * classification item, each ordering and each written response counts as one).
+ * The full incident summary appears once (first activity). Later activities use
+ * a one or two line context, or the compact fact lists defined below.
  */
 
 import {
@@ -29,15 +34,22 @@ const confirmedCost = staffCost + INCIDENT.costs.temporaryCover.amount;
 
 const org = SECONDARY_ORGS;
 
-/** Short, self-contained summary so no activity depends on Week 10. */
+/** Full summary. Used once, in the opening activity, so no activity depends on Week 10. */
 const INCIDENT_SUMMARY = `${NORTHBANK.note} On ${INCIDENT.date}, Jordan Hale, a receptionist at ${NORTHBANK.sites.riverside}, reported odd activity in their staff email. The day before, Jordan had clicked a link in an email that looked like a password reset from Northbank IT and had typed their password into a page that imitated the staff login screen. Logs later showed that the stolen password was used from outside the United Kingdom at 18:42 that evening, and twelve patient records in the electronic patient record (EPR) system were viewed. The account was disabled, access was restored safely, and normal reception work resumed by 16:00. This is the incident you will report on.`;
 
+/** One-line reminder for activities that only need to know which incident is meant. */
+const SHORT_CONTEXT = `Northbank Community Health Partnership is a fictional health organisation. On ${INCIDENT.date}, receptionist Jordan Hale at ${NORTHBANK.sites.riverside} reported odd activity in their staff email after typing a password into a fake staff login page.`;
+
+/** Compact evidence list for the attacker analysis activities. */
+const ATTACK_FACTS = "A look-alike password reset email led Jordan to a fake staff login page that captured their password. At 18:42 a sign-in from outside the United Kingdom used that password and viewed twelve patient records. A forwarding rule was created on Jordan's mailbox and later removed. No malware was found, and multi-factor authentication (MFA) was not enabled on reception accounts. Whether any data was copied is not confirmed.";
+
+/** Full fact file. Used for the description-writing task and nowhere else. */
 const FACT_FILE = [
   "Confirmed: Jordan entered their password on a phishing page the afternoon before the report.",
   "Confirmed: an external sign-in used Jordan's credentials at 18:42 and ended at 19:05.",
   "Confirmed: twelve EPR patient records were viewed during that session; no clinical notes were edited.",
   "Confirmed: a forwarding rule that would copy new inbox messages to an external address was created on Jordan's mailbox, then removed by IT support.",
-  "Confirmed: no malware was found on the reception PC; multi-factor authentication (MFA) was not enabled on reception accounts.",
+  "Confirmed: no malware was found on the reception PC; MFA was not enabled on reception accounts.",
   "Confirmed: Harbour View clinic and the hosted appointments service were not affected.",
   "Not confirmed: whether any patient data was copied off the system.",
   "Not confirmed: whether other Northbank staff received the same phishing email."
@@ -82,9 +94,6 @@ const afterRecovery = activity({
       [
         ["t1", "Disable the compromised account and revoke active sessions", "during", "This stops harm continuing, so it cannot wait for a report."],
         ["t2", "Add up IT staff hours and the cost of extra reception supervision", "after", "Costs are usually totalled once the work is complete and the figures are available."],
-        ["t3", "Block the phishing domain on the web filter", "during", "This is a containment action taken while the incident is live."],
-        ["t4", "Set out clearly what is confirmed and what is still unknown", "after", "A report needs a checked, balanced account that separates evidence from assumption."],
-        ["t5", "Restore access using the normal role permissions", "during", "This is recovery work that returns the service to normal."],
         ["t6", "Recommend that MFA is enabled on all reception accounts in future", "after", "Looking ahead and recommending change is the purpose of the review that follows recovery."]
       ],
       "Response work is urgent and practical. Reporting work is reflective: it checks the facts, measures the effect and recommends change."
@@ -123,10 +132,7 @@ const respondingOrReporting = activity({
       ],
       [
         ["s1", "Written while events are still unfolding, with decisions made quickly", "respond", "Live notes are brief and written under time pressure."],
-        ["s2", "Written once the facts are checked, for readers who were not there", "report", "A report is prepared afterwards for a wider audience."],
-        ["s3", "Aims to stop harm continuing and get the service working", "respond", "That is the purpose of live response."],
         ["s4", "Aims to explain what happened, what it cost and what should change", "report", "Explanation, measurement and recommendation are the purpose of a report."],
-        ["s5", "Records times and who did what", "both", "Timestamps and ownership matter in live notes and in the finished report."],
         ["s6", "Must keep confirmed facts separate from assumptions", "both", "Mixing the two causes wrong decisions during a response and misleading conclusions in a report."]
       ],
       "The report depends on good response records, and good response records are written with the future report in mind."
@@ -173,14 +179,12 @@ const whyIncidentReports = activity({
       [
         ["mgmt", "Senior management"],
         ["tech", "IT and security team"],
-        ["dpa", "Data protection adviser"],
-        ["staff", "Clinic staff"]
+        ["dpa", "Data protection adviser"]
       ],
       [
         ["n1", "Deciding whether to fund MFA for every reception account", "mgmt", "Funding and priorities are management decisions that rely on impact and cost evidence."],
         ["n2", "Checking whether the logs gave early warning and which technical settings need changing", "tech", "Reviewing detection and technical controls is the IT and security team's work."],
-        ["n3", "Judging whether patient data was involved and what was and was not confirmed", "dpa", "The adviser needs accurate facts about personal data in order to apply the organisation's procedures and the relevant law."],
-        ["n4", "Learning what an unexpected password email looks like and who to tell", "staff", "Practical lessons for staff should flow from what the report found."]
+        ["n3", "Judging whether patient data was involved and what was and was not confirmed", "dpa", "The adviser needs accurate facts about personal data in order to apply the organisation's procedures and the relevant law."]
       ],
       "One report serves several audiences, so it has to be clear, accurate and organised enough for each of them to find what they need."
     ),
@@ -225,26 +229,18 @@ const reportStructure = activity({
       "group",
       "Group each field by the main job it does in the report.",
       [
-        ["identify", "Identify the incident"],
-        ["describe", "Describe and classify it"],
+        ["identify", "Identify, describe and classify the incident"],
         ["attacker", "Analyse the attack"],
         ["measure", "Measure the consequences"],
         ["learn", "Record action and learning"]
       ],
       [
-        ["f1", "Title", "identify", "The title labels the incident so it can be found and referred to."],
-        ["f2", "Date", "identify", "The date places the incident in time."],
-        ["f3", "Target", "identify", "The target says what was attacked or affected."],
-        ["f4", "Description", "describe", "The description gives the objective account."],
-        ["f5", "Categorisation", "describe", "Categorisation classifies the type and severity."],
+        ["f5", "Categorisation", "identify", "Categorisation classifies the type and severity, which helps readers place the incident alongside others."],
         ["f6", "Techniques", "attacker", "Techniques explain how the attack was carried out."],
-        ["f7", "Capability", "attacker", "Capability is a judgement about the attacker's ability and resources."],
-        ["f8", "Impact", "measure", "Impact describes the effects of the incident."],
-        ["f9", "Costs", "measure", "Costs put financial and resource figures on those effects."],
-        ["f10", "Responses", "learn", "Responses record what was done."],
-        ["f11", "Future management", "learn", "Future management records what will change as a result."]
+        ["f9", "Costs", "measure", "Costs put financial and resource figures on the effects of the incident."],
+        ["f10", "Responses", "learn", "Responses record what was done."]
       ],
-      "The fields move from identifying the incident, to describing it, to analysing the attack, to measuring effects, to learning from it."
+      "The fields move from identifying and describing the incident, to analysing the attack, to measuring effects, to learning from it."
     ),
     a4.choose(
       "future",
@@ -269,7 +265,7 @@ const whereEvidenceBelongs = activity({
   summary: "Place pieces of evidence from the Northbank incident in the correct report field.",
   activityType: "Classification",
   blocks: [
-    a5.p("context", INCIDENT_SUMMARY),
+    a5.p("context", SHORT_CONTEXT),
     a5.p(
       "intro",
       "A common weakness in reports is putting the right evidence in the wrong place. A report where costs are tucked into the description, or recommendations are mixed into the impact, is harder to use. Each field has a job, and each piece of evidence should sit where it does that job."
@@ -279,47 +275,29 @@ const whereEvidenceBelongs = activity({
       "Decide which report field each piece of Northbank evidence belongs in.",
       [
         ["description", "Description"],
-        ["techniques", "Techniques"],
         ["impact", "Impact"],
         ["costs", "Costs"],
-        ["responses", "Responses"],
         ["future", "Future management"]
       ],
       [
         ["e1", "A sign-in using Jordan's credentials took place at 18:42 and 12 EPR entries were opened before the session ended at 19:05", "description", "This states the sequence of events in neutral terms."],
-        ["e2", "A look-alike email led to a password being typed into a fake staff login page", "techniques", "This explains how the attack was carried out."],
-        ["e3", "Riverside reception access was restricted for about three hours", "impact", "This is an effect on the service."],
-        ["e4", `IT support and incident lead time: ${INCIDENT.costs.itStaffHours.hours} hours at £${INCIDENT.costs.itStaffHours.rate} per hour = £${staffCost}`, "costs", "This is a confirmed financial figure with its calculation."],
-        ["e5", "The mailbox forwarding rule was removed and the account was recreated with MFA", "responses", "This records actions taken."],
-        ["e6", "Consider enabling MFA on all staff accounts and run refresher training on suspicious password emails", "future", "These are recommendations for change."],
         ["e7", "Patient confidentiality was affected because twelve records were viewed without a clinical need", "impact", "This describes a consequence for people and data, rather than reporting the event itself."],
-        ["e8", `A potential cost of £${INCIDENT.costs.estimatedNotification.amount} if patient notification letters are later required`, "costs", "This is a cost figure, and it is labelled as potential so it is not mixed with confirmed spending."]
+        ["e8", `A potential cost of £${INCIDENT.costs.estimatedNotification.amount} if patient notification letters are later required`, "costs", "This is a cost figure, and it is labelled as potential so it is not mixed with confirmed spending."],
+        ["e6", "Consider enabling MFA on all staff accounts and run refresher training on suspicious password emails", "future", "These are recommendations for change."]
       ],
-      "Each field has its own job. Facts about events go in the description, method in techniques, effects in impact, figures in costs, actions in responses and recommendations in future management."
+      "Each field has its own job. Facts about events go in the description, effects in impact, figures in costs and recommendations in future management."
     ),
     a5.choose(
       "repeat",
       "The same fact, such as the twelve viewed records, is relevant to the description, the impact and the categorisation. What is the best approach?",
       [
         ["a", "Write it in full in every section so no reader misses it"],
-        ["b", "State it where it belongs in each field, in the way that field needs it, and keep wording consistent without copying whole paragraphs"],
+        ["b", "State it where it belongs in each field, in the way that field needs it, and keep wording and figures consistent without copying whole paragraphs"],
         ["c", "Only mention it once, in the description, and leave other fields blank"],
         ["d", "Use different numbers in each section depending on how serious you want it to look"]
       ],
       "b",
       "A fact can matter to several fields. Each field uses it for its own purpose, and the facts must be consistent. Different numbers in different sections would damage trust in the whole report."
-    ),
-    a5.choose(
-      "neutral",
-      "Which wording is the best way to record Jordan's part in the incident in the description?",
-      [
-        ["a", "Jordan carelessly gave away their password"],
-        ["b", "Jordan entered their password on a page that imitated the staff login screen"],
-        ["c", "Jordan broke the rules on email safety"],
-        ["d", "Jordan is responsible for the breach"]
-      ],
-      "b",
-      "The description should state what happened, not judge the person. The other options include opinion or blame that the evidence does not establish."
     )
   ]
 });
@@ -334,11 +312,7 @@ const writingIncidentTitle = activity({
   blocks: [
     a6.p(
       "intro",
-      "The title is often the only part of a report that some people read. It appears in lists, dashboards and emails. An effective title is short, factual and specific. It says what happened, where and, if known, how. It does not blame a person, exaggerate the seriousness, or state something that is not yet confirmed."
-    ),
-    a6.p(
-      "checks",
-      "A quick test: could a reader who knows nothing about the incident tell from the title what kind of event it was and where it took place? Does every word in it match the evidence?"
+      "The title is often the only part of a report that some people read. It appears in lists, dashboards and emails. An effective title is short, factual and specific. It says what happened, where and, if known, how. It does not blame a person, exaggerate the seriousness, or state something that is not yet confirmed. A quick test: could a reader who knows nothing about the incident tell from the title what kind of event it was and where it took place, and does every word match the evidence?"
     ),
     a6.choose(
       "northbank",
@@ -361,11 +335,8 @@ const writingIncidentTitle = activity({
       ],
       [
         ["t1", `Ransomware encryption of the dispatch system at ${org.harbourline.name} depots`, "good", "It says what happened, to which system and where."],
-        ["t2", "IT problem", "weak", "It is far too vague to tell the reader anything."],
         ["t3", `${org.westferry.name} staff member caused data leak`, "weak", "It blames a person and states a cause and an outcome that may not be confirmed."],
-        ["t4", `Unauthorised access to a ${org.brookdale.name} shared drive using compromised staff credentials`, "good", "It states the type of incident, the target and the method."],
-        ["t5", "Cyber attack", "weak", "Every incident in this unit is a cyber attack, so the title does not identify this one."],
-        ["t6", `Disruption to ${org.calder.name} line 2 control system following malware infection`, "good", "It identifies the system, the effect and the cause."]
+        ["t5", "Cyber attack", "weak", "Every incident in this unit is a cyber attack, so the title does not identify this one."]
       ],
       "Effective titles are specific, neutral and match the evidence."
     ),
@@ -389,8 +360,10 @@ const objectiveDescription = activity({
       "intro",
       "The description tells the story of the incident. An objective description is based on evidence and written in neutral language. It states what is confirmed, says clearly what is not yet confirmed, and avoids opinions, blame and guesses presented as facts. It usually follows time order, and includes enough detail for a reader to follow events without needing the logs."
     ),
-    a7.p("record-intro", "Use this fact file for the Northbank incident."),
-    a7.p("record", `${INCIDENT_SUMMARY} ${FACT_FILE}`),
+    a7.note(
+      "record",
+      `Fact file for the Northbank incident. ${SHORT_CONTEXT} ${FACT_FILE}`
+    ),
     a7.sort(
       "sentences",
       "Decide whether each sentence is suitable for an objective description.",
@@ -403,11 +376,7 @@ const objectiveDescription = activity({
         ["s1", "Authentication logs show a sign-in to Jordan's account at 18:42 from an address outside the United Kingdom.", "objective", "It reports what the logs show and nothing more."],
         ["s2", "The attacker must have copied all twelve records they viewed.", "assume", "Viewing is confirmed, copying is not. This turns a possibility into a fact."],
         ["s3", "Jordan was careless and should have known better.", "opinion", "This is a judgement about a person, not a description of events."],
-        ["s4", "The investigation has not yet confirmed whether any patient data was copied off the system.", "objective", "Stating what is unconfirmed is part of being objective."],
-        ["s5", "The attacker is probably a criminal gang based abroad.", "assume", "A sign-in address does not show who was behind it, or where they were."],
-        ["s6", "A forwarding rule was created on Jordan's mailbox and later removed by IT support.", "objective", "It is confirmed and it is neutral."],
-        ["s7", "Reception was a disaster all morning.", "opinion", "It is vague and emotive. The evidence supports restricted access for about three hours."],
-        ["s8", "No malware was found on Jordan's PC.", "objective", "A negative finding is still a finding and belongs in the description."]
+        ["s4", "The investigation has not yet confirmed whether any patient data was copied off the system.", "objective", "Stating what is unconfirmed is part of being objective."]
       ],
       "Objective writing reports what the evidence shows, says plainly what is unknown, and leaves out opinion."
     ),
@@ -464,12 +433,8 @@ const understandingCategorisation = activity({
       [
         ["x1", "Phishing", "type", "Phishing describes the kind of event."],
         ["x2", "Critical", "severity", "Critical describes seriousness."],
-        ["x3", "Malware infection", "type", "This is a kind of incident."],
-        ["x4", "Minor", "severity", "Minor describes seriousness."],
         ["x5", "Denial of service", "type", "This is a kind of incident."],
-        ["x6", "Significant", "severity", "Significant describes seriousness."],
-        ["x7", "Unauthorised access", "type", "This is a kind of incident."],
-        ["x8", "Negligible", "severity", "Negligible describes seriousness."]
+        ["x6", "Significant", "severity", "Significant describes seriousness."]
       ],
       "Type and severity answer different questions, and a complete categorisation gives both."
     ),
@@ -498,7 +463,7 @@ const categorisingIncidents = activity({
   blocks: [
     a9.p(
       "intro",
-      "Now apply the severity categories. Use this scale for the activity. Critical: essential services stopped across the organisation or many sites, or sensitive data confirmed lost or exposed on a large scale, or people harmed. Significant: an important service disrupted or sensitive data affected, with real consequences, but limited in scope and under control. Minor: small, short-lived effect on a few users or a non-essential system, no sensitive data affected, easy recovery. Negligible: prevented, or no meaningful effect."
+      "Now apply the severity categories from the previous activity. Critical means essential services stopped widely, large-scale confirmed exposure of sensitive data, or people harmed. Significant means an important service or sensitive data is affected, with real consequences, but limited and under control. Minor means a small, short-lived effect with no sensitive data. Negligible means prevented or no meaningful effect."
     ),
     a9.sort(
       "severity",
@@ -512,12 +477,8 @@ const categorisingIncidents = activity({
       [
         ["i1", `A phishing email sent to ${org.oakridge.name} was stopped by the mail filter and was never delivered to any inbox.`, "negligible", "The attack was prevented and had no meaningful effect."],
         ["i2", `A self-service kiosk in one ${org.meridian.name} store showed a defaced screen for 30 minutes. Nothing else was affected and no customer data was involved.`, "minor", "The effect is small and short-lived, on a non-essential system, with no sensitive data."],
-        ["i3", `An attack stopped production on one line at ${org.calder.name} for six hours. Service was restored from backup and no data was lost.`, "significant", "An important service was disrupted with real consequences, but the scope was limited and it was brought under control."],
-        ["i4", `Names, addresses and account numbers of thousands of ${org.westferry.name} members were confirmed to have been copied by an attacker.`, "critical", "Sensitive data was confirmed exposed on a large scale."],
-        ["i5", `Ransomware halted the dispatch system at every ${org.harbourline.name} depot for two days.`, "critical", "An essential service was stopped across the organisation."],
         ["i6", `An attacker was confirmed to have accessed the notes of 20 patients held on one ${org.brookdale.name} laptop. The laptop was isolated and the situation was contained on the same day.`, "significant", "Sensitive data was affected with real consequences, but the scope was limited and under control."],
-        ["i7", `Guest wifi at ${org.oakridge.name} was slow for 20 minutes because of a scan from one student device. No data was affected.`, "minor", "A small, short-lived effect on a non-essential service with no data affected."],
-        ["i8", `An internet port scan against ${org.meridian.name} was blocked by the firewall and recorded in the logs only.`, "negligible", "Nothing meaningful happened beyond a log entry."]
+        ["i5", `Ransomware halted the dispatch system at every ${org.harbourline.name} depot for two days.`, "critical", "An essential service was stopped across the organisation."]
       ],
       "Look at scope, sensitivity of data, importance of the service and the evidence together to reach the best-fit category."
     ),
@@ -546,11 +507,7 @@ const borderlineIncidents = activity({
   blocks: [
     a10.p(
       "intro",
-      "Real incidents rarely match a scale perfectly. One factor may suggest Minor while another suggests Significant. In these cases, the written justification matters more than the label. A reader should be able to see which factors you weighed, which evidence you treated as confirmed and what would change your mind. More than one answer can be reasonable if it is argued well from the evidence."
-    ),
-    a10.p(
-      "scale",
-      "Scale reminder. Critical: essential services stopped widely, sensitive data confirmed exposed on a large scale, or people harmed. Significant: an important service disrupted or sensitive data affected, with real consequences but limited and under control. Minor: small and short-lived, no sensitive data, easy recovery. Negligible: prevented or no meaningful effect. If your organisation has its own scale, apply that instead."
+      "Real incidents rarely match a scale perfectly. One factor may suggest Minor while another suggests Significant. In these cases, the written justification matters more than the label. A reader should be able to see which factors you weighed, which evidence you treated as confirmed and what would change your mind. More than one answer can be reasonable if it is argued well from the evidence. Use the four categories from this session (Critical, Significant, Minor, Negligible), or your organisation's own scale if it has one."
     ),
     a10.choose(
       "approach",
@@ -566,7 +523,7 @@ const borderlineIncidents = activity({
     ),
     a10.p(
       "case-a",
-      `Case A: the Northbank incident. ${FACT_FILE} Reception access was restricted for about three hours. Sensitive patient records were viewed, but only twelve, from one account, and the service continued using a temporary process. Confirmed costs are £${confirmedCost}; a further £${INCIDENT.costs.estimatedNotification.amount} is potential only.`
+      `Case A: the Northbank incident. ${ATTACK_FACTS} Reception access was restricted for about three hours. The twelve records were viewed from one account, and the service continued using a temporary process. Confirmed costs are £${confirmedCost}; a further £${INCIDENT.costs.estimatedNotification.amount} is potential only.`
     ),
     a10.write(
       "case-a-response",
@@ -597,7 +554,7 @@ const attackerTechniques = activity({
   summary: "Identify the techniques used in an incident and distinguish them from weaknesses and outcomes.",
   activityType: "Learning",
   blocks: [
-    a11.p("context", INCIDENT_SUMMARY),
+    a11.note("context", `Northbank evidence. ${ATTACK_FACTS}`),
     a11.p(
       "intro",
       "When we analyse an attacker, four separate questions are useful. Who might they be (the attacker type)? Why did they do it (the motivation)? How did they do it (the techniques)? How able are they (the capability)? This activity focuses on techniques. A technique is a method an attacker uses to reach their goal, such as phishing, guessing or reusing passwords, installing malware, exploiting unpatched software, flooding a service with traffic, or using a valid account without permission."
@@ -616,26 +573,12 @@ const attackerTechniques = activity({
         ["not", "Not a technique: a weakness or an outcome"]
       ],
       [
-        ["e1", "An email imitated a Northbank IT password reset but came from a different domain", "phish", "A deceptive message sent to trick someone is phishing."],
         ["e2", "A fake staff login page captured the password Jordan typed", "phish", "Capturing credentials through a fake page is credential harvesting."],
         ["e3", "A sign-in to Jordan's account at 18:42 used the captured password from outside the United Kingdom", "valid", "The attacker used a genuine credential without permission."],
         ["e4", "A rule was created to send copies of new inbox messages to an external address", "rule", "A forwarding rule can give ongoing access to information. It is a deliberate action by the attacker."],
-        ["e5", "MFA was not enabled on reception accounts", "not", "This is a weakness in Northbank's defences, not something the attacker did."],
-        ["e6", "Twelve patient records were viewed", "not", "This is an outcome and part of the impact."]
+        ["e5", "MFA was not enabled on reception accounts", "not", "This is a weakness in Northbank's defences, not something the attacker did. Outcomes, such as records being viewed, also belong elsewhere in the report."]
       ],
       "Techniques are actions by the attacker. Weaknesses and outcomes belong elsewhere in the report."
-    ),
-    a11.choose(
-      "best",
-      "Which entry is written best for the techniques field of the Northbank report?",
-      [
-        ["a", "Hacking"],
-        ["b", "The attacker used phishing to harvest a password, then used the valid credentials to sign in, then created a mailbox forwarding rule"],
-        ["c", "Northbank had weak security so the attacker got in easily"],
-        ["d", "The attacker installed malware and took over the PC"]
-      ],
-      "b",
-      "Option b names each technique in sequence and is supported by the evidence. Option a is vague, option c is a judgement about weaknesses and option d contradicts the finding that no malware was found."
     ),
     a11.write(
       "chain",
@@ -653,14 +596,14 @@ const attackerCapability = activity({
   summary: "Judge attacker capability from the evidence and recognise the limits of that judgement.",
   activityType: "Scenario",
   blocks: [
-    a12.p("context", INCIDENT_SUMMARY),
+    a12.note("context", `Northbank evidence. ${ATTACK_FACTS} The sign-in session lasted about 20 minutes, and no other account or service was reached.`),
     a12.p(
       "intro",
       "Capability means how able the attacker is to carry out attacks of this kind. It includes their technical skill, their tools and resources, how well they plan and how organised they are. Capability is a judgement, not a fact, so a report should say what evidence supports it. A simple scale of low, moderate or high is often used, though organisations may use different wording."
     ),
     a12.p(
       "indicators",
-      "Signs of lower capability include relying on common, ready-made methods, simple or short attacks and no attempt to avoid detection. Signs of higher capability include careful preparation, custom tools, attempts to hide activity, ways of keeping access over time and attacks across several systems. Be careful: a simple technique does not prove a low capability, because skilled attackers often use simple methods when those methods work."
+      "Signs of lower capability include relying on common, ready-made methods, simple or short attacks and no attempt to avoid detection. Signs of higher capability include careful preparation, custom tools, attempts to hide activity, ways of keeping access over time and attacks across several systems. Be careful: a simple technique does not prove a low capability, because skilled attackers often use simple methods when those methods work. Also, a gap in the target's defences tells you about the target, not about the attacker."
     ),
     a12.sort(
       "indicators-sort",
@@ -673,10 +616,7 @@ const attackerCapability = activity({
       [
         ["c1", "The attack used only credentials. No malware or special tools were found.", "lower", "Reliance on common methods and no custom tools suggest limited resources."],
         ["c2", "A forwarding rule was created to keep receiving copies of new messages", "higher", "It shows some planning to keep access beyond the initial session."],
-        ["c3", "The session lasted about 20 minutes and no other account or service was reached", "lower", "The attacker's activity was narrow. This could also mean they were interrupted, so it is not conclusive."],
-        ["c4", "The stolen password was used within hours of being captured", "higher", "Acting quickly suggests some organisation and a ready process."],
-        ["c5", "MFA was not enabled on reception accounts", "neither", "This describes a gap in Northbank's defences, not what the attacker can do."],
-        ["c6", "Reception staff had not been shown how to spot look-alike domains", "neither", "This is a gap in awareness at Northbank, not evidence about the attacker."]
+        ["c5", "MFA was not enabled on reception accounts", "neither", "This describes a gap in Northbank's defences, not what the attacker can do."]
       ],
       "Capability must be judged from what the attacker did and used, not from what the target failed to have in place."
     ),
@@ -722,17 +662,10 @@ const techniqueMotivationCapability = activity({
         ["type", "Attacker type"]
       ],
       [
-        ["s1", "Sent a look-alike password reset email to staff", "technique", "This is a method used in the attack."],
-        ["s2", "Wanted to sell patient details to buyers", "motivation", "This explains why, not how."],
-        ["s3", "Has well-developed tools, time to prepare and works as a team", "capability", "This describes ability and resources."],
-        ["s4", "An organised criminal group", "type", "This says who the attacker is."],
         ["s5", `Disagreed with a ${org.oakridge.name} policy and wanted to embarrass the college publicly`, "motivation", "This is a reason for acting."],
         ["s6", `Used a flood of requests from thousands of devices against ${org.meridian.name}'s website`, "technique", "This is a method of attack."],
         ["s7", "Knew how to hide activity from logs and kept access for months", "capability", "This shows skill and persistence."],
-        ["s8", "A current employee with legitimate access to the system", "type", "This says who the attacker is."],
-        ["s9", "Hoped to be paid a ransom to restore encrypted files", "motivation", "This explains why the attack was carried out."],
-        ["s10", "Guessed weak passwords repeatedly until one worked", "technique", "This is a method of attack."],
-        ["s11", "Limited technical skill and relied on tools made by others", "capability", "This describes how able the attacker is."]
+        ["s8", "A current employee with legitimate access to the system", "type", "This says who the attacker is. Using a valid password alone would not show this, because passwords can be stolen, as in the Northbank incident."]
       ],
       "Keeping the four ideas apart makes the analysis clearer and prevents claims the evidence cannot support."
     ),
@@ -760,18 +693,6 @@ const techniqueMotivationCapability = activity({
       "b",
       "Skilled attackers often use simple techniques because they are cheap and effective. Capability and impact are different questions."
     ),
-    a13.choose(
-      "m3",
-      "A student writes: 'The attacker used a valid password, so they must be an insider.' What is the best response?",
-      [
-        ["a", "Correct: only insiders have valid passwords"],
-        ["b", "A valid password can be stolen, as in the Northbank incident, so using one does not show the attacker's type. That needs separate evidence"],
-        ["c", "Insiders never use passwords"],
-        ["d", "Type should never be considered"]
-      ],
-      "b",
-      "In the Northbank incident, the valid credentials were captured by phishing from an external party. Using a valid account is a technique and does not identify who the attacker is."
-    ),
     a13.write(
       "northbank",
       `For the Northbank incident, explain the difference between technique, motivation and capability. State one technique and one capability judgement you can support from the evidence. Then explain why you should be careful about stating a motivation as fact when the attacker has not been identified.`,
@@ -793,18 +714,6 @@ const knowledgeCheck = activity({
       `Use what you have learned this session. The questions refer to ${NORTHBANK.name} and to other organisations. Where a question asks you to write, support your answer with evidence.`
     ),
     a14.choose(
-      "purpose",
-      "Which is the best description of the main purpose of an incident report?",
-      [
-        ["a", "To prove that the IT team did not make any mistakes"],
-        ["b", "To record what happened, how serious it was, what it cost and what was done, so the organisation can learn and improve"],
-        ["c", "To identify who should be disciplined"],
-        ["d", "To replace the live response notes"]
-      ],
-      "b",
-      "A report supports record keeping, learning and improvement. It is not designed to defend or blame, and it complements the live notes."
-    ),
-    a14.choose(
       "field",
       `Which field should contain the entry 'IT support and incident lead time: ${INCIDENT.costs.itStaffHours.hours} hours at £${INCIDENT.costs.itStaffHours.rate} per hour = £${staffCost}'?`,
       [
@@ -815,18 +724,6 @@ const knowledgeCheck = activity({
       ],
       "b",
       "This is a figure with a calculation, so it belongs under costs. Impact describes effects more broadly and responses describe actions."
-    ),
-    a14.choose(
-      "title",
-      `Which is the most effective title for an incident in which ransomware stopped the dispatch system at all depots of ${org.harbourline.name}?`,
-      [
-        ["a", "Cyber incident"],
-        ["b", "Staff opened a bad attachment"],
-        ["c", `Ransomware encryption of the dispatch system at ${org.harbourline.name} depots`],
-        ["d", "The worst attack the company has ever suffered"]
-      ],
-      "c",
-      "The title is specific, neutral and matches the evidence."
     ),
     a14.choose(
       "objective",
@@ -842,48 +739,27 @@ const knowledgeCheck = activity({
     ),
     a14.choose(
       "severity",
-      `Ransomware halted the dispatch system at every ${org.harbourline.name} depot for two days. Using the scale from this session, which category fits best?`,
+      `An attack stopped production on one line at ${org.calder.name} for six hours. Service was restored from backup, no data was lost and no other site was affected. Using the scale from this session, which category fits best?`,
       [
         ["a", "Negligible"],
         ["b", "Minor"],
         ["c", "Significant"],
         ["d", "Critical"]
       ],
-      "d",
-      "An essential service was stopped across the organisation for two days, which meets the description of Critical."
+      "c",
+      "An important service was disrupted with real consequences, but the scope was limited and it was brought under control. That fits Significant."
     ),
     a14.choose(
-      "motivation",
-      "Which of these is a statement about motivation?",
+      "analysis",
+      "Which conclusion about an attacker is best supported by evidence, and keeps technique, motivation and capability apart?",
       [
-        ["a", "The attacker sent a fake invoice by email"],
-        ["b", "The attacker hoped to be paid to restore the data"],
-        ["c", "The attacker could write their own malware"],
-        ["d", "The attacker was a member of staff"]
+        ["a", "Phishing was used, so the attacker had low capability and wanted money"],
+        ["b", "A forwarding rule was created to keep copying messages, which suggests some planning. Motivation cannot be stated as fact yet"],
+        ["c", "A valid password was used, so the attacker must be an employee"],
+        ["d", "No malware was found, so no attack technique was used"]
       ],
       "b",
-      "Motivation is why the attacker acted. The other options describe technique, capability and attacker type."
-    ),
-    a14.sort(
-      "fields",
-      "Place each entry in the report field where it belongs.",
-      [
-        ["description", "Description"],
-        ["categorisation", "Categorisation"],
-        ["techniques", "Techniques"],
-        ["capability", "Capability"],
-        ["impact", "Impact"],
-        ["future", "Future management"]
-      ],
-      [
-        ["r1", "Significant: sensitive records were viewed, but the scope was limited and the situation was under control", "categorisation", "A severity category with its reason is categorisation."],
-        ["r2", "A look-alike email led to a password being entered on a fake login page", "techniques", "This explains how the attack was carried out."],
-        ["r3", "Common methods were used with some planning shown by the forwarding rule, but no advanced tools were found", "capability", "This is a judgement about the attacker's ability, supported by evidence."],
-        ["r4", "Riverside reception access was restricted for about three hours", "impact", "This is an effect on the service."],
-        ["r5", "At 18:42 an external sign-in used Jordan's credentials and twelve EPR records were opened", "description", "This is an objective account of events."],
-        ["r6", "Enable MFA on all reception accounts and run phishing awareness refreshers", "future", "These are recommendations for change."]
-      ],
-      "Putting evidence in the right field makes the report clear and easy to use."
+      "Option b links a capability judgement to specific evidence and is careful about motivation. Option a infers capability and motivation from one technique. Option c infers attacker type from a stolen credential. Option d treats the absence of one technique as the absence of any."
     ),
     a14.write(
       "scenario",

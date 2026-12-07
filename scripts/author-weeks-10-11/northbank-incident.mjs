@@ -55,12 +55,12 @@ export const INCIDENT = {
   id: "NB-2026-0417-RIV",
   title: "Unauthorised access following a phishing email at Riverside clinic",
   date: "17 April 2026",
-  target: "Northbank Community Health Partnership – Riverside clinic staff account and electronic patient record system",
+  target: "Northbank Community Health Partnership, Riverside clinic staff account and electronic patient record system",
   stages: {
     stage1: {
       time: "09:15",
       summary:
-        "Jordan Hale, a receptionist at Riverside clinic, reports that their staff email shows messages marked as read that they did not open. Jordan also received an email the previous afternoon with the subject 'Password reset required – staff mailbox'. The sender address looked similar to Northbank IT but used a different domain. Jordan clicked the link and entered their password on a page that looked like the staff login screen. No malware alert has fired yet."
+        "Jordan Hale, a receptionist at Riverside clinic, reports that their staff email shows messages marked as read that they did not open. Jordan also received an email the previous afternoon with the subject 'Password reset required - staff mailbox'. The sender address looked similar to Northbank IT but used a different domain. Jordan clicked the link and entered their password on a page that looked like the staff login screen. No malware alert has fired yet."
     },
     stage2: {
       time: "09:45",
@@ -182,12 +182,12 @@ export function fullIncidentRecordText() {
     `Site: ${NORTHBANK.sites.riverside}`,
     "",
     "Timeline",
-    `09:15 — ${INCIDENT.stages.stage1.summary}`,
-    `09:45 — ${INCIDENT.stages.stage2.summary}`,
-    `10:10 — ${INCIDENT.stages.stage3.summary}`,
-    `11:30 — ${INCIDENT.stages.stage4.summary}`,
-    `13:20 — ${INCIDENT.stages.stage5.summary}`,
-    `16:00 — ${INCIDENT.stages.stage6.summary}`,
+    `09:15: ${INCIDENT.stages.stage1.summary}`,
+    `09:45: ${INCIDENT.stages.stage2.summary}`,
+    `10:10: ${INCIDENT.stages.stage3.summary}`,
+    `11:30: ${INCIDENT.stages.stage4.summary}`,
+    `13:20: ${INCIDENT.stages.stage5.summary}`,
+    `16:00: ${INCIDENT.stages.stage6.summary}`,
     "",
     "Confirmed findings",
     ...INCIDENT.confirmedFindings.map((item) => `• ${item}`),

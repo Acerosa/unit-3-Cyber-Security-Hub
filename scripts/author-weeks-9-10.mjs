@@ -113,7 +113,7 @@ function activity({ id, title, summary, activityType, outcome, blocks }) {
   };
 }
 
-const ANSWER = "Use point, then how or why, then a consequence, then a link to the organisation in the question. These are original practice questions, not official OCR examination questions. A completed response is saved for review; it is not an official mark.";
+const ANSWER = "Use point, then how or why, then a consequence, then a link to the organisation in the question. These are original practice questions for developing written answers. A completed response is saved for review; it is not an automatic mark.";
 
 const week9Session2 = [
   activity({
@@ -651,15 +651,15 @@ const week9Session2 = [
   }),
   activity({
     id: "week9-ocr-procedures-practice",
-    title: "OCR-Style Practice: Procedural Controls",
+    title: "Applied Knowledge Challenge: Procedural Controls",
     summary: "Practise explain and justify questions on access, remote working and backups.",
-    activityType: "OCR practice",
+    activityType: "Applied practice",
     outcome: "LO3",
     blocks: [
       paragraph(
         "week9-ocr-procedures-practice",
         "intro",
-        "These are original practice questions for Northbank Community Health Partnership, not official OCR examination questions. Developed answers use a point, then how or why, then a consequence, then a link to the organisation. Match the depth to the marks."
+        "These are original practice questions for Northbank Community Health Partnership. Developed answers use a point, then how or why, then a consequence, then a link to the organisation. Match the depth to the marks."
       ),
       callout(
         "week9-ocr-procedures-practice",
@@ -839,7 +839,7 @@ const week10Session1 = [
   activity({
     id: "week10-response-stage-sequence",
     title: "The Incident Response Stages",
-    summary: "Sequence the OCR incident-response stages and notice where real work can overlap.",
+    summary: "Sequence the incident-response stages and notice where real work can overlap.",
     activityType: "Learning",
     outcome: "LO4",
     blocks: [
@@ -1296,15 +1296,15 @@ const week10Session1 = [
   }),
   activity({
     id: "week10-ocr-stage-practice",
-    title: "OCR-Style Practice: Response Stages",
+    title: "Applied Knowledge Challenge: Response Stages",
     summary: "Practise identify, describe, explain, compare and discuss questions on the response stages.",
-    activityType: "OCR practice",
+    activityType: "Applied practice",
     outcome: "LO4",
     blocks: [
       paragraph(
         "week10-ocr-stage-practice",
         "intro",
-        "These are original practice questions, not official OCR examination questions. Use point, how or why, consequence, and a link to Northbank where the question gives an organisation. Say if real incidents can overlap, and still use the required stage order."
+        "These are original practice questions for developing written answers. Use point, how or why, consequence, and a link to Northbank where the question gives an organisation. Say if real incidents can overlap, and still use the required stage order."
       ),
       callout(
         "week10-ocr-stage-practice",
@@ -1928,15 +1928,15 @@ const week10Session2 = [
   }),
   activity({
     id: "week10-ocr-incident-practice",
-    title: "OCR-Style Practice: Applying the Response",
+    title: "Applied Knowledge Challenge: Applying the Response",
     summary: "Practise state, explain, justify and recommend questions on the Riverside ransomware scenario.",
-    activityType: "OCR practice",
+    activityType: "Applied practice",
     outcome: "LO4",
     blocks: [
       paragraph(
         "week10-ocr-incident-practice",
         "intro",
-        "Use the Riverside scenario you have just worked through. These are original practice questions, not official OCR examination questions. Apply point, how or why, consequence, and a link to Northbank or Riverside."
+        "Use the Riverside scenario you have just worked through. These are original practice questions for developing written answers. Apply point, how or why, consequence, and a link to Northbank or Riverside."
       ),
       callout(
         "week10-ocr-incident-practice",
@@ -2168,7 +2168,7 @@ const week9Index = shell({
   week: 9,
   slug: "",
   title: "Week 9: Data Protection, Encryption and Procedures",
-  description: "Week 9 overview for OCR Level 3 IT Unit 3 Cyber Security: data protection, encryption and procedural controls.",
+  description: "Week 9 overview: data protection, encryption and procedural controls.",
   page: "week-9",
   activity: "",
   view: "week"
@@ -2179,7 +2179,7 @@ const week10Index = shell({
   week: 10,
   slug: "",
   title: "Week 10: Responding to a Cyber Security Incident",
-  description: "Week 10 overview for OCR Level 3 IT Unit 3 Cyber Security: incident response stages and a ransomware scenario.",
+  description: "Week 10 overview: incident response stages and a ransomware scenario.",
   page: "week-10",
   activity: "",
   view: "week"
@@ -2229,7 +2229,7 @@ const inventory = JSON.parse(readFileSync(inventoryPath, "utf8"));
 const week9Route = inventory.routes.find((route) => route.route === "week-9/index.html");
 if (week9Route) {
   week9Route.title = "Week 9: Data Protection, Encryption and Procedures";
-  week9Route.description = "Week 9 overview for OCR Level 3 IT Unit 3 Cyber Security: data protection, encryption and procedural controls.";
+  week9Route.description = "Week 9 overview: data protection, encryption and procedural controls.";
   week9Route.heading = week9Route.title;
 }
 const seen = new Set(inventory.routes.map((route) => route.route));
@@ -2242,7 +2242,7 @@ const week10Overview = {
   activity: "",
   activityId: "",
   title: "Week 10: Responding to a Cyber Security Incident",
-  description: "Week 10 overview for OCR Level 3 IT Unit 3 Cyber Security: incident response stages and a ransomware scenario.",
+  description: "Week 10 overview: incident response stages and a ransomware scenario.",
   heading: "Week 10: Responding to a Cyber Security Incident",
   subtitle: "",
   scripts: [],

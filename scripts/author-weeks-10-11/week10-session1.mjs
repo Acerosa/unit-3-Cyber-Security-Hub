@@ -375,7 +375,7 @@ export const week10Session1 = [
       callout(
         "week10-interpreting-alerts",
         "evidence",
-        "User report: Jordan did not recognise a foreign sign-in email notice.\nAlert: Impossible travel warning for account j.hale at 18:42.\nLog extract: 18:44–19:02 EPR view events for twelve Riverside patients.\nLog extract: 18:50 mailbox rule created forwarding new mail to externalsupport247.example.\nAppointments health check: HTTP 200 for the hosted service."
+        "User report: Jordan did not recognise a foreign sign-in email notice.\nAlert: Impossible travel warning for account j.hale at 18:42.\nLog extract: 18:44-19:02 EPR view events for twelve Riverside patients.\nLog extract: 18:50 mailbox rule created forwarding new mail to externalsupport247.example.\nAppointments health check: HTTP 200 for the hosted service."
       ),
       choice(
         "week10-interpreting-alerts",
