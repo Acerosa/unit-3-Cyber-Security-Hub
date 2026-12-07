@@ -2,6 +2,11 @@
 
 This package replaces the unpublished Week 10 draft that shipped inside content package `0.5.0` on the Week 9 branch. Week 9 content is unchanged. Week 10 is expanded to the curriculum planner's 28-activity structure. Week 11 (incident reports) is new.
 
+## Implementation commit
+
+- Branch: `feat/lo4-incident-response-and-reporting`
+- Commit: `8afacb3140518c915d55aa55d7c8ebddd69182b1`
+
 ## Identity
 
 - Hub ID: `unit-3-cyber-security`
