@@ -232,13 +232,18 @@ describe("Unit 3 shared week visibility", () => {
     expect(screen.getByRole("link", { name: "Open Week 4" })).toBeTruthy();
   });
 
-  it("Week 8 remains available while Weeks 9 and 10 ship planned and stay locked in light and dark themes", () => {
+  it("Week 8 remains available while Weeks 9 to 11 ship planned and stay locked in light and dark themes", () => {
     expect(bundled.weeks?.find((week) => week.id === "week-8")?.metadata?.status).toBe("available");
     expect(bundled.weeks?.find((week) => week.id === "week-9")?.metadata?.status).toBe("planned");
     expect(bundled.weeks?.find((week) => week.id === "week-10")?.metadata?.status).toBe("planned");
+    expect(bundled.weeks?.find((week) => week.id === "week-11")?.metadata?.status).toBe("planned");
     expect(
       (bundled.sessions || [])
-        .filter((session) => session.id.startsWith("week-9-session-") || session.id.startsWith("week-10-session-"))
+        .filter((session) =>
+          session.id.startsWith("week-9-session-")
+          || session.id.startsWith("week-10-session-")
+          || session.id.startsWith("week-11-session-")
+        )
         .every((session) => session.metadata?.status === "planned")
     ).toBe(true);
 
@@ -251,6 +256,7 @@ describe("Unit 3 shared week visibility", () => {
       expect(screen.getByRole("link", { name: "Open Week 8" })).toBeTruthy();
       expect(screen.queryByRole("link", { name: "Open Week 9" })).toBeNull();
       expect(screen.queryByRole("link", { name: "Open Week 10" })).toBeNull();
+      expect(screen.queryByRole("link", { name: "Open Week 11" })).toBeNull();
       cleanup();
 
       render(<Unit3Navigation items={buildUnit3Navigation(".", bundled)} brandTitle="Unit 3" />);
@@ -258,6 +264,7 @@ describe("Unit 3 shared week visibility", () => {
       expect(nav.getByRole("link", { name: "Week 8" })).toBeTruthy();
       expect(nav.queryByRole("link", { name: "Week 9" })).toBeNull();
       expect(nav.queryByRole("link", { name: "Week 10" })).toBeNull();
+      expect(nav.queryByRole("link", { name: "Week 11" })).toBeNull();
       cleanup();
 
       render(
@@ -291,12 +298,30 @@ describe("Unit 3 shared week visibility", () => {
       render(
         <ActivityPage
           context={{
-            page: "week-10-containment",
+            page: "week-10-understanding-containment",
             section: "week-10",
             root: "..",
             view: "activity",
             week: 10,
-            activity: "containment"
+            activity: "understanding-containment"
+          }}
+          contentReady
+          adaptersReady={false}
+        />
+      );
+      expect(screen.getByRole("heading", { name: /not available yet|not released yet/i })).toBeTruthy();
+      expect(document.querySelector("[data-lp-activity]")).toBeNull();
+      cleanup();
+
+      render(
+        <ActivityPage
+          context={{
+            page: "week-11-completing-incident-report",
+            section: "week-11",
+            root: "..",
+            view: "activity",
+            week: 11,
+            activity: "completing-incident-report"
           }}
           contentReady
           adaptersReady={false}

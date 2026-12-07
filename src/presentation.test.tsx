@@ -46,6 +46,7 @@ describe("Unit 3 presentation", () => {
       "Week 8",
       "Week 9",
       "Week 10",
+      "Week 11",
       "Knowledge Report",
       "Resources",
       "Help",

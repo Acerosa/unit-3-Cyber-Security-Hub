@@ -12,8 +12,8 @@ function read(relativePath) {
 }
 
 test("the committed inventory lists every learner-facing public route", function () {
-  assert.equal(routeFiles.length, 235);
-  assert.equal(inventory.routes.filter((route) => route.view === "week").length, 10);
+  assert.equal(routeFiles.length, 268);
+  assert.equal(inventory.routes.filter((route) => route.view === "week").length, 11);
   assert.equal(inventory.routes.filter((route) => route.view === "week1-activity").length, 1);
   assert.equal(inventory.routes.some((route) => route.route === "activities/activity.html"), true);
   routeFiles.forEach(function (route) {
@@ -240,7 +240,7 @@ test("Week 2 lists activities on the week page and links each activity to the ne
   assert.match(inventory.split("week-3/peer-marking/index.html")[1].split("week-3/pentesting")[0], /week-3\/peer-marking\/app\.js/);
   assert.match(inventory.split("week-2/ocr-practice/index.html")[1].split("week-2/peer-marking")[0], /week-2\/ocr-practice\/app\.js/);
   assert.match(inventory.split("week-2/vulnerabilities101/index.html")[1].split("week-2/vulnerability-register")[0], /week2-tryhackme\.js/);
-  assert.match(read("src/catalogue/week-activities.ts"), /CATALOGUE_WEEKS = \[1, 2, 3, 4, 5, 6, 7, 8, 9, 10\]/);
+  assert.match(read("src/catalogue/week-activities.ts"), /CATALOGUE_WEEKS = \[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11\]/);
   assert.match(read("src/catalogue/fallback.tsx"), /isCatalogueReactType/);
   assert.doesNotMatch(read("src/catalogue/fallback.tsx"), /Save response/);
 });

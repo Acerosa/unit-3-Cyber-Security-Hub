@@ -8,7 +8,7 @@ import {
 } from "@learning-platform/ui";
 import type { ContentPackage, WeekPageModel } from "../curriculum/from-package";
 
-export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+export const CATALOGUE_WEEKS = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11];
 
 export function isCatalogueWeek(week: number): boolean {
   return CATALOGUE_WEEKS.includes(week);
@@ -24,7 +24,8 @@ export const CATALOGUE_PROGRESS_SCRIPTS: Record<number, string[]> = {
   7: ["js/week7-progress.js", "js/core/backend-progress.js"],
   8: ["js/core/backend-progress.js"],
   9: ["js/core/backend-progress.js"],
-  10: ["js/core/backend-progress.js"]
+  10: ["js/core/backend-progress.js"],
+  11: ["js/core/backend-progress.js"]
 };
 
 /**
@@ -229,30 +230,64 @@ export const WEEK_ACTIVITY_SLUGS: Record<number, Record<string, string>> = {
     "week9-ocr-procedures-practice": "ocr-procedures-practice"
   },
   10: {
-    "week10-session1-retrieval": "session1-retrieval",
-    "week10-prevention-and-response": "prevention-and-response",
-    "week10-response-stage-sequence": "response-stage-sequence",
-    "week10-prepare-in-advance": "prepare-in-advance",
-    "week10-establish-extent": "establish-extent",
-    "week10-containment": "containment",
-    "week10-eradication": "eradication",
-    "week10-reduce-impact": "reduce-impact",
-    "week10-recovery": "recovery",
-    "week10-confirm-normal": "confirm-normal",
-    "week10-response-responsibilities": "response-responsibilities",
-    "week10-ocr-stage-practice": "ocr-stage-practice",
+    "week10-what-would-you-do-first": "what-would-you-do-first",
+    "week10-why-response-plans": "why-response-plans",
+    "week10-who-is-responsible": "who-is-responsible",
+    "week10-reporting-and-escalation": "reporting-and-escalation",
+    "week10-establishing-extent": "establishing-extent",
+    "week10-confirmed-or-suspected": "confirmed-or-suspected",
+    "week10-interpreting-alerts": "interpreting-alerts",
+    "week10-understanding-containment": "understanding-containment",
+    "week10-choosing-containment": "choosing-containment",
+    "week10-containment-disruption": "containment-disruption",
+    "week10-containment-or-eradication": "containment-or-eradication",
+    "week10-removing-threat": "removing-threat",
+    "week10-response-decision-making": "response-decision-making",
+    "week10-session1-knowledge-check": "session1-knowledge-check",
     "week10-session2-retrieval": "session2-retrieval",
-    "week10-phish-reported": "phish-reported",
-    "week10-affected-systems": "affected-systems",
-    "week10-isolate-and-preserve": "isolate-and-preserve",
-    "week10-escalate-and-communicate": "escalate-and-communicate",
-    "week10-remove-the-cause": "remove-the-cause",
-    "week10-reduce-disruption": "reduce-disruption",
-    "week10-check-backups": "check-backups",
-    "week10-restore-and-test": "restore-and-test",
-    "week10-confirm-service": "confirm-service",
-    "week10-evaluate-response": "evaluate-response",
-    "week10-ocr-incident-practice": "ocr-incident-practice"
+    "week10-reducing-impact": "reducing-impact",
+    "week10-maintaining-services": "maintaining-services",
+    "week10-recovering-systems": "recovering-systems",
+    "week10-are-backups-safe": "are-backups-safe",
+    "week10-restoring-services": "restoring-services",
+    "week10-confirming-normal": "confirming-normal",
+    "week10-monitoring-after-recovery": "monitoring-after-recovery",
+    "week10-preserving-evidence": "preserving-evidence",
+    "week10-evidence-integrity": "evidence-integrity",
+    "week10-prioritising-actions": "prioritising-actions",
+    "week10-evaluating-response": "evaluating-response",
+    "week10-complete-incident-case": "complete-incident-case",
+    "week10-applied-knowledge-challenge": "applied-knowledge-challenge"
+  },
+  11: {
+    "week11-after-recovery": "after-recovery",
+    "week11-responding-or-reporting": "responding-or-reporting",
+    "week11-why-incident-reports": "why-incident-reports",
+    "week11-report-structure": "report-structure",
+    "week11-where-evidence-belongs": "where-evidence-belongs",
+    "week11-writing-incident-title": "writing-incident-title",
+    "week11-objective-description": "objective-description",
+    "week11-understanding-categorisation": "understanding-categorisation",
+    "week11-categorising-incidents": "categorising-incidents",
+    "week11-borderline-incidents": "borderline-incidents",
+    "week11-attacker-techniques": "attacker-techniques",
+    "week11-attacker-capability": "attacker-capability",
+    "week11-technique-motivation-capability": "technique-motivation-capability",
+    "week11-session1-knowledge-check": "session1-knowledge-check",
+    "week11-session2-retrieval": "session2-retrieval",
+    "week11-identifying-impacts": "identifying-impacts",
+    "week11-direct-indirect-costs": "direct-indirect-costs",
+    "week11-calculating-cost": "calculating-cost",
+    "week11-recording-response": "recording-response",
+    "week11-evaluating-effectiveness": "evaluating-effectiveness",
+    "week11-evidence-or-assumption": "evidence-or-assumption",
+    "week11-recurring-weaknesses": "recurring-weaknesses",
+    "week11-identifying-trends": "identifying-trends",
+    "week11-improving-arrangements": "improving-arrangements",
+    "week11-justified-recommendations": "justified-recommendations",
+    "week11-completing-incident-report": "completing-incident-report",
+    "week11-reviewing-incident-report": "reviewing-incident-report",
+    "week11-applied-knowledge-challenge": "applied-knowledge-challenge"
   }
 };
 

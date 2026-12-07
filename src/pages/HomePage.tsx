@@ -42,7 +42,11 @@ const HOME_WEEK_COPY: Record<number, { description: string }> = {
   },
   10: {
     description:
-      "Responding to a cyber security incident: follow the response stages, then apply them to a Northbank ransomware scenario from the first report through to confirmation."
+      "Responding to a cyber security incident: prepare, establish the extent, contain and eradicate threats, reduce impact, recover systems and preserve evidence using Northbank and other organisational scenarios."
+  },
+  11: {
+    description:
+      "Cyber security incident reports: analyse evidence, categorise severity, assess attacker techniques and capability, calculate costs and produce structured recommendations for Northbank and other organisations."
   }
 };
 
@@ -104,7 +108,7 @@ export function HomePage({ root, livePackage }: { root: string; livePackage?: Co
       <section className="panel" aria-labelledby="organisation-heading">
         <h2 id="organisation-heading">How activities are organised</h2>
         <p>
-          Learning activities sit inside each week’s area. Use the Week 1 to Week 10 pages to find
+          Learning activities sit inside each week’s area. Use the Week 1 to Week 11 pages to find
           Session 1 and Session 2 tasks, directed independent study and any activities
           that are still marked as coming soon.
         </p>

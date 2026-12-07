@@ -27,7 +27,7 @@
     "version": "0.1.0",
     "metadata": {
       "title": "Understand how to manage cyber security incidents",
-      "coverageNote": "Week 10 covers specification point 4.1, the incident response stages and their application to a ransomware scenario. Detailed incident reporting requirements are reserved for later 4.x coverage and are not treated as automatic in every incident."
+      "coverageNote": "Week 10 covers specification point 4.1: preparing for incidents, establishing extent, containment, eradication, impact reduction, recovery, confirming normal functioning and evidence preservation. Week 11 covers specification point 4.2: incident report purpose and structure, categorisation, attacker analysis, impact and costs, recording responses and future management recommendations."
     },
     "relationships": {}
   }

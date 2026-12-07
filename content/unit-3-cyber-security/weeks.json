@@ -222,5 +222,28 @@
         "week-10-session-2"
       ]
     }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-11",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 11,
+      "title": "Cyber Security Incident Reports",
+      "status": "planned",
+      "professionalPractice": "LO4 / 4.2 cyber security incident reports"
+    },
+    "relationships": {
+      "curriculum": "unit-3-cyber-security-curriculum",
+      "learningOutcomes": [
+        "LO4"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-11-session-1",
+        "week-11-session-2"
+      ]
+    }
   }
 ]
